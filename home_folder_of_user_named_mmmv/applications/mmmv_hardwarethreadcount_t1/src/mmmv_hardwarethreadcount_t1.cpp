@@ -18,7 +18,7 @@ int main() {
         // ----citation--start-----
         // Number of concurrent threads supported.
         // If the value is not well defined or
-        // not computable, returns ​0​.
+        // not computable, returns 0.
         // ----citation--end-------
         // archival copy: https://archive.ph/5Le3H
         i_n_of_hardware_threads=1;
@@ -27,5 +27,5 @@ int main() {
 } // main
 
 /*=========================================================================
-S_VERSION_OF_THIS_FILE="008f261a-d4b0-49b9-81e8-a3a0a0a1b7e7"
+S_VERSION_OF_THIS_FILE="da5cf136-c8dc-49d2-a29c-f2a210b0bae7"
 =========================================================================*/

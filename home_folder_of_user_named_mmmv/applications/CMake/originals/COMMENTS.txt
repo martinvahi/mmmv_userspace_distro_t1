@@ -1,0 +1,5 @@
+CMake version 4.x.x is NOT backwards compatible with
+CMake version 3.x.x, but some older project have a
+build description that assumes CMake 3.x.x and those
+projects fail to build with CMake 4.x.x.
+
