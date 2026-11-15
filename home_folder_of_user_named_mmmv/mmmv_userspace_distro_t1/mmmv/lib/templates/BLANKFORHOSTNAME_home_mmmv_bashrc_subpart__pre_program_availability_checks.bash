@@ -22,7 +22,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_BASHRC_PREFIX_LOAD_MODE_T1" != "mode_ok_to_load"
         echo ""
     fi
     echo -e "\e[31mExiting with an error code $S_ERR_CODE . \e[39m"
-    echo "GUID=='1b547c36-57f4-452d-a4e4-6120b0609ae7'"
+    echo "GUID=='6f5f8940-41da-4bb7-8537-c0415180bae7'"
     echo ""
     exit $S_ERR_CODE # exit with an error
 fi
@@ -35,11 +35,14 @@ if [ "$HOSTNAME" == "BLANKFORHOSTNAME" ]; then
     # S_FP_BASHFILE="/some/custom/foo.bash"
     # SB_OK_4_THE_BASHFILE_2_BE_MISSING_OPTIONAL="f" # domain: {"","t","f"}
     # func_mmmv_include_bashfile_if_possible_t2 "$S_FP_BASHFILE" \
-    #     "a7b34c4d-acc0-4e40-a3e4-6120b0609ae7" "$SB_OK_4_THE_BASHFILE_2_BE_MISSING_OPTIONAL"
+    #     "4f66a835-54c9-4990-9137-c0415180bae7" "$SB_OK_4_THE_BASHFILE_2_BE_MISSING_OPTIONAL"
     #----------------------------------------------------------------------
     if [ "$S_WHOAMI" == "" ]; then
         S_WHOAMI="`whoami`"
     fi
+    #----------------------------------------------------------------------
+    # unset MCFLY_HISTORY
+    # unset TMPDIR
     #----------------------------------------------------------------------
     # On 2026 era Linux the
     S_FP_FOLDER_WHERE_RAM_PARTITION_IS_EXPECTED_TO_BE_MOUNTED="/opt/custom_mount_points/RAM_30MiB"
@@ -58,7 +61,7 @@ if [ "$HOSTNAME" == "BLANKFORHOSTNAME" ]; then
                 if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                     echo ""
                     echo -e "Please fix the\e[31m issue\e[39m near GUID "
-                    echo "    '459b6b50-b92a-48aa-94e4-6120b0609ae7' "
+                    echo "    '4e18d144-e893-49d6-8237-c0415180bae7' "
                     echo -e "It is related to an\e[31m optional subpart of the $HOME/.bashrc \e[39m."
                     echo ""
                 fi
@@ -67,7 +70,7 @@ if [ "$HOSTNAME" == "BLANKFORHOSTNAME" ]; then
             if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                 echo ""
                 echo -e "Please fix the\e[31m issue\e[39m near GUID "
-                echo "    '1a84b1e3-1662-4109-97e4-6120b0609ae7' "
+                echo "    '551e5733-2ff2-4b72-a137-c0415180bae7' "
                 echo -e "It is related to an\e[31m optional subpart of the $HOME/.bashrc \e[39m."
                 echo ""
             fi
@@ -76,7 +79,7 @@ if [ "$HOSTNAME" == "BLANKFORHOSTNAME" ]; then
         if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
             echo ""
             echo -e "Please fix the\e[31m issue\e[39m near GUID "
-            echo "    '81db5b51-164f-49f0-b3e4-6120b0609ae7' "
+            echo "    'd6039c10-c4be-49cc-9337-c0415180bae7' "
             echo -e "It is related to an\e[31m optional subpart of the $HOME/.bashrc \e[39m."
             echo ""
         fi
@@ -84,5 +87,5 @@ if [ "$HOSTNAME" == "BLANKFORHOSTNAME" ]; then
     #----------------------------------------------------------------------
 fi
 #==========================================================================
-# S_VERSION_OF_THIS_FILE="20e1a911-ad24-4d9f-a5e4-6120b0609ae7"
+# S_VERSION_OF_THIS_FILE="8e282243-3dad-4d83-b537-c0415180bae7"
 #==========================================================================

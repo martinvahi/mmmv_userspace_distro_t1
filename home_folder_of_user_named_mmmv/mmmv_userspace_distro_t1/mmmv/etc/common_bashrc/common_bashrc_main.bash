@@ -26,9 +26,9 @@
 #
 #--------------------------------------------------------------------------
 # The
-export MMMV_USERSPACE_DISTRO_T1_VERSION="39b3e324-a76e-4356-a03e-c22360c19ae7"
+export MMMV_USERSPACE_DISTRO_T1_VERSION="2cbf86c2-3028-4d22-b911-f1c230b0bae7"
 # does NOT duplicate the
-# S_VERSION_OF_THIS_FILE="d39dc547-997d-42e4-865d-c22360c19ae7"
+# S_VERSION_OF_THIS_FILE="954acf50-4b2d-4561-9141-f1c230b0bae7"
 # because S_VERSION_OF_THIS_FILE is a "mmmv-standard" way to
 # indicate source file versions and the S_VERSION_OF_THIS_FILE
 # is meant to be available for string processing scripts.
@@ -98,7 +98,7 @@ else
             echo ""
             echo "but the valid values are: \"\", \"t\", \"f\"."
             echo "default: \"\" -> \"t\""
-            echo "GUID=='6487e4f7-ee0f-410c-b45e-c22360c19ae7'"
+            echo "GUID=='01613e72-2384-42b9-a491-f1c230b0bae7'"
             echo ""
         fi
     fi
@@ -121,7 +121,7 @@ if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
             echo ""
             echo "but the valid values are: \"\", \"t\", \"f\"."
             echo "default: \"\" -> \"t\""
-            echo "GUID=='44974c34-cfeb-4026-863d-c22360c19ae7'"
+            echo "GUID=='71222ae5-9ff4-437d-8e61-f1c230b0bae7'"
             echo ""
         fi
     fi
@@ -140,7 +140,7 @@ if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
             echo ""
             echo "but the valid values are: \"\", \"t\", \"f\"."
             echo "default: \"\" -> \"t\""
-            echo "GUID=='45fcb3e1-66ab-4782-9a5d-c22360c19ae7'"
+            echo "GUID=='4851f595-4e57-4712-ab41-f1c230b0bae7'"
             echo ""
         fi
     fi
@@ -159,7 +159,7 @@ if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
             echo ""
             echo "but the valid values are: \"\", \"t\", \"f\"."
             echo "default: \"\" -> \"t\""
-            echo "GUID=='7450e7e5-9366-4b4a-9b2d-c22360c19ae7'"
+            echo "GUID=='2bf39a83-77a7-4372-ba11-f1c230b0bae7'"
             echo ""
         fi
     fi
@@ -215,7 +215,7 @@ else
             echo -e "\e[31mThe operating system is neither Linux, nor BSD. \e[39m"
             echo "The mmmv aliases are probably not tested "
             echo "with the current operating system."
-            echo "GUID=='d0e46f6f-6a8f-4aba-9e4d-c22360c19ae7'"
+            echo "GUID=='7babca22-5274-429f-8d31-f1c230b0bae7'"
             echo ""
         fi
     fi
@@ -248,7 +248,7 @@ func_mmmv_include_bashfile_if_possible_t2(){
                     if [ "$S_GUID_CANDIDATE" != "" ]; then
                         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
                     fi
-                    echo "GUID=='02c47b73-95c7-4542-982d-c22360c19ae7'"
+                    echo "GUID=='11b2084e-bedf-43f0-8611-f1c230b0bae7'"
                     echo ""
                     SB_OK_4_THE_BASHFILE_2_BE_MISSING_OPTIONAL="f" # the default value
                 fi
@@ -271,7 +271,7 @@ func_mmmv_include_bashfile_if_possible_t2(){
             if [ "$S_GUID_CANDIDATE" != "" ]; then
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
-            echo "GUID=='19e7b1d5-d967-4768-a65d-c22360c19ae7'"
+            echo "GUID=='572ef6c1-cd9d-48fb-8b21-f1c230b0bae7'"
             echo ""
         fi
     fi
@@ -290,7 +290,7 @@ func_mmmv_include_bashfile_if_possible_t2(){
                     if [ "$S_GUID_CANDIDATE" != "" ]; then
                         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
                     fi
-                    echo "GUID=='75c3b5e8-af0e-4545-bd7d-c22360c19ae7'"
+                    echo "GUID=='63cb4c83-298a-4ccd-8421-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -315,7 +315,7 @@ func_mmmv_include_bashfile_if_possible_t2(){
                 if [ "$S_GUID_CANDIDATE" != "" ]; then
                     echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
                 fi
-                echo "GUID=='ff7b3081-a265-4627-8e5d-c22360c19ae7'"
+                echo "GUID=='590a9583-d07b-493d-bf41-f1c230b0bae7'"
                 echo ""
             fi
         fi
@@ -340,7 +340,7 @@ func_mmmv_include_bashfile_if_possible_t2(){
                 if [ "$S_GUID_CANDIDATE" != "" ]; then
                     echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
                 fi
-                echo "GUID=='4bdae975-23cc-48d2-9a4d-c22360c19ae7'"
+                echo "GUID=='34e65dc5-f6f5-4df3-8121-f1c230b0bae7'"
                 echo ""
             fi
         fi
@@ -352,7 +352,7 @@ func_mmmv_userspace_distro_t1_specific_Bash_file_inclusion_t1(){
     #--------
     MMMV_USERSPACE_DISTRO_T1_BASHRC_PREFIX_LOAD_MODE_T1="mode_ok_to_load"
         func_mmmv_include_bashfile_if_possible_t2 "$S_FP_DECLARATION_BASH" \
-            "125770e7-30bf-4b8f-875d-c22360c19ae7"
+            "1d9e9624-f30d-449a-ab11-f1c230b0bae7"
     MMMV_USERSPACE_DISTRO_T1_BASHRC_PREFIX_LOAD_MODE_T1="mode_loading_complete"
 } # func_mmmv_userspace_distro_t1_specific_Bash_file_inclusion_t1
 
@@ -373,7 +373,7 @@ func_mmmv_userspace_distro_t1_ok_to_display_console_program_related_comment_t1()
             echo ""
             echo -e "\e[31mThe value of the S_GUID_CANDIDATE is an empty string\e[39m,"
             echo "but it is expected to be a GUID."
-            echo "GUID=='38aab0b5-cd90-424a-bc1d-c22360c19ae7'"
+            echo "GUID=='4cff4735-5fe5-463b-a251-f1c230b0bae7'"
             echo ""
         fi
     fi
@@ -400,7 +400,7 @@ func_mmmv_userspace_distro_t1_ok_to_display_console_program_related_comment_t1()
             if [ "$S_GUID_CANDIDATE" != "" ]; then
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
-            echo "GUID=='d7501f71-8948-4923-b81d-c22360c19ae7'"
+            echo "GUID=='4250caa8-2b8f-43d0-a811-f1c230b0bae7'"
             echo ""
         fi
     fi
@@ -419,21 +419,21 @@ func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1(){
             echo ""
             echo -e "\e[31mThe value of the S_GUID_CANDIDATE is an empty string\e[39m,"
             echo "but it is expected to be a GUID."
-            echo "GUID=='30a2c601-0c62-4d98-a74d-c22360c19ae7'"
+            echo "GUID=='414c552b-6fb9-4316-b411-f1c230b0bae7'"
             echo ""
         fi
     fi
     #--------------------
     if [ "$S_CONSOLE_PROGRAM_NAME" != "" ]; then
         func_mmmv_userspace_distro_t1_ok_to_display_console_program_related_comment_t1 \
-            "$S_CONSOLE_PROGRAM_NAME" "3c941753-c531-42f7-a52d-c22360c19ae7"
+            "$S_CONSOLE_PROGRAM_NAME" "4246e551-fd9a-439e-b031-f1c230b0bae7"
         if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
             echo ""
             echo -e "The console program \"\e[31m$S_CONSOLE_PROGRAM_NAME\e[39m\" is missing form PATH."
             if [ "$S_GUID_CANDIDATE" != "" ]; then
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
-            echo "GUID=='0a23ce19-cd4f-4a1a-891d-c22360c19ae7'"
+            echo "GUID=='52905714-b978-401f-aa21-f1c230b0bae7'"
             echo ""
         fi
     else
@@ -445,7 +445,7 @@ func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1(){
             if [ "$S_GUID_CANDIDATE" != "" ]; then
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
-            echo "GUID=='2b2c8a25-e2e4-497e-985d-c22360c19ae7'"
+            echo "GUID=='71b47bf1-7a76-4b6f-8631-f1c230b0bae7'"
             echo ""
         fi
     fi
@@ -464,7 +464,7 @@ else
         echo "or there is something else very wrong, because the "
         echo -e "command \"\e[31mnice\e[39m\"\e[31m is missing from PATH\e[39m."
         echo ""
-        echo "GUID=='b266a885-d77d-44e2-a14d-c22360c19ae7'"
+        echo "GUID=='23b63c5f-5878-423d-9830-f1c230b0bae7'"
         echo ""
     fi
 fi
@@ -509,7 +509,7 @@ func_mmmv_userspace_distro_t1_declare_alias_cd_t1(){
             #     func_mmmv_verify_sb_t_f_but_do_not_exit_t2 \
             #         "$SB_OPTIONAL_DISPLAY_ERROR_MESSAGE_IF_FOLDER_MISSING" \
             #         "SB_OPTIONAL_DISPLAY_ERROR_MESSAGE_IF_FOLDER_MISSING" \
-            #         "96cc042b-f3b4-4359-a2ed-c22360c19ae7"
+            #         "18bc7143-eabe-4d8b-9b51-f1c230b0bae7"
             #
             # can not be used here, because its error message
             # claims that the domain is only {"t","f"}, but
@@ -522,7 +522,7 @@ func_mmmv_userspace_distro_t1_declare_alias_cd_t1(){
                             echo ""
                             echo -e "\e[31mSB_OPTIONAL_DISPLAY_ERROR_MESSAGE_IF_FOLDER_MISSING==\"$SB_OPTIONAL_DISPLAY_ERROR_MESSAGE_IF_FOLDER_MISSING\"\e[39m"
                             echo "but its domain is: {\"\",\"t\",\"f\"}"
-                            echo "GUID=='41401585-e61f-4889-bc1d-c22360c19ae7'"
+                            echo "GUID=='528b5a94-abad-447a-9d30-f1c230b0bae7'"
                             echo ""
                         fi
                         SB_OPTIONAL_DISPLAY_ERROR_MESSAGE_IF_FOLDER_MISSING="t"
@@ -542,7 +542,7 @@ func_mmmv_userspace_distro_t1_declare_alias_cd_t1(){
                 echo -e "\e[31mThe value of the S_GUID_CANDIDATE is an empty string\e[39m,"
                 echo "but it is expected to be a GUID."
                 echo "Leaving at least one alias undefined."
-                echo "GUID=='4638f202-284d-469b-875d-c22360c19ae7'"
+                echo "GUID=='c27342b8-0999-4110-9e20-f1c230b0bae7'"
                 echo ""
             fi
             SB_VERIFICATION_FAILED_LOCAL="t"
@@ -556,7 +556,7 @@ func_mmmv_userspace_distro_t1_declare_alias_cd_t1(){
                 echo -e "\e[31mThe value of the S_ALIAS_NAME is an empty string\e[39m,"
                 echo "but it is expected to be an alias name."
                 echo "Leaving at least one alias undefined."
-                echo "GUID=='55737204-80d6-4da9-8c2d-c22360c19ae7'"
+                echo "GUID=='629755c2-434e-48e3-bd20-f1c230b0bae7'"
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
                 echo ""
             fi
@@ -571,7 +571,7 @@ func_mmmv_userspace_distro_t1_declare_alias_cd_t1(){
                 echo -e "\e[31mThe value of the S_FP_FOLDER_PATH_CANDIDATE is an empty string\e[39m,"
                 echo "but it is expected to be a full path to a folder."
                 echo "Leaving at least one alias undefined."
-                echo "GUID=='211d9631-c3bd-47a4-854c-c22360c19ae7'"
+                echo "GUID=='24b76041-b8d7-435b-b050-f1c230b0bae7'"
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
                 echo ""
             fi
@@ -586,12 +586,12 @@ func_mmmv_userspace_distro_t1_declare_alias_cd_t1(){
             #--------------------------------------------------------------
             func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
                 "$S_FP_FOLDER_PATH_CANDIDATE" \
-                "f8b435d3-bf7d-4755-bf4d-c22360c19ae7" \
+                "1c176933-4714-489c-b821-f1c230b0bae7" \
                 "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
             if [ "$SB_VERIFICATION_FAILED" == "t" ]; then
                 if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                     echo "Leaving at least one alias undefined."
-                    echo "GUID=='a44aa69a-c6e6-45d2-b1bc-c22360c19ae7'"
+                    echo "GUID=='2710ec50-629e-44cf-9f10-f1c230b0bae7'"
                     if [ "$S_GUID_CANDIDATE" != "" ]; then
                         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
                     fi
@@ -638,7 +638,7 @@ func_mmmv_userspace_distro_t1_declare_alias_cd_t1(){
                     echo "current user or the pwd-value in it differs from the"
                     echo "path given to this Bash function."
                     echo "Leaving at least one alias undefined."
-                    echo "GUID=='c2b55381-c277-41df-95cc-c22360c19ae7'"
+                    echo "GUID=='9923a493-9c52-4aeb-a320-f1c230b0bae7'"
                     if [ "$S_GUID_CANDIDATE" != "" ]; then
                         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
                     fi
@@ -653,11 +653,11 @@ func_mmmv_userspace_distro_t1_declare_alias_cd_t1(){
     fi #-------------------------------------------------------------------
     func_mmmv_verify_sb_t_f_but_do_not_exit_t2 \
         "$SB_OK2ATTEMPT" "SB_OK2ATTEMPT" \
-        "f6770375-a304-46c5-9d5d-c22360c19ae7"
+        "d113b9bb-ea42-46d2-9b11-f1c230b0bae7"
     #----------------------------------------------------------------------
     func_mmmv_verify_sb_t_f_but_do_not_exit_t2 \
         "$SB_VERIFICATION_FAILED_LOCAL" "SB_VERIFICATION_FAILED_LOCAL" \
-        "4f668b53-5207-4439-913d-c22360c19ae7"
+        "126286d4-4447-4fe5-a911-f1c230b0bae7"
     if [ "$SB_VERIFICATION_FAILED" == "t" ]; then
         SB_VERIFICATION_FAILED_LOCAL="t"
     fi
@@ -669,21 +669,21 @@ func_mmmv_userspace_distro_t1_declare_alias_cd_t1(){
 #func_mmmv_userspace_distro_t1_declare_alias_cd_t1 \
 #    "mmmv_nonsense_01" \
 #    "/root" \
-#    "81847e8c-53dc-4b59-bd2d-c22360c19ae7"
+#    "a0c4d4d1-46f2-46a2-9a31-f1c230b0bae7"
 #
 #func_mmmv_userspace_distro_t1_declare_alias_cd_t1 \
 #    "mmmv_nonsense_02" \
 #    "/tmp/olematu" \
-#    "27e8841a-efb9-42f0-a5bd-c22360c19ae7"
+#    "d18d47a8-c19a-487a-8c21-f1c230b0bae7"
 #
 #func_mmmv_userspace_distro_t1_declare_alias_cd_t1 \
 #    "mmmv_nonsense_03" \
 #    "$MMMV_USERSPACE_DISTRO_T1_HOME/mmmv/etc/common_bashrc/common_bashrc_main.bash" \
-#    "fd134f0b-5191-451e-ab5d-c22360c19ae7"
+#    "2bacb001-c717-4c8f-b131-f1c230b0bae7"
 #
 #--------------------------------------------------------------------------
 S_FP_0="$S_FP_DIR/subparts/general/_bashrc_subpart_func_core_t3c"
-func_mmmv_include_bashfile_if_possible_t2 "$S_FP_0" "5b833a61-2dd2-4c37-8e3d-c22360c19ae7"
+func_mmmv_include_bashfile_if_possible_t2 "$S_FP_0" "52e47926-7fc7-457c-8a51-f1c230b0bae7"
 func_mmmv_report_missing_from_path_and_do_NOT_exit_t1 "grep"
 #--------------------------------------------------------------------------
 S_WHOAMI="`whoami`"
@@ -793,10 +793,10 @@ func_add_rust_applications_2_PATH(){
             #----------------------------------------
             func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
                 "$S_FP_0" \
-                "27f02d23-04c2-4b28-a93d-c22360c19ae7"
+                "939826c4-dbc6-46f4-9a51-f1c230b0bae7"
             #----------------------------------------
             func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-                "$S_FP_1" "31dbcdc4-8e81-4e7c-b55d-c22360c19ae7" \
+                "$S_FP_1" "5f204bb5-c3c8-486f-b251-f1c230b0bae7" \
                 "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
             if [ -e "$S_FP_1" ]; then
                 if [ ! -d "$S_FP_1" ]; then
@@ -808,7 +808,7 @@ func_add_rust_applications_2_PATH(){
     else
         if [ -h "$S_FP_0" ]; then # broken symlink
             func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-                "$S_FP_0" "177f3742-ec2e-4116-be4d-c22360c19ae7" \
+                "$S_FP_0" "cc118de5-31d9-4c39-a031-f1c230b0bae7" \
                 "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
         fi
     fi
@@ -838,7 +838,7 @@ MMMV_USERSPACE_DISTRO_T1_HOME_USERDECLARED="$MMMV_USERSPACE_DISTRO_T1_HOME"
 # for that reason the path is derived:
 S_TMP_0="`cd $S_FP_DIR/../../../ ; pwd`"
 func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-    "$S_TMP_0" "11033883-5626-461b-942d-c22360c19ae7" \
+    "$S_TMP_0" "39a79063-e61f-4367-9320-f1c230b0bae7" \
     "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
 if [ "$SB_VERIFICATION_FAILED" == "t" ]; then
     if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
@@ -849,7 +849,7 @@ if [ "$SB_VERIFICATION_FAILED" == "t" ]; then
         echo ""
         echo "    MMMV_USERSPACE_DISTRO_T1_HOME:=$MMMV_USERSPACE_DISTRO_T1_HOME"
         echo ""
-        echo "GUID=='4f2c19e4-897c-4b97-b45c-c22360c19ae7'"
+        echo "GUID=='1d293d15-0762-4a31-b420-f1c230b0bae7'"
         echo ""
     fi
 else
@@ -860,14 +860,14 @@ else
             echo ""
             echo "     SB_VERIFICATION_FAILED==\"$SB_VERIFICATION_FAILED\" "
             echo ""
-            echo "GUID=='536824c5-4a1f-4fc2-a93c-c22360c19ae7'"
+            echo "GUID=='2b1563b4-13ab-4aa0-a760-f1c230b0bae7'"
             echo ""
         fi
     fi
     export MMMV_USERSPACE_DISTRO_T1_HOME="$S_TMP_0"
     S_TMP_1="$MMMV_USERSPACE_DISTRO_T1_HOME/mmmv/bin"
     func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-        "$S_TMP_1" "e68fe3d4-5e23-49ad-942d-c22360c19ae7" \
+        "$S_TMP_1" "aaf3deae-79ad-45c2-96f0-f1c230b0bae7" \
         "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         Z_PATH="$S_TMP_1:$Z_PATH"
@@ -887,12 +887,12 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_HOME_USERDECLARED" != "" ]; then
             echo "    $MMMV_USERSPACE_DISTRO_T1_HOME"
             echo ""
             echo -e "\e[31mdiffer\e[39m. Using the derived version."
-            echo "GUID=='64bc76df-ce8b-4e45-be5c-c22360c19ae7'"
+            echo "GUID=='5d732164-d783-458e-a840-f1c230b0bae7'"
             echo ""
         fi
         func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
             "$MMMV_USERSPACE_DISTRO_T1_HOME_USERDECLARED" \
-            "e802e813-b257-4806-b86d-c22360c19ae7" \
+            "4cebe274-591e-4e70-ab20-f1c230b0bae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     fi
 fi
@@ -900,13 +900,13 @@ fi
 export MMMV_USERSPACE_DISTRO_T1_LINUX_WSL="$MMMV_USERSPACE_DISTRO_T1_HOME/mmmv/operating_system_specific/Linux_WSL"
 func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
     "$MMMV_USERSPACE_DISTRO_T1_LINUX_WSL" \
-    "eb20e474-cf86-4326-a36c-c22360c19ae7" \
+    "21dcfe0c-8bdb-47e4-8d10-f1c230b0bae7" \
     "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
 #-------------------
 export MMMV_USERSPACE_DISTRO_T1_LINUX_ANDROID_TERMUX="$MMMV_USERSPACE_DISTRO_T1_HOME/mmmv/operating_system_specific/Linux_Android_Termux"
 func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
     "$MMMV_USERSPACE_DISTRO_T1_LINUX_ANDROID_TERMUX" \
-    "15aa8e45-10b9-4b93-8d2c-c22360c19ae7" \
+    "65b9a6e4-d56c-4d99-8830-f1c230b0bae7" \
     "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
 #--------------------------------------------------------------------------
 export MMMV_USERSPACE_DISTRO_T1_USER_TMP="/tmp"
@@ -938,7 +938,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_USER_TMP" == "/tmp" ]; then
             echo "for creating a symlink "
             S_TMP_0="_tmp_"
             echo "    /home/$S_WHOAMI/tmp_  -->  /tmp/$S_WHOAMI$S_TMP_0 "
-            echo "GUID=='a3bc21a3-b137-4e84-861c-c22360c19ae7'"
+            echo "GUID=='545970b1-fc6f-4e03-9f10-f1c230b0bae7'"
             echo ""
         fi
     fi
@@ -947,7 +947,7 @@ fi
 if [ -e "/usr/sbin" ]; then
     # The
     func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-        "/usr/sbin" "13d65a41-8351-443b-825c-c22360c19ae7" \
+        "/usr/sbin" "dcf2dbc8-31fc-42aa-ae50-f1c230b0bae7" \
         "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     # is for displaying an error message, if the "/usr/sbin" is not a folder.
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
@@ -959,7 +959,7 @@ if [ -e "/usr/sbin" ]; then
                 echo -e "\e[31m The function \e[39m"
                 echo -e "\e[31m func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1(...) \e[39m"
                 echo -e "\e[31m is flawed. \e[39m"
-                echo "GUID=='39900bb3-875e-4ae0-895c-c22360c19ae7'"
+                echo "GUID=='f982ae41-4f11-4700-8430-f1c230b0bae7'"
                 echo ""
             fi
         fi
@@ -980,7 +980,7 @@ if [ -e "$S_FP_0" ]; then
         Z_PATH="$S_FP_0:$Z_PATH"
     else
         func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-            "$S_FP_0" "3d7bdae3-a826-40c8-a12c-c22360c19ae7" \
+            "$S_FP_0" "d30cf468-2447-469e-bd30-f1c230b0bae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     fi
 #else
@@ -1025,7 +1025,7 @@ if [ -e "$S_FP_0" ]; then
     else
         # The
         func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-            "$S_FP_0" "4b0a7f11-38c2-49e2-af3c-c22360c19ae7" \
+            "$S_FP_0" "291bcaf4-444a-4009-9330-f1c230b0bae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
         # is here for outputting an error message.
     fi
@@ -1050,7 +1050,7 @@ if [ "$SB_MMMV_CRE_TEMPORARY_FILE_T1_EXISTS_ON_PATH" == "" ]; then
             # for Linux (WSL) and Android Linux.
             #--------------------------------------------------------------
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "mmmv_cre_temporary_file_t1" "d4fb7148-6d83-406b-962c-c22360c19ae7"
+                "mmmv_cre_temporary_file_t1" "52ee0c61-3c66-49d0-ac10-f1c230b0bae7"
             #--------------------------------------------------------------
             if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "f" ]; then
                 if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
@@ -1088,7 +1088,7 @@ if [ "$SB_MMMV_CRE_TEMPORARY_FILE_T1_EXISTS_ON_PATH" == "" ]; then
                             echo "2023 mainstream Linux distributions the sync command is"
                             echo "needed in Bash scripts to make sure that a newly created"
                             echo "file is fully present at the file system for reading."
-                            echo "GUID=='516f9249-8aef-4537-933c-c22360c19ae7'"
+                            echo "GUID=='9697b682-b652-4517-9220-f1c230b0bae7'"
                             echo ""
                         fi
                     fi
@@ -1198,7 +1198,7 @@ if [ "$S_TMP_0" == "" ]; then
             echo "and its initialization to \"$S_TEXTFILE_EDITOR_COMMANDLINE_PROGRAM_NAME\" "
             echo "failed because the \"$S_TEXTFILE_EDITOR_COMMANDLINE_PROGRAM_NAME\""
             echo "is missing from PATH."
-            echo "GUID=='4455dde3-6b7b-4014-b44c-c22360c19ae7'"
+            echo "GUID=='114e7c21-a491-4f74-9750-f1c230b0bae7'"
             echo ""
         fi
     fi
@@ -1248,7 +1248,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "t" ]; then
         export MMMV_USERSPACE_DISTRO_T1_LINUX_WSL_BIN="$MMMV_USERSPACE_DISTRO_T1_LINUX_WSL/bin"
         func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
             "$MMMV_USERSPACE_DISTRO_T1_LINUX_WSL_BIN" \
-            "077a0eea-ce11-458f-a9fc-c22360c19ae7" \
+            "cb610334-d352-403c-b010-f1c230b0bae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
         if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
             Z_PATH="$MMMV_USERSPACE_DISTRO_T1_LINUX_WSL_BIN:$Z_PATH"
@@ -1260,7 +1260,7 @@ fi
 export MMMV_USERSPACE_DISTRO_T1_LINUX_GENERAL_ONLY="$MMMV_USERSPACE_DISTRO_T1_HOME/mmmv/operating_system_specific/Linux_general_only"
 func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
     "$MMMV_USERSPACE_DISTRO_T1_LINUX_GENERAL_ONLY" \
-    "45ecce3a-46e8-4161-b0bc-c22360c19ae7" \
+    "2f3001d2-942e-4f83-8630-f1c230b0bae7" \
     "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
 if [ "$SB_OPERATINGSYSTEM_BSD" == "f" ]; then
     if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
@@ -1269,7 +1269,7 @@ if [ "$SB_OPERATINGSYSTEM_BSD" == "f" ]; then
             export MMMV_USERSPACE_DISTRO_T1_LINUX_GENERAL_ONLY_BIN="$MMMV_USERSPACE_DISTRO_T1_LINUX_GENERAL_ONLY/bin"
             func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
                 "$MMMV_USERSPACE_DISTRO_T1_LINUX_GENERAL_ONLY_BIN" \
-                "1256f931-dc7b-4a2a-974c-c22360c19ae7" \
+                "049bcafd-627b-427d-9360-f1c230b0bae7" \
                 "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
             if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
                 Z_PATH="$MMMV_USERSPACE_DISTRO_T1_LINUX_GENERAL_ONLY_BIN:$Z_PATH"
@@ -1282,7 +1282,7 @@ fi
 if [ "$SB_RUBY_EXISTS_ON_PATH" == "t" ]; then
     S_TMP_0="$MMMV_USERSPACE_DISTRO_T1_HOME/mmmv/bin/mmmv_polish_ABC_2_B_C_A_exec_t1" # is written in Ruby
     func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-        "$S_TMP_0" "65654ac2-d3ff-4f74-8b5c-c22360c19ae7" \
+        "$S_TMP_0" "033c3799-49a8-41af-ba80-f1c230b0bae7" \
         "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         # The space at the next line beofero the "; S_ERROR_CODE=..." is important.
@@ -1317,7 +1317,7 @@ func_mmmv_userspace_distro_t1_include_optional_bashrc_supbpart_that_is_host_spec
                 echo -e "\e[31mThe ~/.bashrc or some subpart of it is flawed. \e[39m"
                 echo "    SB_PRE_POGRAM_AVAILABILITY_CHECKS==\"$SB_PRE_POGRAM_AVAILABILITY_CHECKS\""
                 echo ""
-                echo "GUID=='616ed2df-e194-4dba-885a-c22360c19ae7'"
+                echo "GUID=='4567128f-2454-4f92-895e-f1c230b0bae7'"
                 echo ""
             fi
         fi
@@ -1342,7 +1342,7 @@ func_mmmv_userspace_distro_t1_include_optional_bashrc_supbpart_that_is_host_spec
                 # The
                 func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
                     "$S_FP_0" \
-                    "35789a54-2886-4050-995c-c22360c19ae7" \
+                    "1beea574-7a26-4f25-9910-f1c230b0bae7" \
                     "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
                 # is here to conditionally display an error message.
             fi
@@ -1357,7 +1357,7 @@ func_mmmv_userspace_distro_t1_include_optional_bashrc_supbpart_that_is_host_spec
                     echo ""
                     echo "that You might find useful for storing "
                     echo "host specific general ~/.bashrc subpart code."
-                    echo "GUID=='240cb838-f6fa-43fa-96ca-c22360c19ae7'"
+                    echo "GUID=='60472235-11ef-437b-8e3e-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1390,7 +1390,7 @@ func_mmmv_userspace_distro_t1_initialize_nonuserspecific_flagfiles_folder_t1(){
                     echo -e "references\e[31m nothing\e[39m, but "
                 fi
                 echo "it is supposed to reference a folder."
-                echo "GUID=='5c6a5ff4-448c-49bd-851a-c22360c19ae7'"
+                echo "GUID=='7f422515-d28e-4e31-bd4e-f1c230b0bae7'"
                 echo ""
             fi
         else
@@ -1408,7 +1408,7 @@ func_mmmv_userspace_distro_t1_initialize_nonuserspecific_flagfiles_folder_t1(){
                         echo -e "references\e[31m a file\e[39m, but "
                     fi
                     echo "it is supposed to reference a folder."
-                    echo "GUID=='456dc0c4-2b38-4312-9c4a-c22360c19ae7'"
+                    echo "GUID=='454aaf41-326f-40d2-b42d-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1423,7 +1423,7 @@ func_mmmv_userspace_distro_t1_initialize_nonuserspecific_flagfiles_folder_t1(){
             if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                 echo ""
                 echo -e "\e[31mCode at the $HOME/.bashrc subpart that outputs this message is flawed.\e[39m"
-                echo "GUID=='57bc81a3-f35c-495a-ac29-c22360c19ae7'"
+                echo "GUID=='5e2ca3f4-67c5-4d67-b65d-f1c230b0bae7'"
                 echo ""
             fi
         fi
@@ -1454,7 +1454,7 @@ func_mmmv_userspace_distro_t1_initialize_nonuserspecific_flagfiles_folder_t1(){
                     echo -e "    $S_FP_FLAGFILES_FOR_ALL_USERS "
                     echo ""
                     echo "is a broken symlink, but a folder is expected."
-                    echo "GUID=='0444cd96-4a8b-4141-83e9-c22360c19ae7'"
+                    echo "GUID=='4f5015a3-5325-41de-954d-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1473,7 +1473,7 @@ func_mmmv_userspace_distro_t1_initialize_nonuserspecific_flagfiles_folder_t1(){
                         echo "is a file, but"
                     fi
                     echo "a folder is expected."
-                    echo "GUID=='f05e4ca5-5230-4a7e-8949-c22360c19ae7'"
+                    echo "GUID=='22813361-e762-4248-b25d-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1488,7 +1488,7 @@ func_mmmv_userspace_distro_t1_initialize_nonuserspecific_flagfiles_folder_t1(){
             if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                 echo ""
                 echo -e "\e[31mCode at the $HOME/.bashrc subpart that outputs this message is flawed.\e[39m"
-                echo "GUID=='3eb2f374-6565-4936-8339-c22360c19ae7'"
+                echo "GUID=='16714442-1914-44d0-ba3d-f1c230b0bae7'"
                 echo ""
             fi
         else
@@ -1533,13 +1533,13 @@ func_mmmv_userspace_distro_t1_alias_admin_create_home_tmp_t1(){
                     func_mmmv_wait_and_sync_t1
                 fi
                 func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-                    "$S_FP_GLOBALTMP" "53327003-aea0-4f47-9f5a-c22360c19ae7" \
+                    "$S_FP_GLOBALTMP" "30f96c91-cc41-4493-865e-f1c230b0bae7" \
                     "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
             else
                 if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                     echo ""
                     echo -e "$S_FP_GLOBALTMP is a\e[31m broken symlink \e[39m."
-                    echo "GUID=='27668c23-8700-4931-a649-c22360c19ae7'"
+                    echo "GUID=='a5cff48f-8e43-4249-9e8d-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1568,7 +1568,7 @@ func_mmmv_userspace_distro_t1_alias_admin_create_home_tmp_t1(){
                                 echo "    $S_FP_USERTMP"
                                 echo "that would point to to "
                                 echo "    $S_FP_GLOBALTMP"
-                                echo "GUID=='8ae67a52-2ef5-4214-bb39-c22360c19ae7'"
+                                echo "GUID=='20439091-8c1e-491c-aa4d-f1c230b0bae7'"
                                 echo ""
                             fi
                         fi
@@ -1576,7 +1576,7 @@ func_mmmv_userspace_distro_t1_alias_admin_create_home_tmp_t1(){
                         if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                             echo ""
                             echo -e "$S_FP_USERTMP is a\e[31m broken symlink \e[39m."
-                            echo "GUID=='83cda492-9e45-4df7-9f29-c22360c19ae7'"
+                            echo "GUID=='336a6256-d5b1-43b9-8d1d-f1c230b0bae7'"
                             echo ""
                         fi
                     fi
@@ -1674,7 +1674,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_file_if_local_rc_missing_
                 echo "    $S_FP_CENTRAL "
                 echo ""
                 echo "is a broken symlink."
-                echo "GUID=='f64c7405-5cfb-4535-aa59-c22360c19ae7'"
+                echo "GUID=='8572fa4b-2b03-410e-87dd-f1c230b0bae7'"
                 echo ""
             fi
         else
@@ -1688,7 +1688,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_file_if_local_rc_missing_
                     echo ""
                     echo "is a symlink to a folder, but "
                     echo "it must be a file or a symlink to a file."
-                    echo "GUID=='274de8f4-c584-42c5-8259-c22360c19ae7'"
+                    echo "GUID=='554d11b4-2326-4659-854d-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1703,7 +1703,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_file_if_local_rc_missing_
                 echo "    $S_FP_CENTRAL "
                 echo ""
                 echo "is missing."
-                echo "GUID=='13c90c31-51c2-436b-a429-c22360c19ae7'"
+                echo "GUID=='21b2e365-73c0-4d6c-a14c-f1c230b0bae7'"
                 echo ""
             fi
         else
@@ -1716,7 +1716,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_file_if_local_rc_missing_
                     echo "    $S_FP_CENTRAL "
                     echo ""
                     echo "is a folder, but it must be a file or a symlink to a file."
-                    echo "GUID=='b46cbc1f-ccf7-4235-90f8-c22360c19ae7'"
+                    echo "GUID=='4b7a60b3-f395-495d-a25c-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1740,7 +1740,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_file_if_local_rc_missing_
                         echo ""
                         echo "is a symlink to a folder, but "
                         echo "it must be a file or a symlink to a file."
-                        echo "GUID=='f2f282e8-c077-44ae-9c58-c22360c19ae7'"
+                        echo "GUID=='58f47682-9afc-4d51-b75c-f1c230b0bae7'"
                         echo ""
                     fi
                 fi
@@ -1757,7 +1757,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_file_if_local_rc_missing_
                         echo ""
                         echo "is a folder, but it must be "
                         echo "a file or a symlink to a file."
-                        echo "GUID=='137d5c6c-c1c4-41b3-9248-c22360c19ae7'"
+                        echo "GUID=='49742184-2cdd-4726-bc5c-f1c230b0bae7'"
                         echo ""
                     fi
                 fi
@@ -1780,7 +1780,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_file_if_local_rc_missing_
                     echo ""
                     echo "    $S_FP_CENTRAL "
                     echo ""
-                    echo "GUID=='28674512-3a6b-4e64-b148-c22360c19ae7'"
+                    echo "GUID=='4d468275-30f0-4209-ad7c-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1793,7 +1793,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_file_if_local_rc_missing_
                     echo "    $S_FP_LOCAL "
                     echo ""
                     echo "is missing."
-                    echo "GUID=='14517881-c960-489d-8c58-c22360c19ae7'"
+                    echo "GUID=='388feea5-712d-4995-a94c-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1821,7 +1821,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_folder_if_local_rc_missin
                 echo "    $S_FP_CENTRAL "
                 echo ""
                 echo "is a broken symlink."
-                echo "GUID=='5e63fbf1-8846-4483-a548-c22360c19ae7'"
+                echo "GUID=='d1476f27-eb38-4a95-855c-f1c230b0bae7'"
                 echo ""
             fi
         else
@@ -1835,7 +1835,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_folder_if_local_rc_missin
                     echo ""
                     echo "is a symlink to a file, but "
                     echo "it must be a folder or a symlink to a folder."
-                    echo "GUID=='7402a792-e85e-49b5-8f58-c22360c19ae7'"
+                    echo "GUID=='45956a94-cbd7-450b-a53c-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1850,7 +1850,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_folder_if_local_rc_missin
                 echo "    $S_FP_CENTRAL "
                 echo ""
                 echo "is missing."
-                echo "GUID=='bc96e921-f2b1-43db-bf28-c22360c19ae7'"
+                echo "GUID=='e3867d75-4c7f-4721-943c-f1c230b0bae7'"
                 echo ""
             fi
         else
@@ -1863,7 +1863,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_folder_if_local_rc_missin
                     echo "    $S_FP_CENTRAL "
                     echo ""
                     echo "is a file, but it must be a folder or a symlink to a folder."
-                    echo "GUID=='5901b485-6ddc-425d-be18-c22360c19ae7'"
+                    echo "GUID=='1f2ffe82-da0b-441e-804c-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1887,7 +1887,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_folder_if_local_rc_missin
                         echo ""
                         echo "is a symlink to a file, but "
                         echo "it must be a folder or a symlink to a folder."
-                        echo "GUID=='4f23c371-2d57-4c0e-8828-c22360c19ae7'"
+                        echo "GUID=='36781742-600c-44db-8e4c-f1c230b0bae7'"
                         echo ""
                     fi
                 fi
@@ -1904,7 +1904,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_folder_if_local_rc_missin
                         echo ""
                         echo "is a file, but it must be "
                         echo "a folder or a symlink to a folder."
-                        echo "GUID=='a13dda98-2472-4536-98c8-c22360c19ae7'"
+                        echo "GUID=='560abf42-391a-4ae8-865c-f1c230b0bae7'"
                         echo ""
                     fi
                 fi
@@ -1927,7 +1927,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_folder_if_local_rc_missin
                     echo ""
                     echo "    $S_FP_CENTRAL "
                     echo ""
-                    echo "GUID=='415306e8-7daa-4f15-b258-c22360c19ae7'"
+                    echo "GUID=='55525bd7-9932-42ba-b37c-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1940,7 +1940,7 @@ func_mmmv_userspace_distro_t1_create_link_2_central_rc_folder_if_local_rc_missin
                     echo "    $S_FP_LOCAL "
                     echo ""
                     echo "is missing."
-                    echo "GUID=='e28e2758-d0d5-4fad-8238-c22360c19ae7'"
+                    echo "GUID=='8cff9f45-3322-4167-a62b-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -1984,7 +1984,7 @@ if [ -e "$S_FP_FONTS_HOME" ]; then
     else
         # Outputs an error message.
         func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-            "$S_FP_FONTS_HOME" "2b490962-c9a1-458a-b64a-c22360c19ae7" \
+            "$S_FP_FONTS_HOME" "1be1a363-7ab3-437e-862e-f1c230b0bae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     fi
 fi
@@ -2007,7 +2007,7 @@ if [ "$SB_S_FP_FONTS_HOME_EXISTS_BEFORE_SYMLINK_CREATION_ATTEMPT" == "f" ]; then
         else
             # Outputs an error message.
             func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-                "$S_FP_FONTS_HOME" "729c5f26-e630-43e6-837a-c22360c19ae7" \
+                "$S_FP_FONTS_HOME" "1b5af5a1-bdb3-47e0-be1d-f1c230b0bae7" \
                 "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
         fi
     fi
@@ -2022,7 +2022,7 @@ if [ -e "$S_FP_0" ]; then
     else
         # The
         func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-            "$S_FP_0" "462f5515-3ada-4d20-8259-c22360c19ae7" \
+            "$S_FP_0" "55b71681-05ee-4fd0-a14d-f1c230b0bae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
         # is here for outputting an error message.
     fi
@@ -2034,7 +2034,7 @@ if [ -e "$S_FP_0" ]; then
     else
         # The
         func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-            "$S_FP_0" "e3859088-3e57-4167-9f19-c22360c19ae7" \
+            "$S_FP_0" "830593c1-514d-44d5-a32d-f1c230b0bae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
         # is here for outputting an error message.
     fi
@@ -2079,7 +2079,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_FP_RAM_PARTITION_64K" == "" ]; then
                 echo -e "benefit of using a RAM partition for temporary files in stead of"
                 echo -e "storing them at a non-RAM storage device is a reduction of IO of the"
                 echo -e "non-RAM storage device."
-                echo "GUID=='491ba292-bd6b-469b-ad27-c22360c19ae7'"
+                echo "GUID=='1ba4b434-380b-4315-8e1b-f1c230b0bae7'"
                 echo ""
                 #--------------------------------------------------------------
             fi
@@ -2100,7 +2100,7 @@ else
                 echo -e "points to a nonexistent folder\e[39m. "
             fi
             echo -e "Undeclaring the MMMV_USERSPACE_DISTRO_T1_FP_RAM_PARTITION_64K ."
-            echo "GUID=='855c596c-d95e-4271-9057-c22360c19ae7'"
+            echo "GUID=='06e3494f-1324-474c-839b-f1c230b0bae7'"
             echo ""
         fi
         unset MMMV_USERSPACE_DISTRO_T1_FP_RAM_PARTITION_64K
@@ -2118,7 +2118,7 @@ else
                 fi
                 echo -e "a folder or a symlink to a folder is expected."
                 echo -e "Undeclaring the MMMV_USERSPACE_DISTRO_T1_FP_RAM_PARTITION_64K ."
-                echo "GUID=='b4bbe491-5d4c-463f-8d37-c22360c19ae7'"
+                echo "GUID=='26677a15-8e55-4cb7-823b-f1c230b0bae7'"
                 echo ""
             fi
             unset MMMV_USERSPACE_DISTRO_T1_FP_RAM_PARTITION_64K # at the end to avoid deleting before symlink test.
@@ -2193,7 +2193,7 @@ func_mmmv_userspace_distro_t1_try_to_remove_duplicate_paths_and_put_paths_to_hom
                 if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                     echo ""
                     echo -e "\e[31mCode at the $HOME/.bashrc subpart that outputs this message is flawed.\e[39m"
-                    echo "GUID=='29ac6ba5-4697-4f93-9847-c22360c19ae7'"
+                    echo "GUID=='ab15af1b-e11b-41b6-b45b-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -2212,7 +2212,7 @@ func_mmmv_userspace_distro_t1_try_to_remove_duplicate_paths_and_put_paths_to_hom
                 if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                     echo ""
                     echo -e "\e[31mCode at the $HOME/.bashrc subpart that outputs this message is flawed.\e[39m"
-                    echo "GUID=='23d5cac5-c71f-46ff-b617-c22360c19ae7'"
+                    echo "GUID=='369db953-9bf1-4cda-ba5b-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -2231,7 +2231,7 @@ func_mmmv_userspace_distro_t1_try_to_remove_duplicate_paths_and_put_paths_to_hom
                 if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                     echo ""
                     echo -e "\e[31mCode at the $HOME/.bashrc subpart that outputs this message is flawed.\e[39m"
-                    echo "GUID=='15dc14ec-8c05-4973-ae57-c22360c19ae7'"
+                    echo "GUID=='598f1851-9ef2-492d-8e5b-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -2250,7 +2250,7 @@ func_mmmv_userspace_distro_t1_try_to_remove_duplicate_paths_and_put_paths_to_hom
                 if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                     echo ""
                     echo -e "\e[31mCode at the $HOME/.bashrc subpart that outputs this message is flawed.\e[39m"
-                    echo "GUID=='1c025524-859f-4c48-b327-c22360c19ae7'"
+                    echo "GUID=='d17b23ce-e607-43ee-872b-f1c230b0bae7'"
                     echo ""
                 fi
             fi
@@ -2269,7 +2269,7 @@ func_mmmv_userspace_distro_t1_try_to_remove_duplicate_paths_and_put_paths_to_hom
                 if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                     echo ""
                     echo -e "\e[31mCode at the $HOME/.bashrc subpart that outputs this message is flawed.\e[39m"
-                    echo "GUID=='4bb77e22-5a5f-4ff8-a657-c22360c19ae7'"
+                    echo "GUID=='e2bd6305-ed91-4291-971b-f1c230b0bae7'"
                     echo ""
                 fi
             fi
