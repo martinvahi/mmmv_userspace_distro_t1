@@ -27,7 +27,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_BASHRC_PREFIX_LOAD_MODE_T1" != "mode_ok_to_load"
         echo ""
     fi
     echo -e "\e[31mExiting with an error code $S_ERR_CODE\e[39m ."
-    echo "GUID=='522760f0-f73d-4551-83c7-a33221c0bae7'"
+    echo "GUID=='221d2572-36e3-4e2f-84a7-3220c081bae7'"
     echo ""
     exit $S_ERR_CODE # exit with an error
 fi
@@ -42,7 +42,7 @@ func_first_use_warning(){
     echo ""
     echo "so that it matches Your setup. This message has been "
     echo "displayed from Bash code that resides near the following GUID:"
-    echo "GUID=='fd06a32d-15fb-4bf3-91c7-a33221c0bae7'"
+    echo "GUID=='4e4e1255-3418-4ef2-85a7-3220c081bae7'"
     echo "Thank You."
     echo ""
     SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED="f"
@@ -65,12 +65,12 @@ func_declare_OpenJ9_alias_t1(){
     fi
     #----------------------------------------
     func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-        "$MMMV_OPENJ9_HOME" "7df59c51-879d-4454-b3c7-a33221c0bae7" \
+        "$MMMV_OPENJ9_HOME" "7b95fb18-0565-462b-b3a7-3220c081bae7" \
         "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         #----------------------------------------
         func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-            "$S_FP_OPENJ9_CONFIG" "142bc341-206a-485d-92c7-a33221c0bae7" \
+            "$S_FP_OPENJ9_CONFIG" "dcef3336-94d2-4ec2-84a7-3220c081bae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
         if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
             #alias mmmv_ui_add2PATH_Java_OpenJ9_2_envs_t1="export JAVA_HOME=\"$MMMV_OPENJ9_HOME\" ; export PATH=\"$MMMV_OPENJ9_HOME/bin:\$PATH\" ; export MANPATH=\"$MMMV_OPENJ9_HOME/man:\$MANPATH\" ; export LD_LIBRARY_PATH=\"$MMMV_OPENJ9_LD_LIBRARY_PATH:\$LD_LIBRARY_PATH\" ; source \"$S_FP_OPENJ9_CONFIG\" ; "
@@ -97,7 +97,7 @@ func_test_GNU_Core_Utilities_operating_system_distribution_version_and_buildable
         # would clutter this script.
         echo ""
         echo -e "\e[31mThis Bash script is flawed \e[39m."
-        echo "GUID=='2c63f003-5c0b-4a09-a4c7-a33221c0bae7'"
+        echo "GUID=='348a0213-da6b-4b3c-83a7-3220c081bae7'"
         echo ""
     fi
     #----------------------------------------------------------------------
@@ -153,7 +153,7 @@ func_test_GNU_Core_Utilities_operating_system_distribution_version_and_buildable
                                             echo -e "but this script requires a full path of"
                                             echo -e "the \"ls\" that is not derived from the"
                                             echo -e "value of the PATH environment variable."
-                                            echo "GUID=='21f77d31-3122-44e4-97c7-a33221c0bae7'"
+                                            echo "GUID=='da43e723-351f-4593-aba7-3220c081bae7'"
                                             echo ""
                                             #------------------------------
                                         fi
@@ -189,7 +189,7 @@ func_test_GNU_Core_Utilities_operating_system_distribution_version_and_buildable
             echo -e "    https://www.gnu.org/software/coreutils/"
             echo -e "    https://ftp.gnu.org/gnu/coreutils/"
             echo -e ""
-            echo -e "GUID=='29ad0583-3055-433f-91c7-a33221c0bae7'"
+            echo -e "GUID=='d0a6ef68-dddd-435d-b1a7-3220c081bae7'"
             echo ""
             #------------------------------
         fi
@@ -201,7 +201,7 @@ func_test_GNU_Core_Utilities_operating_system_distribution_version_and_buildable
             SB_VERIFICATION_FAILED="t"
             echo ""
             echo -e "\e[31mThe code of this Bash function is flawed.\e[39m."
-            echo "GUID=='1c8afc30-994f-4ffa-92c7-a33221c0bae7'"
+            echo "GUID=='bda2a021-f4fd-4fd4-93a7-3220c081bae7'"
             echo ""
             #--------------------------------------------------------------
         fi
@@ -217,7 +217,7 @@ func_mmmv_userspace_distro_t1_declare_applications_bash_GNU_Core_Utilities_v_9_1
         "ls (GNU coreutils) 9.1"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-            "$S_TMP_0" "a2bd5493-2d50-4361-9bc7-a33221c0bae7"
+            "$S_TMP_0" "6692911b-c61c-48e2-82a7-3220c081bae7"
     fi
 } # func_mmmv_userspace_distro_t1_declare_applications_bash_GNU_Core_Utilities_v_9_1
 
@@ -227,7 +227,7 @@ func_mmmv_userspace_distro_t1_declare_applications_bash_GNU_Core_Utilities_v_9_4
         "ls (GNU coreutils) 9.4"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-            "$S_TMP_0" "709a1942-cb0f-4280-91c7-a33221c0bae7"
+            "$S_TMP_0" "8090be34-55b1-4fca-a4a7-3220c081bae7"
     fi
 } # func_mmmv_userspace_distro_t1_declare_applications_bash_GNU_Core_Utilities_v_9_4
 
@@ -240,7 +240,7 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     if [ "$SB_SH_EXISTS_ON_PATH" == "t" ]; then # TODO: eliminate the if-clause by updating the function below
         SB_MAVEN_EXISTS_ON_PATH="f"
         func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-            "$M2" "17a65f63-ee31-47f0-a5c7-a33221c0bae7"
+            "$M2" "1814a362-6d08-465a-9aa7-3220c081bae7"
         if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
             SB_MAVEN_EXISTS_ON_PATH="t"
             alias mmmv_admin_mvn_download_plugin_org_apache_maven_plugins="nice -n 5 mvn dependency:get -DrepoUrl=mvnrepository.com/artifact/org.apache.maven.plugins "
@@ -249,7 +249,7 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Ruby/v_x_x_x_in_use"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "883b751f-14a9-4691-95c7-a33221c0bae7"
+        "$S_TMP_0" "f3083a72-da1e-4741-91a7-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_RUBY_EXISTS_ON_PATH="t"
     fi
@@ -257,21 +257,21 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #S_TMP_0="$S_FP_APPLICATIONS/rhash/v_1_4_2"
     S_TMP_0="$S_FP_APPLICATIONS/rhash/v_1_4_4"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "e85d92ea-ef54-4b82-92c7-a33221c0bae7"
+        "$S_TMP_0" "fa63441d-da39-474c-82a7-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_RHASH_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/xxHash/v_0_8_3"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "65137832-d894-47f7-81b7-a33221c0bae7"
+        "$S_TMP_0" "99a34355-4ef6-4131-82a7-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_XXHASH_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Par_text_formatter/v_1_53_0"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "6ea2981c-d06f-4e50-91b7-a33221c0bae7"
+        "$S_TMP_0" "5ec1c0d1-cad8-4a10-a197-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_PAR_TEXT_FORMATTER_EXISTS_ON_PATH="t"
         export PARINIT="rTbgqR B=.,?_A_a Q=_s>|" # from the par man page
@@ -280,7 +280,7 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #S_TMP_0="$S_FP_APPLICATIONS/glimpse_search_engine/v_4_18_6"
     S_TMP_0="$S_FP_APPLICATIONS/glimpse_search_engine/v_4_18_6_modification_01"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "f35ddb15-926e-49b2-b4b7-a33221c0bae7"
+        "$S_TMP_0" "130a49b3-e671-4e38-9a97-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_GLIMPSE_EXISTS_ON_PATH="t"
         SB_GLIMPSEINDEX_EXISTS_ON_PATH="t"
@@ -290,7 +290,7 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/libtool_GNU/v_2_4_6"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "30e9b614-3c2f-4125-94b7-a33221c0bae7"
+        "$S_TMP_0" "5dc30e2a-b034-4500-a197-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_LIBTOOL_EXISTS_ON_PATH="t"
     fi
@@ -307,35 +307,35 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Fossil/v_2_19"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "3ebd3549-0c77-4f4f-a5b7-a33221c0bae7"
+        "$S_TMP_0" "1820b173-79bf-4675-ad97-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_FOSSIL_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/geomyidae_Gopher_server/v2025_05_10"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "1c551631-0e7e-4974-91b7-a33221c0bae7"
+        "$S_TMP_0" "2bc49c4a-c87c-4b41-8197-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_GEOMYIDAE_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/GNU_grep/v_3_11"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "e264b44c-a3f4-424d-a2b7-a33221c0bae7"
+        "$S_TMP_0" "d7300e31-4bf2-4a98-a597-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_GREP_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Silver_Searcher_text_search_program/v2025_09_28_Debian_branch"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "aaf8b342-39dc-475d-b1b7-a33221c0bae7"
+        "$S_TMP_0" "1428e35b-83fb-4029-a597-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_AG_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Zettair_search_engine/v_0_9_4_09_03_modified_by_MV_01"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "9508d32c-373d-4b14-95b7-a33221c0bae7"
+        "$S_TMP_0" "7e56b241-ab6d-4637-8297-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_ZET_EXISTS_ON_PATH="t"
         SB_ZET_CAT_EXISTS_ON_PATH="t"
@@ -345,14 +345,14 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/GNU_sed/v_4_9"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "e73ed927-3a90-4a35-94b7-a33221c0bae7"
+        "$S_TMP_0" "3c7d9895-40ce-4399-a597-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_SED_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/jq_JSON_processing_tool/v2026_07_19"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "f4d4a65f-74b5-40f9-84b7-a33221c0bae7"
+        "$S_TMP_0" "4993de24-5043-4626-a297-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_JQ_EXISTS_ON_PATH="t"
     fi
@@ -360,60 +360,60 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #S_TMP_0="$S_FP_APPLICATIONS/DilloPlus_web_browser/v2024_12_18_DilloPlus"
     S_TMP_0="$S_FP_APPLICATIONS/DilloPlus_web_browser/v2024_12_18_DilloPlus_tweaked_1"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "c878f658-3f17-42aa-a2b7-a33221c0bae7"
+        "$S_TMP_0" "2abf2b1b-8343-4573-9197-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_DILLOPLUS_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/MotionProject_security_camera_software/v_4_6_0_1"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "2ac6ce39-1129-4ed5-a5b7-a33221c0bae7"
+        "$S_TMP_0" "2834ba13-e38e-4ec2-b497-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_MOTIONPROJECT_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/DoubleCommander_file_manager/v_1_1_22"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "32334985-4370-4856-83b7-a33221c0bae7"
+        "$S_TMP_0" "399e37d1-3e04-459e-8197-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_DOUBLECOMMANDER_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Inkscape/v_1_3"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "654f7823-9751-45b8-a5b7-a33221c0bae7"
+        "$S_TMP_0" "9c1d6037-006f-4609-8497-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_INKSCAPE_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/NeoMutt_email_client/v2025_01_13"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "4d13f925-a08b-4e03-b3b7-a33221c0bae7"
+        "$S_TMP_0" "711e64ab-4f8b-46f9-af97-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_NEOMUTT_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/GNU_M4/v_1_4_20"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "847b161b-58ce-42f3-95b7-a33221c0bae7"
+        "$S_TMP_0" "2012fe85-9f1e-497b-9597-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_M4_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     # S_TMP_0="$S_FP_APPLICATIONS/ParaSail/parasail_release_9_3/install"
     # func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-    #     "$S_TMP_0" "94b6862c-da35-4a29-95b7-a33221c0bae7"
+    #     "$S_TMP_0" "a3ef1eb5-fadb-41ea-9e97-3220c081bae7"
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/mmmv_hardwarethreadcount_t1"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "b1507c23-d12d-4c06-a4b7-a33221c0bae7"
+        "$S_TMP_0" "2411fe42-e5ad-41e5-8597-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
        SB_MMMV_HARDWARETHREADCOUNT_T1_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/mmmv_CPUoperationwaster_t1"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "7de9a055-d8d3-462a-84b7-a33221c0bae7"
+        "$S_TMP_0" "1deb8140-96f8-420b-9497-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
        SB_MMMV_CPUOPERATIONWASTER_T1_EXISTS_ON_PATH="t"
     fi
@@ -421,7 +421,7 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     S_TMP_0="$S_FP_APPLICATIONS/CMake/v_3_25_1"
     S_TMP_1="$S_FP_APPLICATIONS/CMake/v_4_4_3"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_1" "12bc4d91-cafc-46b3-a2b7-a33221c0bae7"
+        "$S_TMP_1" "f16fb393-8f31-453e-9497-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         #-------------------------------
         SB_CMAKE_EXISTS_ON_PATH="t"
@@ -438,7 +438,7 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     else
         #-------------------------------
         func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-            "$S_TMP_0" "189d9559-6d14-40d5-b3b7-a33221c0bae7"
+            "$S_TMP_0" "c62af25b-73e7-4059-b297-3220c081bae7"
         if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
             SB_CMAKE_EXISTS_ON_PATH="t"
         fi
@@ -447,7 +447,7 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/AutoGen/v_5_18_16"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "1b425ae3-ad43-4764-93b7-a33221c0bae7"
+        "$S_TMP_0" "90875b47-bb81-465f-9497-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_AUTOGEN_EXISTS_ON_PATH="t"
         #alias mmmv_ui_add2PATH_AutoGen_v_5_18_16="export PATH=\"$S_TMP_0/bin:\$PATH\"; export MANPATH=\"$S_TMP_0/share/man:\$MANPATH\" "
@@ -455,109 +455,109 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Ninja_build_system/v_1_13_1"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "098d5310-fc24-43bd-91b7-a33221c0bae7"
+        "$S_TMP_0" "6ade7552-5195-4371-9897-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_NINJA_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/DRAKON/v2014_08_04_DRAKON"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "2e345068-f7e2-48f5-95b7-a33221c0bae7"
+        "$S_TMP_0" "46f6319b-a229-4fe4-8597-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_DRAKON_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Graphviz/v_13_1_0"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "814d2028-e069-428e-82a7-a33221c0bae7"
+        "$S_TMP_0" "21b655cc-bd0e-489d-b297-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_GRAPHVIZ_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Doxygen/v_1_14_0"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "63a09020-c9fe-4c85-a1a7-a33221c0bae7"
+        "$S_TMP_0" "18e10932-b7e7-4e74-b297-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_DOXYGEN_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/KreativeKorp_Hexcellent_hex_editor/KreativeKorp_Hexcellent_v_1_0_1"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "46840672-3921-4cdf-b3a7-a33221c0bae7"
+        "$S_TMP_0" "40abb931-5665-40e0-b597-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_KREATIVEKORPHEXCELLENT_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Lapce_code_editor/v_0_4_6"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "60194312-55b4-4993-b3a7-a33221c0bae7"
+        "$S_TMP_0" "17101c85-895a-4441-b197-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_LAPCECODEEDITOR_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/KreativeKorp_PowerPaint/2024_12_20_downloaded_KreativeKorp_PowerPaint/src_and_bytecode_compiled_with_OpenJ9_JVM_Java8"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "36fef137-adf9-4a9e-84a7-a33221c0bae7"
+        "$S_TMP_0" "10276e56-9dcf-4322-9597-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_KREATIVEKORPPOWERPAINT_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Logisim/v_2_7_1"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "3a12c471-7c06-4512-8ba7-a33221c0bae7"
+        "$S_TMP_0" "1753ffe1-08dd-4ebf-9797-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_LOGISIM_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/JAVA_gnuplot_GUI/precompiled_with_OpenJ9_Java8"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "a9284df1-9928-43cf-b5a7-a33221c0bae7"
+        "$S_TMP_0" "00c88814-dbb5-458e-a287-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_JAVAGNUPLOTGUI_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/QBE_compiler_backend/v_1_2"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "22597333-e570-41c2-a6a7-a33221c0bae7"
+        "$S_TMP_0" "d9338b59-a1dd-4f9a-a187-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_QBE_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/scdoc/v2025_12_15"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "643baa25-9b69-4c60-a2a7-a33221c0bae7"
+        "$S_TMP_0" "cbc52514-a954-46cd-a487-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_SCDOC_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/tiv/v2023_12_07"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "6f5c4e94-2f58-4443-b2a7-a33221c0bae7"
+        "$S_TMP_0" "1b047ca3-d851-43eb-9d87-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_TIV_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/neofetch/v2021_12_10"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "4c0accc5-b839-4066-b2a7-a33221c0bae7"
+        "$S_TMP_0" "6d8dc252-f600-4359-8387-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_NEOFETCH_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Brother_scanner_utility_brscan/v_0_2_4_4"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "59fef764-02e9-4716-8ba7-a33221c0bae7"
+        "$S_TMP_0" "186a1637-f677-4ae1-b587-3220c081bae7"
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/par2_file_corruption_mitigator/v2023_05_31"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "76ca7535-506b-4407-b5a7-a33221c0bae7"
+        "$S_TMP_0" "4a3fdfc3-11b5-406a-a187-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_PAR2_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/redupe_file_corruption_mitigator/v2024_08_12_redupe"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "d538715a-2f93-4e96-b3a7-a33221c0bae7"
+        "$S_TMP_0" "f2c23aa9-502a-4c48-a487-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_REDUPE_EXISTS_ON_PATH="t"
         export LD_LIBRARY_PATH="$S_TMP_0/lib:$LD_LIBRARY_PATH"
@@ -587,7 +587,7 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #S_TMP_0="$S_FP_APPLICATIONS/ffmpeg/v_2026_01_10_frugal"
     S_TMP_0="$S_FP_APPLICATIONS/ffmpeg/v_2026_01_10_ample"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "f2635424-03c1-419f-b3a7-a33221c0bae7"
+        "$S_TMP_0" "db4c4e27-2e6a-4155-8387-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_FFMPEG_EXISTS_ON_PATH="t"
         export LD_LIBRARY_PATH="$S_TMP_0/lib:$LD_LIBRARY_PATH"
@@ -596,42 +596,42 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/sc-im_spreadsheet_program/v_0_8_4"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "83796a1b-cdac-4c81-a1a7-a33221c0bae7"
+        "$S_TMP_0" "4aa1f881-ce74-45ef-8187-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_SCIMSPREADSHEETPROGRAM_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/calcurse_calendar/v_4_8_2"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "f481da12-a4f7-4418-a5a7-a33221c0bae7"
+        "$S_TMP_0" "7cf1be14-514b-4a78-a387-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_CALCURSE_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/static-web-server_net/v_2_24_1"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "f3d826a3-7d62-47cd-9fa7-a33221c0bae7"
+        "$S_TMP_0" "43091165-f3a3-4417-a487-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_STATICWEBSERVERNET_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Tor/v_0_4_8_15"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "10a0bd31-06bd-4c36-a3a7-a33221c0bae7"
+        "$S_TMP_0" "55db4749-ff51-4dca-b287-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_TOR_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/ncdu/v_1_19"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "b174b059-ce09-4111-9da7-a33221c0bae7"
+        "$S_TMP_0" "45f09e4d-108c-47df-9487-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_NCDU_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/REDUCE_Computer_Algebra_System/v_svn6547"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "2a655011-89f0-431a-93a7-a33221c0bae7"
+        "$S_TMP_0" "a7f439c1-ad11-483b-aa87-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_REDUCE_EXISTS_ON_PATH="t"
     fi
@@ -639,14 +639,15 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #S_TMP_0="$S_FP_APPLICATIONS/Vim/v_8_1"
     S_TMP_0="$S_FP_APPLICATIONS/Vim/2024_06_22_cloned_v_9_1_512"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "537aaa75-80b8-4db1-8ca7-a33221c0bae7"
+        "$S_TMP_0" "84969b2e-128b-4b0b-a487-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_VIM_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
-    S_TMP_0="$S_FP_APPLICATIONS/Geany/v_2_0"
+    #S_TMP_0="$S_FP_APPLICATIONS/Geany/v_2_0"
+    S_TMP_0="$S_FP_APPLICATIONS/Geany/v_2_1_0"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "a6c8bc45-ae63-4a3b-b1a7-a33221c0bae7"
+        "$S_TMP_0" "a991a61c-e2ad-48ab-8387-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_GEANY_EXISTS_ON_PATH="t"
         export LD_LIBRARY_PATH="$S_TMP_0/lib:$LD_LIBRARY_PATH"
@@ -655,77 +656,77 @@ if [ "$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED" == "t" ]; then
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/GNU_Wget/v_1_21"      # wget  from 2020_12_31
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "10a7d824-5306-41da-95a7-a33221c0bae7"
+        "$S_TMP_0" "65967a49-d684-4e73-a387-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_WGET_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/GNU_Wget/v_2_1_0" # wget2 from 2023_08_31
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "12740393-28ab-4696-b1a7-a33221c0bae7"
+        "$S_TMP_0" "c5f87e4f-a374-48be-9387-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_WGET2_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Xdialog/v_2_3_1"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "27238b42-3ebf-436f-b4a7-a33221c0bae7"
+        "$S_TMP_0" "52bcfc45-f218-48bb-9187-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_XDIALOG_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/lrzsz_BBS_X_Y_Z_Modem_file_upload_software/v_0_12_20"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "035f7e17-e3a4-4de1-b1a7-a33221c0bae7"
+        "$S_TMP_0" "35be9b49-5d74-4746-9587-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_LRZSZBBSXYZMODEMFILEUPLOADSOFTWARE_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/Worker_file_manager/v_5_1_0"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "0f74eb4b-3b75-4aee-91a7-a33221c0bae7"
+        "$S_TMP_0" "60271718-d5ed-4aae-9587-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_WORKERFILEMANAGER_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/nnn_file_manager/v_5_0"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "1f34a5e1-dce6-4026-85a7-a33221c0bae7"
+        "$S_TMP_0" "e87ca45e-c25c-4ddb-a287-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_NNNFILEMANAGER_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     #S_TMP_0="$S_FP_APPLICATIONS/lib_openssl/v_3_1_4"
     #func_mmmv_add_lib_2_LD_LIBRARY_PATH_and_include_2_CPATH_t1 \
-    #    "$S_TMP_0" "1a4716ff-3efc-4cfb-85a7-a33221c0bae7"
+    #    "$S_TMP_0" "644d944d-e588-4a92-9187-3220c081bae7"
     #if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
     #    SB_LIBOPENSSL_EXISTS_ON_PATH="t"
     #fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/lib_popt/v_1_19"
     func_mmmv_add_lib_2_LD_LIBRARY_PATH_and_include_2_CPATH_t1 \
-        "$S_TMP_0" "11d2901e-1f78-4c2c-a397-a33221c0bae7"
+        "$S_TMP_0" "4791e595-c116-4741-8387-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_LIBPOPT_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/lib_NetCDF_C/v_4_10_0"
     func_mmmv_add_lib_2_LD_LIBRARY_PATH_and_include_2_CPATH_t1 \
-        "$S_TMP_0" "3497c733-fd9c-4422-b597-a33221c0bae7"
+        "$S_TMP_0" "35595164-ac19-401b-8287-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_LIBNETCDFC_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/lib_jemalloc/v_5_3_0"
     func_mmmv_add_lib_2_LD_LIBRARY_PATH_and_include_2_CPATH_t1 \
-        "$S_TMP_0" "41f77d84-046c-4317-be97-a33221c0bae7"
+        "$S_TMP_0" "3512a623-470f-4cc7-8887-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_LIBJEMALLOC_EXISTS_ON_PATH="t"
     fi
     #----------------------------------------------------------------------
     S_TMP_0="$S_FP_APPLICATIONS/FOX_Toolkit/v_1_7_84"
     func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-        "$S_TMP_0" "4962c410-8fdd-417c-8297-a33221c0bae7"
+        "$S_TMP_0" "ffc05242-ff0b-49ce-a187-3220c081bae7"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         SB_FOXTOOLKIT_EXISTS_ON_PATH="t"
         export LD_LIBRARY_PATH="$S_TMP_0/lib:$LD_LIBRARY_PATH"
@@ -756,7 +757,7 @@ else
         echo ""
         echo -e "\e[31mThis script is flawed.\e[39m"
         echo "SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED == \"$SB_APPLICATION_DECLARATION_SCRIPT_CUSTOMISED\""
-        echo "GUID=='3ed4c145-0183-4270-b3c7-a33221c0bae7'"
+        echo "GUID=='20697017-8435-4f00-b3a7-3220c081bae7'"
         echo ""
         # "exit 1" must not be here, because
         # an exit clause would end the login session.
@@ -787,11 +788,11 @@ if [ -e "$S_FP_0" ]; then
                 #     echo "    $S_FP_1"
                 #     echo ""
                 #     echo -e "\e[31mis a folder\e[39m, but a file is expected."
-                #     echo "GUID=='33b65f44-57fd-4b96-93c7-a33221c0bae7'"
+                #     echo "GUID=='87268f41-9f0b-40a9-91a7-3220c081bae7'"
                 #     echo ""
                 # fi
                 func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-                    "$S_FP_1" "8b6e185f-264b-4467-b397-a33221c0bae7" \
+                    "$S_FP_1" "9aeea632-d7b8-403a-a287-3220c081bae7" \
                     "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
             fi
         else
@@ -804,21 +805,21 @@ if [ -e "$S_FP_0" ]; then
                 #     echo "    $S_FP_1"
                 #     echo ""
                 #     echo -e "\e[31mis a broken symlink\e[39m, but a file is expected."
-                #     echo "GUID=='4357c12e-d9c7-4906-a4b7-a33221c0bae7'"
+                #     echo "GUID=='e319639b-65c0-4ebd-b2a7-3220c081bae7'"
                 #     echo ""
                 # fi
                 func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-                    "$S_FP_1" "23fd2bdd-17a7-4694-ad97-a33221c0bae7" \
+                    "$S_FP_1" "00195641-d030-4300-9287-3220c081bae7" \
                     "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
             fi
             #--------------------------------------------------------------
         fi
     else
         func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-            "$S_FP_0" "a0f82a24-1b05-4551-9497-a33221c0bae7" \
+            "$S_FP_0" "34ff6d42-4e7f-4820-a587-3220c081bae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     fi
 fi
 #==========================================================================
-# S_VERSION_OF_THIS_FILE="cbf0d64e-adc2-4aee-9897-a33221c0bae7"
+# S_VERSION_OF_THIS_FILE="39edcb90-a2a9-4c8c-8177-3220c081bae7"
 #==========================================================================
