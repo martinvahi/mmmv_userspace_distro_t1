@@ -1,0 +1,17 @@
+
+The
+
+    ./Eclipse_Java_Development_Tools_Language_Server_v_1_62_0_published_at_2026_10_13.zip
+
+has been obtained by downloading
+
+    https://www.eclipse.org/downloads/download.php?file=/jdtls/milestones/1.62.0/jdt-language-server-1.62.0-202610131109.tar.gz
+
+on 2026_12 and then repacking it. Its runtime requirement is that the Java version is at least 21.
+
+Some related URLs:
+
+    https://github.com/eclipse/eclipse.jdt.ls
+    https://download.eclipse.org/jdtls/milestones/?d
+    https://projects.eclipse.org/projects/eclipse.jdt.ls
+

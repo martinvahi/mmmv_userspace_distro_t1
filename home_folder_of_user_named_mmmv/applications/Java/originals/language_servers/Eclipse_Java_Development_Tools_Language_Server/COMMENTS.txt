@@ -1,0 +1,23 @@
+
+As of 2026_12 the Eclipse Java Language Server (command line program named "jdtls")
+
+    https://github.com/eclipse/eclipse.jdt.ls
+    https://download.eclipse.org/jdtls/milestones/?d
+    https://projects.eclipse.org/projects/eclipse.jdt.ls
+
+is a blob-oriented project that can't be easily built.
+
+    https://github.com/eclipse-jdtls/eclipse.jdt.ls/issues/3888
+    ----start--of--citation--of--GitHub--user--datho7561--id-est--David_Thompson(datho7561.dev)
+    ...the build system for this project isn't simple, and
+    its especially hard to rebuild old versions given
+    the dependencies are deleted from their expected
+    location. It gets significantly more difficult
+    if you were hoping to rebuild all the transitive
+    dependencies of this project, which from what you
+    mentioned appears to be your goal.
+    ------end--of--citation--of--GitHub--user--datho7561--id-est--David_Thompson(datho7561.dev)
+
+That is to say, the source code of the "jdtls" is omitted from this
+folder, because source code would be useless.
+
