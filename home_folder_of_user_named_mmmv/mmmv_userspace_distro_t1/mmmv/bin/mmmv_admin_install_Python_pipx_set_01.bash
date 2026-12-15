@@ -24,7 +24,7 @@ func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_CAN
         echo -e "\e[31mThe code that calls this function is flawed.\e[39m"
         echo "This function requires 2 parameters: S_FP, S_GUID_CANDIDATE"
         echo "and has an optional 3. parameter: SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE"
-        echo "GUID=='d508d854-10d0-4f79-b198-e0a350f05ae7'"
+        echo "GUID=='65ec3822-d9cf-4446-83b5-03b33071bae7'"
         echo ""
         #--------
         SB_VERIFICATION_FAILED="t"
@@ -44,7 +44,7 @@ func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_CAN
                     echo ""
                     echo "Valid values are: \"t\", \"f\", \"\" ."
                     echo "\"\" defaults to \"t\"."
-                    echo "GUID=='20b53782-85fb-435e-a398-e0a350f05ae7'"
+                    echo "GUID=='20c6e61f-5996-4abb-a1b5-03b33071bae7'"
                     echo ""
                     #--------
                     SB_VERIFICATION_FAILED="t"
@@ -65,7 +65,7 @@ func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_CAN
                     echo -e "points to a\e[31m broken symlink\e[39m, but a file or"
                     echo "a symlink to a file is expected."
                     echo "GUID==\"$S_GUID_CANDIDATE\""
-                    echo "GUID=='138aea15-5606-4327-9498-e0a350f05ae7'"
+                    echo "GUID=='456268f3-53a0-4229-91b5-03b33071bae7'"
                     echo ""
                 fi
                 #--------
@@ -79,7 +79,7 @@ func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_CAN
                     echo ""
                     echo -e "\e[31mdoes not exist\e[39m."
                     echo "GUID==\"$S_GUID_CANDIDATE\""
-                    echo "GUID=='3cb361c4-7e1d-4499-9398-e0a350f05ae7'"
+                    echo "GUID=='4beb4cf2-c6aa-4009-a9b5-03b33071bae7'"
                     echo ""
                 fi
                 #--------
@@ -99,7 +99,7 @@ func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_CAN
                     echo ""
                     echo -e "exists, but a\e[31m file or a symlink to a file is expected\e[39m."
                     echo "GUID==\"$S_GUID_CANDIDATE\""
-                    echo "GUID=='1afb4874-a328-4610-aa98-e0a350f05ae7'"
+                    echo "GUID=='f512b82b-25a2-4e68-b3b5-03b33071bae7'"
                     echo ""
                 fi
                 #--------
@@ -112,7 +112,7 @@ func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_CAN
         if [ "$SB_VERIFICATION_FAILED" != "f" ]; then
             echo ""
             echo -e "\e[31mThe code of this Bash function is flawed.\e[39m"
-            echo "GUID=='a875b419-1cb3-4947-b198-e0a350f05ae7'"
+            echo "GUID=='158cbb21-3916-4b38-89b5-03b33071bae7'"
             echo ""
         fi
     fi
@@ -133,7 +133,7 @@ func_mmmv_assert_error_code_zero_t1(){
         echo ""
         echo "but it is expected to be a GUID."
         echo "Aborting script."
-        echo "GUID=='2b9106bf-e332-4651-a498-e0a350f05ae7'"
+        echo "GUID=='ecd26fd2-e101-44d4-95b5-03b33071bae7'"
         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         echo ""
         #--------
@@ -148,7 +148,7 @@ func_mmmv_assert_error_code_zero_t1(){
         echo ""
         echo "Something went wrong. Error code: $S_ERR_CODE"
         echo -e "\e[31mAborting script. \e[39m"
-        echo "GUID=='6097fb1a-a074-4787-a498-e0a350f05ae7'"
+        echo "GUID=='212f8f28-97e4-4ece-a2b5-03b33071bae7'"
         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         echo ""
         #--------
@@ -168,7 +168,7 @@ func_mmmv_exit_if_not_on_path_t2() { # S_COMMAND_NAME
         echo ""
         echo "Command \"$S_COMMAND_NAME\" could not be found from the PATH. "
         echo "The execution of this Bash script is aborted."
-        echo "GUID=='2ada5dc5-2701-4a1b-9e98-e0a350f05ae7'"
+        echo "GUID=='c5b1bc06-9ccc-467f-a1b5-03b33071bae7'"
         echo ""
         cd "$S_FP_ORIG"
         exit 1;
@@ -187,12 +187,12 @@ func_install(){
     # local S_FP_PIP3_BASH="$S_FP_DIR/mmmv_pip3_install"
     # func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
     #     "$S_FP_PIP3_BASH" \
-    #     "2328a230-2a79-47b7-8198-e0a350f05ae7"
+    #     "5cd09765-8a31-4a10-9cb5-03b33071bae7"
     #----------------------------------------------------------------------
     local S_CMD_NICE="nice -n 15 "
     $S_CMD_NICE pipx install --include-deps --force "$S_PACKETNAME"
     func_mmmv_assert_error_code_zero_t1 "$?" \
-        "5530863d-ba01-40da-b298-e0a350f05ae7"
+        "fda4133e-5144-48c4-85b5-03b33071bae7"
     #----------------------------------------------------------------------
 } # func_install
 
@@ -240,6 +240,9 @@ func_install pdm
 # https://github.com/antlr/
 func_install antlr4-tools
 #--------------------------------------------------------------------------
+# Python3 language server with a command line name "pylsp".
+func_install python-lsp-server
+#--------------------------------------------------------------------------
 # https://www.jefftk.com/icdiff
 func_install icdiff
 #--------------------------------------------------------------------------
@@ -274,5 +277,5 @@ func_install docutils
 # https://rst2pdf.org/
 func_install rst2pdf
 #==========================================================================
-# S_VERSION_OF_THIS_FILE="4c532f5c-6687-4e93-b198-e0a350f05ae7"
+# S_VERSION_OF_THIS_FILE="c46e9819-fa1c-45b6-b3b5-03b33071bae7"
 #==========================================================================

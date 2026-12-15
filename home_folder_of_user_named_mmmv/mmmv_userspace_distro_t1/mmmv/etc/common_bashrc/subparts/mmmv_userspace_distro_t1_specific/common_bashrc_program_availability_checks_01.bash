@@ -24,7 +24,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_BASHRC_PREFIX_LOAD_MODE_T1" != "mode_ok_to_load"
         echo ""
     fi
     echo -e "\e[31mExiting with an error code $S_ERR_CODE . \e[39m"
-    echo "GUID=='024aad57-dbee-4ae2-a2d5-1280d0309ae7'"
+    echo "GUID=='274788b1-fcbd-4ebf-a525-707301f0cae7'"
     echo ""
     exit $S_ERR_CODE # exit with an error
 fi
@@ -36,7 +36,7 @@ if [ "$SB_AHA_EXISTS_ON_PATH" == "" ]; then
         # "aha" converts textfiles to HTML.
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "aha" "6b2e024a-2957-4d08-83d5-1280d0309ae7"
+            "aha" "a229dac7-ef3b-49e3-a525-707301f0cae7"
     fi
 fi
 #--------------------
@@ -46,7 +46,7 @@ if [ "$SB_FIND_EXISTS_ON_PATH" == "" ]; then
         SB_FIND_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "find" "5aa75481-640f-4c88-a2d5-1280d0309ae7"
+            "find" "337fe159-1ffb-4415-9a15-707301f0cae7"
     fi
 fi
 #--------------------
@@ -57,7 +57,7 @@ if [ "$SB_CAT_EXISTS_ON_PATH" == "" ]; then
         SB_CAT_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_discato_t1_err_msg_console_program_missing_t1 \
-            "cat" "e7957c35-0e33-4dac-82d5-1280d0309ae7"
+            "cat" "269cc872-8b85-45b7-8e35-707301f0cae7"
     fi
 fi
 if [ "$S_FP_CAT" == "" ]; then
@@ -71,7 +71,7 @@ if [ "$SB_SLEEP_EXISTS_ON_PATH" == "" ]; then
         SB_SLEEP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_dissleepo_t1_err_msg_console_program_missing_t1 \
-            "sleep" "3e99035b-bd9a-4ede-b1c5-1280d0309ae7"
+            "sleep" "45d94871-623f-438c-b655-707301f0cae7"
     fi
 fi
 if [ "$S_FP_SLEEP" == "" ]; then
@@ -85,7 +85,7 @@ if [ "$SB_WC_EXISTS_ON_PATH" == "" ]; then
         SB_WC_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_diswco_t1_err_msg_console_program_missing_t1 \
-            "wc" "c7452045-35a0-45aa-92c5-1280d0309ae7"
+            "wc" "839de934-553d-4515-8635-707301f0cae7"
     fi
 fi
 if [ "$S_FP_WC" == "" ]; then
@@ -122,7 +122,7 @@ if [ "$SB_DIR_EXISTS_ON_PATH" == "" ]; then
         SB_DIR_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_disdiro_t1_err_msg_console_program_missing_t1 \
-            "dir" "5882721e-d6c8-4a79-92c5-1280d0309ae7"
+            "dir" "c4f4d9d2-1cfc-4bfc-bb45-707301f0cae7"
     fi
 fi
 if [ "$SB_DIR_EXISTS_ON_PATH" == "t" ]; then
@@ -138,7 +138,7 @@ if [ "$SB_VDIR_EXISTS_ON_PATH" == "" ]; then
         SB_VDIR_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_disvdiro_t1_err_msg_console_program_missing_t1 \
-            "vdir" "24d23963-e3e4-406d-88c5-1280d0309ae7"
+            "vdir" "e209350d-7b50-4cd0-9425-707301f0cae7"
     fi
 fi
 if [ "$S_FP_VDIR" == "" ]; then
@@ -159,7 +159,7 @@ if [ "$SB_GREP_EXISTS_ON_PATH" == "" ]; then
         SB_GREP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "grep" "204a52f0-27eb-44ac-b4c5-1280d0309ae7"
+            "grep" "b994e403-a773-4466-9b55-707301f0cae7"
     fi
 fi
 if [ "$S_FP_GREP" == "" ]; then
@@ -179,11 +179,11 @@ if [ "$SB_EGREP_EXISTS_ON_PATH" == "" ]; then
         SB_EGREP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "egrep" "23dc35e4-4810-4c49-a2c5-1280d0309ae7"
+            "egrep" "1991d3b3-f8be-4c1f-bb45-707301f0cae7"
         if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
             echo ""
             echo "The egrep is part of the GNU grep project."
-            echo "GUID=='56a1d524-9585-44f2-bad5-1280d0309ae7'"
+            echo "GUID=='35a705b7-1cf2-4d57-b325-707301f0cae7'"
             echo ""
         fi
     fi
@@ -204,11 +204,11 @@ if [ "$SB_FGREP_EXISTS_ON_PATH" == "" ]; then
         SB_FGREP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "fgrep" "319ce844-19aa-4046-adc5-1280d0309ae7"
+            "fgrep" "4d258692-3681-44ba-a6d5-707301f0cae7"
         if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
             echo ""
             echo "The fgrep is part of the GNU grep project."
-            echo "GUID=='65db7323-8310-4195-a4d5-1280d0309ae7'"
+            echo "GUID=='5e33ea43-600d-4b42-9025-707301f0cae7'"
             echo ""
         fi
     fi
@@ -226,7 +226,7 @@ if [ "$SB_AG_EXISTS_ON_PATH" == "" ]; then
         SB_AG_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "ag" "62434829-c0cf-4a7d-acc5-1280d0309ae7"
+            "ag" "139fa264-3421-4580-a645-707301f0cae7"
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
@@ -238,7 +238,7 @@ if [ "$SB_AG_EXISTS_ON_PATH" == "" ]; then
                     echo -e "\e[36m"
                     echo "    apt-get install silversearcher-ag "
                     echo -e "\e[39m"
-                    echo "GUID=='1e4e21c9-b8fd-497c-a5d5-1280d0309ae7'"
+                    echo "GUID=='6c2980c4-2609-4627-9015-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -255,7 +255,7 @@ if [ "$SB_DBUSLAUNCH_EXISTS_ON_PATH" == "" ]; then
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "dbus-launch" "31899733-a018-4a8e-95c5-1280d0309ae7"
+                    "dbus-launch" "33bd1757-99d6-4f2a-8c45-707301f0cae7"
                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                     echo ""
                     echo "\"dbus-launch\" MIGHT be available form the "
@@ -265,7 +265,7 @@ if [ "$SB_DBUSLAUNCH_EXISTS_ON_PATH" == "" ]; then
                     echo -e "\e[36m"
                     echo "    apt-get install dbus-x11 "
                     echo -e "\e[39m"
-                    echo "GUID=='abbcaec3-fb37-4058-83c5-1280d0309ae7'"
+                    echo "GUID=='524d3eb2-0eea-4a55-9d55-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -281,7 +281,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
                 if [ "`echo $DBUS_SESSION_BUS_ADDRESS `" == "" ]; then
                     echo -e "\e[31m"
                     echo -e "Failed to start D-Bus session bus\e[39m."
-                    echo -e "GUID=='5149da53-c7aa-4734-9bc5-1280d0309ae7'"
+                    echo -e "GUID=='e2449075-8e6c-441c-9715-707301f0cae7'"
                     echo -e ""
                 fi
             fi
@@ -319,7 +319,7 @@ if [ "$SB_MAN_EXISTS_ON_PATH" == "" ]; then
         SB_MAN_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "man" "2d7305ca-8d05-4146-a5c5-1280d0309ae7"
+            "man" "4e7963e3-a3be-4059-a354-707301f0cae7"
     fi
 fi
 if [ "$SB_MAN_EXISTS_ON_PATH" == "t" ]; then
@@ -333,7 +333,7 @@ if [ "$SB_INFO_EXISTS_ON_PATH" == "" ]; then
         SB_INFO_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "info" "d39b6a2f-e796-48f3-b5c5-1280d0309ae7"
+            "info" "39c70713-a810-4716-a224-707301f0cae7"
     fi
 fi
 if [ "$SB_INFO_EXISTS_ON_PATH" == "t" ]; then
@@ -347,7 +347,7 @@ if [ "$SB_TLDR_EXISTS_ON_PATH" == "" ]; then
         SB_TLDR_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "tldr" "d546984a-c48a-40b3-b3c5-1280d0309ae7"
+            "tldr" "f338da53-a1eb-498b-ae14-707301f0cae7"
         if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
             echo ""
             echo "The man analogue, \"tldr\", is a Python program that "
@@ -360,7 +360,7 @@ if [ "$SB_TLDR_EXISTS_ON_PATH" == "" ]; then
             echo "    $HOME/.cache/tldr"
             echo "and as of 2025_01 it originates from "
             echo "    https://github.com/tldr-pages/tldr "
-            echo "GUID=='0ef5842b-9057-4f37-a1c5-1280d0309ae7'"
+            echo "GUID=='3c9816b1-75aa-491a-9935-707301f0cae7'"
             echo ""
         fi
     fi
@@ -379,7 +379,7 @@ if [ "$SB_FZF_EXISTS_ON_PATH" == "" ]; then
         SB_FZF_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "fzf" "5d2bf3b2-bcd9-4b8a-b1c5-1280d0309ae7"
+            "fzf" "8d84c785-5d97-434d-bec4-707301f0cae7"
     fi
 fi
 #--------------------
@@ -389,7 +389,7 @@ if [ "$SB_HTOP_EXISTS_ON_PATH" == "" ]; then
         SB_HTOP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "htop" "5d6b6733-cd8e-41e6-beb5-1280d0309ae7"
+            "htop" "6bbc541f-cf02-422d-a424-707301f0cae7"
     fi
 fi
 #--------------------
@@ -399,7 +399,7 @@ if [ "$SB_BTOP_EXISTS_ON_PATH" == "" ]; then
         SB_BTOP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "btop" "653d5b39-7f7a-4d5c-a2b5-1280d0309ae7"
+            "btop" "2844e211-d759-40fb-8434-707301f0cae7"
     fi
 fi
 if [ "$SB_BTOP_EXISTS_ON_PATH" == "t" ]; then
@@ -414,7 +414,7 @@ if [ "$SB_NCDU_EXISTS_ON_PATH" == "" ]; then
         SB_NCDU_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "ncdu" "49102845-92d8-4a2e-aeb5-1280d0309ae7"
+            "ncdu" "91e1e82c-e270-464d-8244-707301f0cae7"
     fi
 fi
 if [ "$SB_NCDU_EXISTS_ON_PATH" == "t" ]; then
@@ -467,7 +467,7 @@ if [ "$SB_WGET_EXISTS_ON_PATH" == "" ]; then
         SB_WGET_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "wget" "59d0fc02-42c0-4f65-b1b5-1280d0309ae7"
+            "wget" "e942b8b3-80b6-46d6-a054-707301f0cae7"
     fi
 fi
 #--------------------
@@ -478,7 +478,7 @@ if [ "$SB_CURL_EXISTS_ON_PATH" == "" ]; then
         SB_CURL_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "curl" "85e44235-72f6-479c-81b5-1280d0309ae7"
+            "curl" "b277c7b5-19df-438f-a154-707301f0cae7"
     fi
 fi
 #--------------------
@@ -490,7 +490,7 @@ if [ "$SB_ARIA2C_EXISTS_ON_PATH" == "" ]; then
         SB_ARIA2C_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "aria2c" "de589a3a-fe6a-4d47-83b5-1280d0309ae7"
+            "aria2c" "524a8702-127c-4cda-b214-707301f0cae7"
     fi
 fi
 #--------------------
@@ -500,7 +500,7 @@ if [ "$SB_READLINK_EXISTS_ON_PATH" == "" ]; then
         SB_READLINK_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "readlink" "5144e632-56ed-44d4-a5b5-1280d0309ae7"
+            "readlink" "5c018d15-72e6-4bc9-9e44-707301f0cae7"
     fi
 fi
 #--------------------
@@ -511,7 +511,7 @@ if [ "$SB_XARGS_EXISTS_ON_PATH" == "" ]; then
         SB_XARGS_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "xargs" "f1d7182b-319f-4851-92b5-1280d0309ae7"
+            "xargs" "27b0d0c4-0147-4c23-9e24-707301f0cae7"
     fi
 fi
 #--------------------
@@ -525,7 +525,7 @@ if [ "$SB_DIFF_EXISTS_ON_PATH" == "" ]; then
         # but on BSD the program "diff" is BSD specific.
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "diff" "001e9d46-1cd2-4a92-b4b5-1280d0309ae7"
+            "diff" "239c4ac0-2c7d-43c0-9cc3-707301f0cae7"
     fi
 fi
 if [ "$SB_DIFF_EXISTS_ON_PATH_AND_IS_FROM_GNU_DIFFUTILS" == "" ]; then
@@ -552,11 +552,11 @@ if [ "$SB_GDIFF_EXISTS_ON_PATH" == "" ]; then
             # diff.  As of 2024 the macOS tends to use
             # BSD versions of command line utilities.
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "gdiff" "181f9a14-05cb-4b73-91b5-1280d0309ae7"
+                "gdiff" "5c0b28a4-3def-4257-8253-707301f0cae7"
         else
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "t" ]; then
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "gdiff" "d5311813-794f-469c-a4b5-1280d0309ae7"
+                    "gdiff" "42008f52-a2a5-4d35-9333-707301f0cae7"
             fi
         fi
     fi
@@ -626,7 +626,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
                 SB_LSBLK_EXISTS_ON_PATH="t"
             else
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "lsblk" "3d7c78c2-1563-43eb-85b5-1280d0309ae7"
+                    "lsblk" "5ec8a7e4-e5e7-4b5d-9e43-707301f0cae7"
             fi
         fi
         #--------------------
@@ -636,7 +636,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
                 SB_CPULIMIT_EXISTS_ON_PATH="t"
             else
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "cpulimit" "02af6329-d4c0-48a3-93a5-1280d0309ae7"
+                    "cpulimit" "413975cc-e7bf-46c2-9033-707301f0cae7"
             fi
         fi
         #--------------------
@@ -647,7 +647,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             else
                 if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID" == "f" ]; then
                     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                        "qemu-img" "17dc5c5d-e004-4090-b2a5-1280d0309ae7"
+                        "qemu-img" "1e9dbca4-6c0c-4253-9743-707301f0cae7"
                     if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                         echo ""
                         echo "\"qemu-img\" MIGHT be available form the "
@@ -657,7 +657,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
                         echo -e "\e[36m"
                         echo "    apt-get install qemu-utils "
                         echo -e "\e[39m"
-                        echo "GUID=='947b6913-7b21-46b2-a2c5-1280d0309ae7'"
+                        echo "GUID=='210a1104-9b47-454f-bb25-707301f0cae7'"
                         echo ""
                     fi
                 fi
@@ -670,7 +670,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
                 SB_HDPARM_EXISTS_ON_PATH="t"
             else
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "hdparm" "19cdd072-5f56-4cc1-81a5-1280d0309ae7"
+                    "hdparm" "2ce26511-6c1f-4eed-a243-707301f0cae7"
             fi
         fi
         #--------------------
@@ -680,7 +680,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
                 SB_HDDTEMP_EXISTS_ON_PATH="t"
             # else
             #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            #         "hddtemp" "c05a895a-d024-4756-82a5-1280d0309ae7"
+            #         "hddtemp" "531ebf51-6eb3-4dc9-9f23-707301f0cae7"
             #
             #     is commented out due to
             #
@@ -709,7 +709,7 @@ if [ "$SB_DF_EXISTS_ON_PATH" == "" ]; then
         SB_DF_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "df" "fc6a3b3b-a8b8-4e5a-82a5-1280d0309ae7"
+            "df" "0260710d-cdcf-4385-8a53-707301f0cae7"
     fi
 fi
 #--------------------
@@ -723,7 +723,7 @@ if [ "$SB_XDELTA3_EXISTS_ON_PATH" == "" ]; then
         #     x1 + delta = x2 // patch:  xdelta3 -d -c -s ./x1.blob < ./delta.blob > ./x2.blob
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "xdelta3" "0946a738-fe01-408a-b2a5-1280d0309ae7"
+            "xdelta3" "e1471e9d-2a9e-44ce-bac3-707301f0cae7"
     fi
 fi
 #--------------------
@@ -736,7 +736,7 @@ if [ "$SB_WHIRLPOOLHASH_EXISTS_ON_PATH" == "" ]; then
         # else part of this if-else clause has been commented out.
     # else
     #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-    #         "whirlpool-hash" "d4fe807f-61c5-4854-b2a5-1280d0309ae7"
+    #         "whirlpool-hash" "74886773-84a4-455a-8243-707301f0cae7"
     fi
 fi
 #--------------------
@@ -749,7 +749,7 @@ if [ "$SB_TIGERHASH_EXISTS_ON_PATH" == "" ]; then
         # else part of this if-else clause has been commented out.
     # else
     #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-    #         "tiger-hash" "85a6afe7-bea0-417e-9ea5-1280d0309ae7"
+    #         "tiger-hash" "646e9eda-30bd-4ea1-8c43-707301f0cae7"
     fi
 fi
 #--------------------
@@ -759,7 +759,7 @@ if [ "$SB_RHASH_EXISTS_ON_PATH" == "" ]; then
         SB_RHASH_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "rhash" "4e387745-6703-4909-83a5-1280d0309ae7"
+            "rhash" "1b624961-7c56-448b-9342-707301f0cae7"
     fi
 fi
 #--------------------
@@ -770,7 +770,7 @@ if [ "$SB_SHA256_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_OPERATINGSYSTEM_BSD" == "t" ]; then
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "sha256" "894ec15c-feb5-4409-9365-1280d0309ae7"
+                "sha256" "b2e33192-a2dc-4119-8352-707301f0cae7"
         fi
     fi
 fi
@@ -785,7 +785,7 @@ if [ "$SB_SHA256SUM_EXISTS_ON_PATH" == "" ]; then
         if [ "$SB_OPERATINGSYSTEM_BSD" == "f" ]; then
             # FreeBSD has "sha256", NOT "sha256sum".
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "sha256sum" "22757b6b-765d-4048-8165-1280d0309ae7"
+                "sha256sum" "21436dc3-7d23-474b-a452-707301f0cae7"
         fi
     fi
 fi
@@ -797,7 +797,7 @@ if [ "$SB_SHA512_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_OPERATINGSYSTEM_BSD" == "t" ]; then
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "sha512" "23793331-f623-45c1-b165-1280d0309ae7"
+                "sha512" "7dc90cd2-bf9b-4bb0-ae32-707301f0cae7"
         fi
     fi
 fi
@@ -810,7 +810,7 @@ if [ "$SB_SHA512SUM_EXISTS_ON_PATH" == "" ]; then
         if [ "$SB_OPERATINGSYSTEM_BSD" == "f" ]; then
             # FreeBSD has "sha512", NOT "sha512sum".
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "sha512sum" "b12e1e3b-d7fc-4a63-a255-1280d0309ae7"
+                "sha512sum" "3dfd1365-2028-4bb7-a452-707301f0cae7"
         fi
     fi
 fi
@@ -822,7 +822,7 @@ if [ "$SB_SHA384_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_OPERATINGSYSTEM_BSD" == "t" ]; then
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "sha384" "2b77b54d-1ae2-4add-9155-1280d0309ae7"
+                "sha384" "0482d6e4-6afd-4bf2-9b52-707301f0cae7"
         fi
     fi
 fi
@@ -835,7 +835,7 @@ if [ "$SB_SHA384SUM_EXISTS_ON_PATH" == "" ]; then
         if [ "$SB_OPERATINGSYSTEM_BSD" == "f" ]; then
             # FreeBSD has "sha384", NOT "sha384sum".
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "sha384sum" "26446c21-268e-4b18-8155-1280d0309ae7"
+                "sha384sum" "412f4c3e-8b6d-4158-9022-707301f0cae7"
         fi
     fi
 fi
@@ -847,7 +847,7 @@ if [ "$SB_SHA1_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_OPERATINGSYSTEM_BSD" == "t" ]; then
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "sha1" "d01d241e-cbb2-417c-8545-1280d0309ae7"
+                "sha1" "2ef7f495-980d-43c7-ada2-707301f0cae7"
         fi
     fi
 fi
@@ -860,7 +860,7 @@ if [ "$SB_SHA1SUM_EXISTS_ON_PATH" == "" ]; then
         if [ "$SB_OPERATINGSYSTEM_BSD" == "f" ]; then
             # FreeBSD has "sha1", NOT "sha1sum".
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "sha1sum" "36a89628-d5d7-42ba-9545-1280d0309ae7"
+                "sha1sum" "17b19ac2-39bd-413c-9732-707301f0cae7"
         fi
     fi
 fi
@@ -872,7 +872,7 @@ if [ "$SB_MD5_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_OPERATINGSYSTEM_BSD" == "t" ]; then
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "md5" "8f3d8e5e-b523-4ba1-8545-1280d0309ae7"
+                "md5" "12249842-03a5-4e6d-8d51-707301f0cae7"
         fi
     fi
 fi
@@ -885,7 +885,7 @@ if [ "$SB_MD5SUM_EXISTS_ON_PATH" == "" ]; then
         if [ "$SB_OPERATINGSYSTEM_BSD" == "f" ]; then
             # FreeBSD has "md5", NOT "md5sum".
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "md5sum" "d8248818-8e1c-447a-9335-1280d0309ae7"
+                "md5sum" "f653d813-5760-48ba-9ba1-707301f0cae7"
         fi
     fi
 fi
@@ -896,7 +896,7 @@ if [ "$SB_XXHSUM_EXISTS_ON_PATH" == "" ]; then
         SB_XXHSUM_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "xxhsum" "e3d83755-59b6-403c-b135-1280d0309ae7"
+            "xxhsum" "20b18983-d2b1-45c3-9c11-707301f0cae7"
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
@@ -908,7 +908,7 @@ if [ "$SB_XXHSUM_EXISTS_ON_PATH" == "" ]; then
                     echo -e "\e[36m"
                     echo "    apt-get install xxhash "
                     echo -e "\e[39m"
-                    echo "GUID=='3f06d035-c1c3-48e5-b3c5-1280d0309ae7'"
+                    echo "GUID=='3749f454-c10e-433b-9315-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -926,7 +926,7 @@ if [ "$SB_XXH128SUM_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_XXHSUM_EXISTS_ON_PATH" == "t" ]; then # they are at the same Debian Linux package
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "xxh128sum" "c4695f34-3208-4e58-8135-1280d0309ae7"
+                "xxh128sum" "2a1df2f2-b18f-4640-8d31-707301f0cae7"
         fi
     fi
 fi
@@ -938,7 +938,7 @@ if [ "$SB_XXH64SUM_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_XXHSUM_EXISTS_ON_PATH" == "t" ]; then # they are at the same Debian Linux package
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "xxh64sum" "1a1d775f-4c1d-4042-8325-1280d0309ae7"
+                "xxh64sum" "45ddbf9f-a861-4d0b-9631-707301f0cae7"
         fi
     fi
 fi
@@ -950,7 +950,7 @@ if [ "$SB_XXH32SUM_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_XXHSUM_EXISTS_ON_PATH" == "t" ]; then # they are at the same Debian Linux package
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "xxh32sum" "a6362f52-4e34-43da-b125-1280d0309ae7"
+                "xxh32sum" "8f204404-e951-4d54-b751-707301f0cae7"
         fi
     fi
 fi
@@ -962,7 +962,7 @@ if [ "$SB_XDGMIME_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "xdg-mime" "c47aac45-abcf-4d60-a125-1280d0309ae7"
+                "xdg-mime" "46dddd22-b322-403f-9241-707301f0cae7"
         fi
     fi
 fi
@@ -997,7 +997,7 @@ if [ "$SB_XDGOPEN_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "xdg-open" "e7f985b4-9550-456d-a215-1280d0309ae7"
+                "xdg-open" "3f52e9a5-0734-4dc6-9d51-707301f0cae7"
         fi
     fi
 fi
@@ -1009,7 +1009,7 @@ if [ "$SB_FFMPEG_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "ffmpeg" "a4acaf92-1c5d-43be-a115-1280d0309ae7"
+                "ffmpeg" "12bd2e93-d48c-4df9-9241-707301f0cae7"
         fi
     fi
 fi
@@ -1021,7 +1021,7 @@ if [ "$SB_FFPROBE_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "ffprobe" "8efb0818-5b75-4d89-a115-1280d0309ae7"
+                "ffprobe" "d16de334-0ab8-413b-b841-707301f0cae7"
         fi
     fi
 fi
@@ -1122,7 +1122,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         else
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "viewnior" "522bb89b-0247-49e5-9205-1280d0309ae7"
+                    "viewnior" "2ff02d05-0a08-4fe7-a321-707301f0cae7"
             fi
         fi
     fi
@@ -1256,7 +1256,7 @@ if [ "$SB_CHAFA_EXISTS_ON_PATH" == "" ]; then
         SB_CHAFA_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "chafa" "53dd3642-3409-4b4e-a105-1280d0309ae7"
+            "chafa" "2e906bf3-34e4-40d9-8b10-707301f0cae7"
     fi
 fi
 if [ "$SB_CHAFA_EXISTS_ON_PATH" == "t" ]; then
@@ -1269,7 +1269,7 @@ if [ "$SB_CATIMG_EXISTS_ON_PATH" == "" ]; then
         SB_CATIMG_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "catimg" "b6418326-6531-45b8-a505-1280d0309ae7"
+            "catimg" "4e7589dd-62b1-4be9-8580-707301f0cae7"
     fi
 fi
 if [ "$SB_CATIMG_EXISTS_ON_PATH" == "t" ]; then
@@ -1286,7 +1286,7 @@ if [ "$SB_IMG2SIXEL_EXISTS_ON_PATH" == "" ]; then
         SB_IMG2SIXEL_EXISTS_ON_PATH="t"
     # else
     #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-    #         "img2sixel" "4349ee2e-dd1b-4749-93f4-1280d0309ae7"
+    #         "img2sixel" "eb6e8eb1-0ad7-4c29-9430-707301f0cae7"
     fi
 fi
 if [ "$SB_IMG2SIXEL_EXISTS_ON_PATH" == "t" ]; then
@@ -1299,7 +1299,7 @@ if [ "$SB_MPV_EXISTS_ON_PATH" == "" ]; then
         SB_MPV_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "mpv" "88b63b13-46e7-4fce-95f4-1280d0309ae7"
+            "mpv" "3d79cc45-0198-43b1-ba50-707301f0cae7"
     fi
 fi
 if [ "$SB_MPV_EXISTS_ON_PATH" == "t" ]; then
@@ -1312,7 +1312,7 @@ if [ "$SB_IMG2TXT_EXISTS_ON_PATH" == "" ]; then
         SB_IMG2TXT_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "img2txt" "b64c1d53-3a5b-4692-82f4-1280d0309ae7"
+            "img2txt" "47c94804-09a8-4e0d-ac30-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1322,7 +1322,7 @@ if [ "$SB_IMG2PDF_EXISTS_ON_PATH" == "" ]; then
         SB_IMG2PDF_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "img2pdf" "16d0e911-f3b3-4bf2-83e4-1280d0309ae7"
+            "img2pdf" "1fa146b1-d8ef-4a88-8820-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1332,7 +1332,7 @@ if [ "$SB_CONVERT_EXISTS_ON_PATH" == "" ]; then
         SB_CONVERT_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "convert" "f25f0419-c334-4638-91e4-1280d0309ae7"
+            "convert" "381db9e1-7f25-4b68-a620-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1344,7 +1344,7 @@ if [ "$SB_ZBARIMG_EXISTS_ON_PATH" == "" ]; then
         #     zbarimg -q --raw an_image_with_a_QR_code.png
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "zbarimg" "169b293e-70ae-40c2-a5d4-1280d0309ae7"
+            "zbarimg" "db26bf8c-e66b-45fe-9010-707301f0cae7"
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
@@ -1356,7 +1356,7 @@ if [ "$SB_ZBARIMG_EXISTS_ON_PATH" == "" ]; then
                     echo -e "\e[36m"
                     echo "    apt-get install zbar-tools "
                     echo -e "\e[39m"
-                    echo "GUID=='2e0d7c95-0a31-4aea-b4c5-1280d0309ae7'"
+                    echo "GUID=='152fd6d5-d768-49ad-ad15-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -1372,7 +1372,7 @@ if [ "$SB_ZBARCAM_EXISTS_ON_PATH" == "" ]; then
         # for QR-codes from a web camera feed.
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "zbarcam" "438c391a-9187-440b-a3d4-1280d0309ae7"
+            "zbarcam" "c2a70e38-43ad-4744-b730-707301f0cae7"
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
@@ -1384,7 +1384,7 @@ if [ "$SB_ZBARCAM_EXISTS_ON_PATH" == "" ]; then
                     echo -e "\e[36m"
                     echo "    apt-get install zbar-tools "
                     echo -e "\e[39m"
-                    echo "GUID=='e20c1482-95d0-4eba-92c5-1280d0309ae7'"
+                    echo "GUID=='11307e93-d2c1-45fd-8115-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -1406,7 +1406,7 @@ if [ "$SB_RSVGCONVERT_EXISTS_ON_PATH" == "" ]; then
         #
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "rsvg-convert" "1baf3c50-8590-4b5a-b2d4-1280d0309ae7"
+            "rsvg-convert" "64e4bbb0-4140-4510-97b0-707301f0cae7"
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                 echo ""
@@ -1417,7 +1417,7 @@ if [ "$SB_RSVGCONVERT_EXISTS_ON_PATH" == "" ]; then
                 echo -e "\e[36m"
                 echo "    apt-get install librsvg2-bin"
                 echo -e "\e[39m"
-                echo "GUID=='db6ef327-15c3-46ea-b2c5-1280d0309ae7'"
+                echo "GUID=='59ea4d24-acda-4be7-9725-707301f0cae7'"
                 echo ""
             fi
         fi
@@ -1433,7 +1433,7 @@ if [ "$SB_EVINCE_EXISTS_ON_PATH" == "" ]; then
         SB_EVINCE_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "evince" "43a7fb16-05ae-4222-a2d4-1280d0309ae7"
+            "evince" "341d6f7f-f5b0-49f1-ae30-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1444,7 +1444,7 @@ if [ "$SB_ZATHURA_EXISTS_ON_PATH" == "" ]; then
         SB_ZATHURA_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "zathura" "95421227-870d-408c-81c4-1280d0309ae7"
+            "zathura" "3ee6cd72-2cd9-4586-b75f-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1454,7 +1454,7 @@ if [ "$SB_TEXDOCTK_EXISTS_ON_PATH" == "" ]; then
         SB_TEXDOCTK_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "texdoctk" "868d6024-c625-456f-94c4-1280d0309ae7"
+            "texdoctk" "48b8ae74-870c-4c4a-b35f-707301f0cae7"
     fi
 fi
 if [ "$SB_TEXDOCTK_EXISTS_ON_PATH" == "t" ]; then
@@ -1467,7 +1467,7 @@ if [ "$SB_XDVI_EXISTS_ON_PATH" == "" ]; then
         SB_XDVI_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "xdvi" "81bec886-84d1-41c4-a2c4-1280d0309ae7"
+            "xdvi" "b4516408-3894-4121-a82f-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1477,7 +1477,7 @@ if [ "$SB_XPDF_EXISTS_ON_PATH" == "" ]; then
         SB_XPDF_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "xpdf" "b388fa85-bd32-4784-adc4-1280d0309ae7"
+            "xpdf" "17cab4f1-381a-4a0d-ad1f-707301f0cae7"
     fi
 fi
 #--------------------------------------------------------------------------
@@ -1493,7 +1493,7 @@ if [ "$SB_NMAPPLET_EXISTS_ON_PATH" == "" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "f" ]; then
                     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                        "nm-applet" "d55b9f1e-2442-49d6-a2c4-1280d0309ae7"
+                        "nm-applet" "520b5783-df62-41f3-af1f-707301f0cae7"
                 fi
             fi
         fi
@@ -1510,7 +1510,7 @@ if [ "$SB_NMCLI_EXISTS_ON_PATH" == "" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "f" ]; then
                     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                        "nmcli" "95aa5f28-4ce4-4669-a5c4-1280d0309ae7"
+                        "nmcli" "a25607b5-1b52-4cc1-831f-707301f0cae7"
                 fi
             fi
         fi
@@ -1527,7 +1527,7 @@ if [ "$SB_NMTUI_EXISTS_ON_PATH" == "" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "f" ]; then
                     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                        "nmtui" "becfe113-bf35-4f50-b5c4-1280d0309ae7"
+                        "nmtui" "116758b8-ba1b-44a7-9d1f-707301f0cae7"
                 fi
             fi
         fi
@@ -1556,7 +1556,7 @@ if [ "$SB_CALCURSE_EXISTS_ON_PATH" == "" ]; then
         SB_CALCURSE_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "calcurse" "c4ef905c-873a-45c3-82c4-1280d0309ae7"
+            "calcurse" "411f8ffa-f3a2-4481-898f-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1566,7 +1566,7 @@ if [ "$SB_CAL_EXISTS_ON_PATH" == "" ]; then
         SB_CAL_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "cal" "2404c02b-c011-46ce-a4c4-1280d0309ae7"
+            "cal" "1591c4f5-2262-4eac-a71f-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1576,7 +1576,7 @@ if [ "$SB_NCAL_EXISTS_ON_PATH" == "" ]; then
         SB_NCAL_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "ncal" "256aff35-d6f2-491d-97c4-1280d0309ae7"
+            "ncal" "21e6db71-6c8a-4228-994f-707301f0cae7"
     fi
 fi
 #--------------------------------------------------------------------------
@@ -1590,7 +1590,7 @@ if [ "$SB_DOXYGEN_EXISTS_ON_PATH" == "" ]; then
         #     https://doxygen.nl/
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "doxygen" "5ce51c13-a41a-4b29-a4b4-1280d0309ae7"
+            "doxygen" "5d5f9281-2676-4265-a72f-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1601,7 +1601,7 @@ if [ "$SB_DOCUTILS_EXISTS_ON_PATH" == "" ]; then
         # https://www.docutils.org/
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "docutils" "6943d335-6605-4674-85b4-1280d0309ae7"
+            "docutils" "5c32b475-faba-4a51-a02f-707301f0cae7"
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
@@ -1621,7 +1621,7 @@ if [ "$SB_DOCUTILS_EXISTS_ON_PATH" == "" ]; then
                     #     docutils, rst2html, rst2html4, rst2html5, rst2latex, rst2man,
                     #     rst2odt, rst2pseudoxml, rst2s5, rst2xetex, rst2xml.
                     echo -e "\e[39m"
-                    echo "GUID=='79433639-2690-4ee8-82c5-1280d0309ae7'"
+                    echo "GUID=='156a950e-a666-450c-8df4-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -1638,7 +1638,7 @@ if [ "$SB_MKDOCS_EXISTS_ON_PATH" == "" ]; then
         # Usage example: https://github.com/lyz-code/blue-book
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "mkdocs" "d6434016-ad39-4cd0-a1b4-1280d0309ae7"
+            "mkdocs" "b9539338-4ba8-4724-924f-707301f0cae7"
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
@@ -1656,7 +1656,7 @@ if [ "$SB_MKDOCS_EXISTS_ON_PATH" == "" ]; then
                     echo "    wait ; sync ; wait "
                     echo "    pipx install --include-deps --force mkdocs-material "
                     echo -e "\e[39m"
-                    echo "GUID=='8aa14417-ef97-49b2-85c5-1280d0309ae7'"
+                    echo "GUID=='d935b093-a271-44c6-84b4-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -1670,7 +1670,7 @@ if [ "$SB_LUALATEX_EXISTS_ON_PATH" == "" ]; then
         SB_LUALATEX_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "lualatex" "4e5984f3-e311-4cc0-92b4-1280d0309ae7"
+            "lualatex" "d54240b3-c34b-431d-ae2f-707301f0cae7"
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                 echo ""
@@ -1681,7 +1681,7 @@ if [ "$SB_LUALATEX_EXISTS_ON_PATH" == "" ]; then
                 echo -e "\e[36m"
                 echo "    apt-get install texlive-luatex "
                 echo -e "\e[39m"
-                echo "GUID=='4511492c-0f07-49db-84c5-1280d0309ae7'"
+                echo "GUID=='35d46ed4-81a1-4213-b224-707301f0cae7'"
                 echo ""
             fi
         fi
@@ -1694,7 +1694,7 @@ if [ "$SB_XELATEX_EXISTS_ON_PATH" == "" ]; then
         SB_XELATEX_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "xelatex" "47da9e54-476e-4d40-b2b4-1280d0309ae7"
+            "xelatex" "2714cf91-7679-4226-a94f-707301f0cae7"
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                 echo ""
@@ -1705,7 +1705,7 @@ if [ "$SB_XELATEX_EXISTS_ON_PATH" == "" ]; then
                 echo -e "\e[36m"
                 echo "    apt-get install pandoc texlive-latex-base texlive-fonts-recommended texlive-xetex "
                 echo -e "\e[39m"
-                echo "GUID=='c393ff39-7587-40eb-83c5-1280d0309ae7'"
+                echo "GUID=='240b4887-d404-41d4-9fa4-707301f0cae7'"
                 echo ""
             fi
         fi
@@ -1720,7 +1720,7 @@ if [ "$SB_RST2PDF_EXISTS_ON_PATH" == "" ]; then
         #     https://rst2pdf.org/
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "rst2pdf" "17f6586e-9603-4bc0-84b4-1280d0309ae7"
+            "rst2pdf" "32973317-1b97-4299-95ff-707301f0cae7"
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
@@ -1737,7 +1737,7 @@ if [ "$SB_RST2PDF_EXISTS_ON_PATH" == "" ]; then
                     #echo "    pipx install --include-deps --force rst2pdf "
                     echo "    pipx install rst2pdf "
                     echo -e "\e[39m"
-                    echo "GUID=='5b8c3f64-4ad6-4638-b1b5-1280d0309ae7'"
+                    echo "GUID=='1f335fb2-87b4-4141-9d34-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -1763,7 +1763,7 @@ if [ "$SB_COL_EXISTS_ON_PATH" == "" ]; then
         SB_COL_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "col" "37b7431f-e091-4c93-a2b4-1280d0309ae7"
+            "col" "eb144543-0925-4c51-8f2f-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1773,7 +1773,7 @@ if [ "$SB_DMESG_EXISTS_ON_PATH" == "" ]; then
         SB_DMESG_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "dmesg" "add7f01f-098b-4c39-b5b4-1280d0309ae7"
+            "dmesg" "9150635e-2ee3-4a1d-beef-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1806,7 +1806,7 @@ if [ "$SB_MOUNT_EXISTS_ON_PATH" == "" ]; then
         SB_MOUNT_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "mount" "d28a1129-6c6b-4133-a1b4-1280d0309ae7"
+            "mount" "1bf7a591-2723-4ccb-8a5f-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1817,7 +1817,7 @@ if [ "$SB_MOUNTAVFS_EXISTS_ON_PATH" == "" ]; then
         # A reverse of "mountavfs" is umountavfs
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "mountavfs" "5c295c3f-db66-413f-84b4-1280d0309ae7"
+            "mountavfs" "327e9245-c581-47b4-bd3f-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1834,7 +1834,7 @@ if [ "$SB_SH_EXISTS_ON_PATH" == "" ]; then
         SB_SH_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "sh" "cce02b59-3ede-4346-a5b4-1280d0309ae7"
+            "sh" "7b349d34-2cd4-4bc5-b37e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1851,7 +1851,7 @@ if [ "$SB_TCSH_EXISTS_ON_PATH" == "" ]; then
         SB_TCSH_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "tcsh" "19821639-398a-4dda-83b4-1280d0309ae7"
+            "tcsh" "350a4ceb-5a1c-4ef2-862e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1873,7 +1873,7 @@ if [ "$SB_MOSH_EXISTS_ON_PATH" == "" ]; then
         # ------------citation----end-----------------------
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "mosh" "cb9b7445-07ce-4f90-a3b4-1280d0309ae7"
+            "mosh" "261d8165-9add-428d-bc3e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -1933,7 +1933,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             fi
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "gcc" "29ed22e1-b824-466a-9cb4-1280d0309ae7"
+                "gcc" "176b2cb5-f960-4eaf-9a3e-707301f0cae7"
         fi
     fi
     #--------------------
@@ -1946,7 +1946,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             fi
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "g++" "59422244-4ced-4d06-b1b4-1280d0309ae7"
+                "g++" "614e9502-c685-4902-853e-707301f0cae7"
         fi
     fi
     #--------------------
@@ -1959,7 +1959,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             fi
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "clang" "0bb5e52b-f04a-4e30-83a4-1280d0309ae7"
+                "clang" "a32fe688-573e-45a7-a81e-707301f0cae7"
         fi
     fi
     #--------------------
@@ -1972,7 +1972,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             fi
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "clang++" "84e7ed26-5054-42f4-95a4-1280d0309ae7"
+                "clang++" "345f0224-51d1-46a1-b71e-707301f0cae7"
         fi
     fi
     #----------------------------------------------------------------------
@@ -1991,7 +1991,7 @@ if [ "$SB_AWK_EXISTS_ON_PATH" == "" ]; then
         # that has similar functionality to the GNU awk.
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "awk" "24f0b239-5a40-48d5-a2a4-1280d0309ae7"
+            "awk" "101c5ec2-f90a-4ab0-a02e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -2002,7 +2002,7 @@ if [ "$SB_GAWK_EXISTS_ON_PATH" == "" ]; then
     else
         # The "gawk" can be present on both, Linux and BSD.
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "gawk" "41332673-1adc-4537-b4a4-1280d0309ae7"
+            "gawk" "4f495795-5536-4298-9d5e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -2034,7 +2034,7 @@ if [ "$SB_EMACS_EXISTS_ON_PATH" == "" ]; then
         SB_EMACS_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "emacs" "8c005a18-75b7-4084-a3a4-1280d0309ae7"
+            "emacs" "53ceb732-9609-4e1b-a75e-707301f0cae7"
     fi
 fi
 if [ "$S_FP_EMACS" == "" ]; then
@@ -2052,7 +2052,7 @@ if [ "$SB_HEAD_EXISTS_ON_PATH" == "" ]; then
         SB_HEAD_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "head" "7f570851-d8e1-410f-b2a4-1280d0309ae7"
+            "head" "1843e6d4-8a3f-45c3-8d2e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -2063,7 +2063,7 @@ if [ "$SB_JED_EXISTS_ON_PATH" == "" ]; then
         SB_JED_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "jed" "9018ee24-0599-4052-81a4-1280d0309ae7"
+            "jed" "17344622-ae4a-4780-a25e-707301f0cae7"
     fi
 fi
 if [ "$S_FP_JED" == "" ]; then
@@ -2082,7 +2082,7 @@ if [ "$SB_JOE_EXISTS_ON_PATH" == "" ]; then
         SB_JOE_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "joe" "1b24a505-342b-45ac-b5a4-1280d0309ae7"
+            "joe" "3b0dbf32-c6ee-4a3c-873e-707301f0cae7"
     fi
 fi
 if [ "$S_FP_JOE" == "" ]; then
@@ -2105,7 +2105,7 @@ if [ "$SB_LEAFPAD_EXISTS_ON_PATH" == "" ]; then
         # and it requires GTK+-2.x.x libraries.
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "leafpad" "410a0ba4-76c6-4db5-93a4-1280d0309ae7"
+            "leafpad" "3d212c43-b593-4bdd-bd3e-707301f0cae7"
     fi
 fi
 if [ "$S_FP_LEAFPAD" == "" ]; then
@@ -2127,7 +2127,7 @@ if [ "$SB_DAVTEXTEDITOR_EXISTS_ON_PATH" == "" ]; then
         # https://github.com/atsb/dav-text
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "dav" "3fb2303f-8a8e-4780-91a4-1280d0309ae7"
+            "dav" "80c6f055-eaff-454d-852e-707301f0cae7"
         if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
             echo ""
             echo "\"dav\" MIGHT be available form the "
@@ -2137,7 +2137,7 @@ if [ "$SB_DAVTEXTEDITOR_EXISTS_ON_PATH" == "" ]; then
             echo -e "\e[36m"
             echo "    apt-get install dav-text"
             echo -e "\e[39m"
-            echo "GUID=='fd9f3b4b-4187-4f4d-95b5-1280d0309ae7'"
+            echo "GUID=='2c9efb63-0f57-4e18-8534-707301f0cae7'"
             echo ""
         fi
     fi
@@ -2164,7 +2164,7 @@ if [ "$SB_RETEXT_EXISTS_ON_PATH" == "" ]; then
         # on Debian based Q4OS by running "pipx install markups".
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "retext" "4f71ed85-7883-4e25-b1a4-1280d0309ae7"
+            "retext" "35dbc0c3-3be5-4831-8d3e-707301f0cae7"
     fi
 fi
 if [ "$S_FP_RETEXT" == "" ]; then
@@ -2185,7 +2185,7 @@ if [ "$SB_JQ_EXISTS_ON_PATH" == "" ]; then
         # by Raivo Laanemets (infdot.com, "inf" like "infinity")
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "jq" "73c3d352-7262-4db7-94a4-1280d0309ae7"
+            "jq" "382890a4-f3bd-48bc-a73e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -2196,7 +2196,7 @@ if [ "$SB_PUP_EXISTS_ON_PATH" == "" ]; then
         SB_PUP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "pup" "1d6bbda8-d932-4a64-83a4-1280d0309ae7"
+            "pup" "44caac81-b010-4804-b74e-707301f0cae7"
     fi
 fi
 if [ "$SB_PUP_EXISTS_ON_PATH" == "t" ]; then
@@ -2215,7 +2215,7 @@ if [ "$SB_MCEDIT_EXISTS_ON_PATH" == "" ]; then
         # Midnight Commander File manager, the mc .
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "mcedit" "2fd7c247-3aa2-456c-82a4-1280d0309ae7"
+            "mcedit" "364e2c82-3c24-448a-873e-707301f0cae7"
     fi
 fi
 if [ "$S_FP_MCEDIT" == "" ]; then
@@ -2233,7 +2233,7 @@ if [ "$SB_PRINTF_EXISTS_ON_PATH" == "" ]; then
         SB_PRINTF_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "printf" "3ee6d1f4-a8d7-4996-b594-1280d0309ae7"
+            "printf" "a69603d5-c7ff-444a-912e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -2266,7 +2266,7 @@ if [ "$SB_RLWRAP_EXISTS_ON_PATH" == "" ]; then
         #----------------------------------------------------------------------
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "rlwrap" "73ed1813-4c6a-4074-8e94-1280d0309ae7"
+            "rlwrap" "821a063b-fb87-4565-a71e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -2277,7 +2277,7 @@ if [ "$SB_SED_EXISTS_ON_PATH" == "" ]; then
         SB_SED_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "sed" "62e281da-bdd6-4115-a794-1280d0309ae7"
+            "sed" "5f1f5fb3-d19f-43f9-9c5e-707301f0cae7"
     fi
 fi
 if [ "$S_FP_SED" == "" ]; then
@@ -2301,12 +2301,12 @@ if [ "$SB_GSED_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "f" ]; then
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "gsed" "5b4c3e3e-48fd-4e19-a594-1280d0309ae7"
+                "gsed" "55ac9111-f049-4f9c-835e-707301f0cae7"
         else
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "t" ]; then
                 # The Termux Linux uses the BSD flavor of the common command line tools.
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "gsed" "b79a8a14-eec9-4226-9294-1280d0309ae7"
+                    "gsed" "2f1635a2-ba2f-4217-945b-707301f0cae7"
             fi
         fi
     fi
@@ -2363,11 +2363,11 @@ if [ "$SB_REPLACE_EXISTS_ON_PATH" == "" ]; then
         # replace  "/usr/local" "/Foo/Bar" < ./template.txt > ./output_with_text_replacements.txt
     else
        func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-           "replace" "6b62ef19-85c0-4281-b294-1280d0309ae7"
+           "replace" "43663324-dd06-4393-ab3b-707301f0cae7"
         #if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                 echo "The command \"replace\" is part of the MariaDB project."
-                echo "GUID=='5de2534b-305d-41c3-b4b5-1280d0309ae7'"
+                echo "GUID=='65386f72-5d67-43ef-ab24-707301f0cae7'"
                 echo ""
             fi
         #fi
@@ -2384,7 +2384,7 @@ if [ "$SB_TIDY_EXISTS_ON_PATH" == "" ]; then
         #     tidy -modify -indent -quiet -wrap 80 ./this_file_will_be_formatted_by_overwriting_it.html 2>/dev/null
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "tidy" "70026291-1efe-436d-9194-1280d0309ae7"
+            "tidy" "4f34a422-8459-482a-8c3b-707301f0cae7"
     fi
 fi
 if [ "$S_FP_TIDY" == "" ]; then
@@ -2405,7 +2405,7 @@ if [ "$SB_TIME_EXISTS_ON_PATH" == "" ]; then
         # program with a different set of command line parameters.
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "time" "b9ce9b22-9c60-4608-b294-1280d0309ae7"
+            "time" "1f189433-1d81-4334-9a3b-707301f0cae7"
     fi
 fi
 if [ "$S_FP_TIME" == "" ]; then
@@ -2422,7 +2422,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             # the recompilation of C/C++ code.
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "ccache" "3d19ca19-cd1c-4bbb-9194-1280d0309ae7"
+                "ccache" "34602625-4a8c-411c-a09a-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2432,7 +2432,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_CSCOPE_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "cscope" "a1a016a5-259f-416c-bd94-1280d0309ae7"
+                "cscope" "531ff721-aa3c-44e4-b95a-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2442,7 +2442,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_CTAGS_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "ctags" "d566be32-9bc5-43df-9394-1280d0309ae7"
+                "ctags" "53689dfd-c28a-4299-b22a-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2452,7 +2452,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_MAKEDEPEND_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "makedepend" "47c75f14-69c4-41d2-b394-1280d0309ae7"
+                "makedepend" "55b195f4-e179-4fee-b21a-707301f0cae7"
             if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
                 if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                     if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
@@ -2464,7 +2464,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
                         echo -e "\e[36m"
                         echo "    apt-get install xutils-dev "
                         echo -e "\e[39m"
-                        echo "GUID=='10ace292-25f8-4ca3-89b5-1280d0309ae7'"
+                        echo "GUID=='d33a8d4b-07e2-4377-9b44-707301f0cae7'"
                         echo ""
                     fi
                 fi
@@ -2486,7 +2486,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             #  which "bob" is required, if any.
         # else
         #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #         "bob" "36469341-da94-450a-b394-1280d0309ae7"
+        #         "bob" "50d0df81-2b50-43a3-8c5a-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2498,7 +2498,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
                 SB_BOBBUILDTOOL_EXISTS_ON_PATH="t"
             else
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "bob" "50f0da42-b803-46dc-9294-1280d0309ae7"
+                    "bob" "ce7c01c9-d0b1-48ce-9359-707301f0cae7"
                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                     echo "\"bob\" MIGHT be installed by executing "
                     echo -e "\e[36m"
@@ -2507,7 +2507,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
                     #     npm install bob
                     # are omitted from this message in the name of simplicity.
                     echo -e "\e[39m"
-                    echo "GUID=='0b1e3716-dc86-4c33-95b5-1280d0309ae7'"
+                    echo "GUID=='19f361b1-e0df-49fd-9e54-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -2520,7 +2520,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_FLEX_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "flex" "97f6aa3b-0523-4e76-b494-1280d0309ae7"
+                "flex" "516865a1-c9e2-42c2-be49-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2530,7 +2530,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_JFLEX_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "jflex" "10a79a38-c61b-4d98-9194-1280d0309ae7"
+                "jflex" "023e5bbe-bf30-4d24-9839-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2540,7 +2540,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_FLEXPP_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "flex++" "bbd77535-b1f1-44e3-8294-1280d0309ae7"
+                "flex++" "30dd30b3-69f7-41ff-a319-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2550,7 +2550,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_JAM_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "jam" "53a14e45-4488-44de-8394-1280d0309ae7"
+                "jam" "5a4ec8c2-1416-4fbf-9f19-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2560,7 +2560,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_MAKE_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "make" "3ef10ae2-4ef5-4e27-a194-1280d0309ae7"
+                "make" "568e7812-1c62-4d09-b638-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2570,7 +2570,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_CMAKE_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "cmake" "6363cc23-4671-4190-b594-1280d0309ae7"
+                "cmake" "8e670435-a8e3-4a72-a858-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2592,7 +2592,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             # ------------citation----end-----------------------
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "makepkg" "63be5078-85e1-4fd3-a884-1280d0309ae7"
+                "makepkg" "522942f5-dd10-421a-8238-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2602,7 +2602,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_NINJA_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "ninja" "fe9fbb2e-9b31-4b47-8184-1280d0309ae7"
+                "ninja" "751bacc7-b55f-435d-bcb8-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2616,12 +2616,12 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
         else
             if [ "$SB_OPERATINGSYSTEM_LINUX" == "f" ]; then
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "gmake" "1ebe9fe4-3717-499c-9484-1280d0309ae7"
+                    "gmake" "15aa0765-ec88-4be5-8318-707301f0cae7"
             else
                 if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "t" ]; then
                     # The Termux Linux uses the BSD flavor of the common command line tools.
                     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                        "gmake" "f8bc5d1f-0ff6-4bc1-8284-1280d0309ae7"
+                        "gmake" "4015de45-d0aa-42db-b258-707301f0cae7"
                 fi
             fi
         fi
@@ -2658,7 +2658,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_PMAKE_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "pmake" "46c96752-b6be-4e97-b284-1280d0309ae7"
+                "pmake" "44939c34-e250-4042-9b17-707301f0cae7"
         fi
     fi
     #--------------------
@@ -2669,7 +2669,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_BAZEL_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "bazel" "f0430a59-803f-4ce7-a484-1280d0309ae7"
+                "bazel" "25236944-37b1-41c7-8937-707301f0cae7"
         fi
     fi
     # if [ "$SB_BAZEL_EXISTS_ON_PATH" == "t" ]; then
@@ -2691,7 +2691,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
                     # when the code changes."
                 else
                     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                        "reflex" "555588d2-a4c3-4dac-ae84-1280d0309ae7"
+                        "reflex" "3e10f5d1-532d-4d93-8757-707301f0cae7"
                 fi
             fi
         fi
@@ -2705,7 +2705,7 @@ if [ "$SB_SORT_EXISTS_ON_PATH" == "" ]; then
         SB_SORT_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "sort" "2dc92593-3c82-4086-ad84-1280d0309ae7"
+            "sort" "29475c25-e3f1-4bf6-8447-707301f0cae7"
     fi
 fi
 #--------------------
@@ -2728,7 +2728,7 @@ if [ "$SB_TSORT_EXISTS_ON_PATH" == "" ]; then
         SB_TSORT_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "tsort" "5dc5da40-be35-403c-8284-1280d0309ae7"
+            "tsort" "19eacb52-39a3-4610-9f17-707301f0cae7"
     fi
 fi
 #--------------------
@@ -2738,7 +2738,7 @@ if [ "$SB_UNIQ_EXISTS_ON_PATH" == "" ]; then
         SB_UNIQ_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "uniq" "0c4e7d40-329f-4f5a-a584-1280d0309ae7"
+            "uniq" "2e4a4021-a359-475d-8a26-707301f0cae7"
     fi
 fi
 #--------------------
@@ -2748,7 +2748,7 @@ if [ "$SB_STRINGS_EXISTS_ON_PATH" == "" ]; then
         SB_STRINGS_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "strings" "640633cf-33af-4505-8384-1280d0309ae7"
+            "strings" "afa758a3-e900-40e2-8e16-707301f0cae7"
     fi
 fi
 #--------------------
@@ -2759,7 +2759,7 @@ if [ "$SB_TR_EXISTS_ON_PATH" == "" ]; then
         SB_TR_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "tr" "79163c3d-a476-45de-9584-1280d0309ae7"
+            "tr" "245eee72-e91d-4c25-9c46-707301f0cae7"
     fi
 fi
 if [ "$S_FP_TR" == "" ]; then
@@ -2773,7 +2773,7 @@ if [ "$SB_REV_EXISTS_ON_PATH" == "" ]; then
         SB_REV_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_disrevo_t1_err_msg_console_program_missing_t1 \
-            "rev" "45952863-4c75-46ce-a384-1280d0309ae7"
+            "rev" "c4539444-0236-481e-b546-707301f0cae7"
     fi
 fi
 if [ "$S_FP_REV" == "" ]; then
@@ -2787,7 +2787,7 @@ if [ "$SB_BASENAME_EXISTS_ON_PATH" == "" ]; then
         SB_BASENAME_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_disbasenameo_t1_err_msg_console_program_missing_t1 \
-            "basename" "4bcecb10-f5a0-4d43-a484-1280d0309ae7"
+            "basename" "415be895-5d05-4c16-9945-707301f0cae7"
     fi
 fi
 if [ "$S_FP_BASENAME" == "" ]; then
@@ -2801,7 +2801,7 @@ if [ "$SB_DIRNAME_EXISTS_ON_PATH" == "" ]; then
         SB_DIRNAME_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_disdirnameo_t1_err_msg_console_program_missing_t1 \
-            "dirname" "7ece4455-a8f2-4e6a-a584-1280d0309ae7"
+            "dirname" "65bdef57-cd7a-4550-a8c5-707301f0cae7"
     fi
 fi
 if [ "$S_FP_DIRNAME" == "" ]; then
@@ -2821,7 +2821,7 @@ if [ "$SB_I3MSG_EXISTS_ON_PATH" == "" ]; then
                 echo ""
                 echo -e "You MIGHT want to install the\e[33m i3 window manager\e[39m."
                 echo "https://i3wm.org/"
-                echo "GUID=='93a08083-0b4f-469d-bbb5-1280d0309ae7'"
+                echo "GUID=='5175e461-3325-426c-9354-707301f0cae7'"
                 echo ""
             fi
         fi
@@ -2836,17 +2836,12 @@ if [ "$SB_VIM_EXISTS_ON_PATH" == "" ]; then
         # https://www.vim.org
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "vim" "8edde546-f198-47cd-8484-1280d0309ae7"
+            "vim" "3149b7bd-21a2-4e1f-9645-707301f0cae7"
     fi
 fi
 if [ "$S_FP_VIM" == "" ]; then
     S_FP_VIM="`which vim 2> /dev/null`"
 fi
-#if [ "$SB_VIM_EXISTS_ON_PATH" == "t" ]; then
-    if [ "$S_FP_VIM" != "" ]; then
-        alias mmmv_texteditor_Vim="$S_FP_VIM"
-    fi
-#fi
 #--------------------
 if [ "$SB_VI_EXISTS_ON_PATH" == "" ]; then
     SB_VI_EXISTS_ON_PATH="f"
@@ -2856,36 +2851,14 @@ if [ "$SB_VI_EXISTS_ON_PATH" == "" ]; then
     # else
     # # outcommented, because Vim is a superset of Vi.
     #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-    #         "vi" "7b3d304f-f108-439b-8384-1280d0309ae7"
+    #         "vi" "2ebc8431-0876-4ded-b315-707301f0cae7"
     fi
 fi
 if [ "$S_FP_VI" == "" ]; then
     S_FP_VI="`which vi 2> /dev/null`"
 fi
-#if [ "$SB_VI_EXISTS_ON_PATH" == "t" ]; then
-    if [ "$S_FP_VI" != "" ]; then
-        alias mmmv_texteditor_Vi="$S_FP_VI"
-    fi
-#fi
 #--------------------------------------------------------------------------
-MMMV_USERSPACE_DISTRO_T1_FP_VIMWIKI_INSTALLATION_SCRIPT="$MMMV_USERSPACE_DISTRO_T1_HOME/mmmv/lib/templates/vimwiki/2022_11_21_installation_package_by_3rd_party/try_to_install.bash"
 if [ "$SB_VIM_EXISTS_ON_PATH" == "t" ]; then
-    func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-        "$MMMV_USERSPACE_DISTRO_T1_FP_VIMWIKI_INSTALLATION_SCRIPT" \
-        "35884481-3504-46c3-b384-1280d0309ae7" \
-        "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
-    if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
-        alias mmmv_admin_install_vimwiki="$MMMV_USERSPACE_DISTRO_T1_FP_VIMWIKI_INSTALLATION_SCRIPT"
-    else
-        if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
-            echo ""
-            echo "Vim exists, but the file "
-            echo "$MMMV_USERSPACE_DISTRO_T1_FP_VIMWIKI_INSTALLATION_SCRIPT"
-            echo -e "\e[31mis missing\e[39m. Leaving at least one alias undefined."
-            echo "GUID=='105f5ae2-e6a1-47a8-95b5-1280d0309ae7'"
-            echo ""
-        fi
-    fi
     #--------------------
     S_TMP_0=".txt"
     # The username is part of the textfile name at
@@ -2906,10 +2879,9 @@ if [ "$SB_VIM_EXISTS_ON_PATH" == "t" ]; then
             fi
         fi
     fi
-    SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE="$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-        "$S_TMP_1" "16f1ba4b-3e79-440c-8584-1280d0309ae7" \
-        "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE"
+        "$S_TMP_1" "548ccdce-59f2-4c05-ba55-707301f0cae7" \
+        "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         alias mmmv_vim_open_overwriteable_txt="$S_FP_NICE -n 2 vim $S_TMP_1"
     fi
@@ -2927,7 +2899,7 @@ if [ "$SB_ANJUTA_EXISTS_ON_PATH" == "" ]; then
         # https://sourceforge.net/projects/anjuta/
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "anjuta" "5697c4a2-f3a5-45d8-a684-1280d0309ae7"
+            "anjuta" "49f769e2-75e1-413c-aed5-707301f0cae7"
     fi
 fi
 #if [ "$SB_ANJUTA_EXISTS_ON_PATH" == "t" ]; then
@@ -2943,7 +2915,7 @@ if [ "$SB_GEANY_EXISTS_ON_PATH" == "" ]; then
         SB_GEANY_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "geany" "faa7f31c-4d34-4639-8284-1280d0309ae7"
+            "geany" "1fab51f5-5a02-41a0-8d24-707301f0cae7"
     fi
 fi
 if [ "$S_FP_GEANY" == "" ]; then
@@ -2963,7 +2935,7 @@ if [ "$SB_KATE_EXISTS_ON_PATH" == "" ]; then
         SB_KATE_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "kate" "fa8bc604-f80a-42bc-8274-1280d0309ae7"
+            "kate" "3ed2efd5-4275-4233-9b14-707301f0cae7"
     fi
 fi
 if [ "$S_FP_KATE" == "" ]; then
@@ -2985,7 +2957,7 @@ if [ "$SB_TEA_EXISTS_ON_PATH" == "" ]; then
         # https://psemiletov.github.io/
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "tea" "154d5456-430a-45d9-8274-1280d0309ae7"
+            "tea" "23ca7535-efe1-443e-b744-707301f0cae7"
     fi
 fi
 if [ "$S_FP_TEA" == "" ]; then
@@ -3005,7 +2977,7 @@ if [ "$SB_TEXMAKER_EXISTS_ON_PATH" == "" ]; then
         # https://www.xm1math.net/texmaker/
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "texmaker" "616a86e3-956f-4d5f-9a74-1280d0309ae7"
+            "texmaker" "f9b43f85-0410-4e4f-ae44-707301f0cae7"
     fi
 fi
 #if [ "$SB_TEXMAKER_EXISTS_ON_PATH" == "t" ]; then
@@ -3044,8 +3016,8 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         #--------------------
         S_FP_DILLORC_TEMPLATE="/home/mmmv/mmmv_userspace_distro_t1/mmmv/lib/templates/2023_06_02_archive_org_copy_of_dillo_org_dillorc.txt"
         # The alias singleliner has been divided between the
-        S_TMP_1="S_FP_TEMPLATE=\"$S_FP_DILLORC_TEMPLATE\" ; if [ -e \"\$S_FP_TEMPLATE\" ]; then if [ -d \"\$S_FP_TEMPLATE\" ]; then echo \"\" ; echo \"The template \" ; echo \"\" ; echo \" \$S_FP_TEMPLATE\" ; echo \"\" ; if [ -h \"\$S_FP_TEMPLATE\" ]; then echo -e \"\\e[31mis a symlink to a folder\\e[39m.\" ; else echo -e \"\\e[31mis a folder\\e[39m.\" ; fi ; echo \"but a file is expected.\" ; echo \"GUID=='4106a9b8-10fe-4e0e-85b5-1280d0309ae7'\" ; echo \"\" ; else S_FP_DILLO_HOME=\"\$HOME/.dillo\" ; S_FP_DILLORC=\"\$S_FP_DILLO_HOME/dillorc\" ; if [ ! -e \"\$S_FP_DILLO_HOME\" ]; then if [ -h \"\$S_FP_DILLO_HOME\" ]; then echo \"\" ; echo \"The \" ; echo \"\" ; echo \" \$S_FP_DILLO_HOME \" ; echo \"\" ; echo -e \"\\e[31mis a broken symlink\\e[39m.\" ; echo \"Failed to create Dillo configuration file.\" ; echo \"GUID=='47eae4b2-90f9-4d72-82b5-1280d0309ae7'\" ; echo \"\" ; else mkdir \"\$S_FP_DILLO_HOME\" ; wait ; sync ; wait ; fi ; fi ; "
-        S_TMP_2="if [ -e \"\$S_FP_DILLO_HOME\" ]; then if [ -d \"\$S_FP_DILLO_HOME\" ]; then if [ -e \"\$S_FP_DILLORC\" ]; then echo \"\" ; echo \"The \" ; echo \"\" ; echo \" \$S_FP_DILLORC\" ; echo \"\" ; if [ -d \"\$S_FP_DILLORC\" ]; then echo -e \"\\e[31malready exists\\e[39m and\" ; if [ -h \"\$S_FP_DILLORC\" ]; then echo -e \"\\e[31mit is a symlink to a folder\\e[39m despite \" ; else echo -e \"\\e[31mit is a folder\\e[39m despite \" ; fi ; echo \"the fact that a file is expected.\" ; else echo -e \"\\e[31malready exists\\e[39m.\" ; fi ; echo \"Not overwriting it.\" ; echo \"GUID=='5a1f2741-41c3-45df-91b5-1280d0309ae7'\" ; echo \"\" ; else if [ -h \"\$S_FP_DILLORC\" ]; then echo \"\" ; echo \"The \" ; echo \"\" ; echo \" \$S_FP_DILLORC\" ; echo \"\" ; echo -e \"\\e[31mis a broken symlink\\e[39m.\" ; echo \"Not overwriting it.\" ; echo \"GUID=='5a120a70-31f5-4d5e-a7b5-1280d0309ae7'\" ; echo \"\" ; else cp \"\$S_FP_TEMPLATE\" \"\$S_FP_DILLORC\" ; wait ; sync ; wait ; if [ ! -e \"\$S_FP_DILLORC\" ]; then echo \"\" ; echo -e \"\\e[31mFailed to create\\e[39m the \" ; echo \"\" ; echo \" \$S_FP_DILLORC\" ; echo \"\" ; echo \"GUID=='f315cf40-d5d7-4321-a3b5-1280d0309ae7'\" ; echo \"\" ; else chmod -f -R 0700 \"\$S_FP_DILLO_HOME\" ; wait ; sync ; wait ; echo \"\" ; echo -e \"\\e[32mCreated\\e[39m \$S_FP_DILLORC\" ; echo \"\" ; fi ; fi ; fi ; else echo \"\" ; echo \"The \" ; echo \"\" ; echo \" \$S_FP_DILLO_HOME \" ; echo \"\" ; echo \"exists, but it is neither a folder \" ; echo \"nor a symlink to a folder.\" ; echo \"GUID=='5c083551-638b-45fd-83a5-1280d0309ae7'\" ; echo \"\" ; fi ; else echo \"\" ; echo -e \"\\e[31mFailed to create folder \\e[39m\" ; echo \"\" ; echo \" \$S_FP_DILLO_HOME \" ; echo \"\" ; echo \"GUID=='1a9ec6a9-8f1b-489e-84a5-1280d0309ae7'\" ; echo \"\" ; fi ; fi ; else echo \"\" ; echo \"The template \" ; echo \"\" ; echo \" \$S_FP_TEMPLATE\" ; echo \"\" ; echo -e \"\\e[31mdoes not exist\\e[39m.\" ; echo \"GUID=='4e1216fc-2eb7-425a-91a5-1280d0309ae7'\" ; echo \"\" ; fi ; "
+        S_TMP_1="S_FP_TEMPLATE=\"$S_FP_DILLORC_TEMPLATE\" ; if [ -e \"\$S_FP_TEMPLATE\" ]; then if [ -d \"\$S_FP_TEMPLATE\" ]; then echo \"\" ; echo \"The template \" ; echo \"\" ; echo \" \$S_FP_TEMPLATE\" ; echo \"\" ; if [ -h \"\$S_FP_TEMPLATE\" ]; then echo -e \"\\e[31mis a symlink to a folder\\e[39m.\" ; else echo -e \"\\e[31mis a folder\\e[39m.\" ; fi ; echo \"but a file is expected.\" ; echo \"GUID=='49ae7672-d3b8-49c1-b444-707301f0cae7'\" ; echo \"\" ; else S_FP_DILLO_HOME=\"\$HOME/.dillo\" ; S_FP_DILLORC=\"\$S_FP_DILLO_HOME/dillorc\" ; if [ ! -e \"\$S_FP_DILLO_HOME\" ]; then if [ -h \"\$S_FP_DILLO_HOME\" ]; then echo \"\" ; echo \"The \" ; echo \"\" ; echo \" \$S_FP_DILLO_HOME \" ; echo \"\" ; echo -e \"\\e[31mis a broken symlink\\e[39m.\" ; echo \"Failed to create Dillo configuration file.\" ; echo \"GUID=='2d5d0875-682c-422d-a244-707301f0cae7'\" ; echo \"\" ; else mkdir \"\$S_FP_DILLO_HOME\" ; wait ; sync ; wait ; fi ; fi ; "
+        S_TMP_2="if [ -e \"\$S_FP_DILLO_HOME\" ]; then if [ -d \"\$S_FP_DILLO_HOME\" ]; then if [ -e \"\$S_FP_DILLORC\" ]; then echo \"\" ; echo \"The \" ; echo \"\" ; echo \" \$S_FP_DILLORC\" ; echo \"\" ; if [ -d \"\$S_FP_DILLORC\" ]; then echo -e \"\\e[31malready exists\\e[39m and\" ; if [ -h \"\$S_FP_DILLORC\" ]; then echo -e \"\\e[31mit is a symlink to a folder\\e[39m despite \" ; else echo -e \"\\e[31mit is a folder\\e[39m despite \" ; fi ; echo \"the fact that a file is expected.\" ; else echo -e \"\\e[31malready exists\\e[39m.\" ; fi ; echo \"Not overwriting it.\" ; echo \"GUID=='54e87152-61b0-4978-8253-707301f0cae7'\" ; echo \"\" ; else if [ -h \"\$S_FP_DILLORC\" ]; then echo \"\" ; echo \"The \" ; echo \"\" ; echo \" \$S_FP_DILLORC\" ; echo \"\" ; echo -e \"\\e[31mis a broken symlink\\e[39m.\" ; echo \"Not overwriting it.\" ; echo \"GUID=='2f98f135-51ad-49b3-9213-707301f0cae7'\" ; echo \"\" ; else cp \"\$S_FP_TEMPLATE\" \"\$S_FP_DILLORC\" ; wait ; sync ; wait ; if [ ! -e \"\$S_FP_DILLORC\" ]; then echo \"\" ; echo -e \"\\e[31mFailed to create\\e[39m the \" ; echo \"\" ; echo \" \$S_FP_DILLORC\" ; echo \"\" ; echo \"GUID=='54eea00b-2539-4214-a633-707301f0cae7'\" ; echo \"\" ; else chmod -f -R 0700 \"\$S_FP_DILLO_HOME\" ; wait ; sync ; wait ; echo \"\" ; echo -e \"\\e[32mCreated\\e[39m \$S_FP_DILLORC\" ; echo \"\" ; fi ; fi ; fi ; else echo \"\" ; echo \"The \" ; echo \"\" ; echo \" \$S_FP_DILLO_HOME \" ; echo \"\" ; echo \"exists, but it is neither a folder \" ; echo \"nor a symlink to a folder.\" ; echo \"GUID=='32d37871-1d49-4031-8733-707301f0cae7'\" ; echo \"\" ; fi ; else echo \"\" ; echo -e \"\\e[31mFailed to create folder \\e[39m\" ; echo \"\" ; echo \" \$S_FP_DILLO_HOME \" ; echo \"\" ; echo \"GUID=='354e9141-e591-48cb-9053-707301f0cae7'\" ; echo \"\" ; fi ; fi ; else echo \"\" ; echo \"The template \" ; echo \"\" ; echo \" \$S_FP_TEMPLATE\" ; echo \"\" ; echo -e \"\\e[31mdoes not exist\\e[39m.\" ; echo \"GUID=='92ef2261-8ff3-408f-8e33-707301f0cae7'\" ; echo \"\" ; fi ; "
         # cope with a Vim flaw/bug that crashes the Vim. The
         #
         #     $HOME/.dillo/dillorc
@@ -3055,7 +3027,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         #     https://web.archive.org/web/20220515221251/https://dillo.org/dillorc
         #
         func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-            "$S_FP_DILLORC_TEMPLATE" "33567653-0b88-421b-b174-1280d0309ae7" \
+            "$S_FP_DILLORC_TEMPLATE" "2eb9b9a1-3a0b-4dde-9c44-707301f0cae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
         if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
             alias mmmv_admin_create_dillorc_t1="$S_TMP_1$S_TMP_2"
@@ -3079,7 +3051,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         #             echo -e "\e[31mis a folder\e[39m." ;
         #         fi ;
         #         echo "but a file is expected." ;
-        #         echo "GUID=='5d6f4341-2b89-4603-afa5-1280d0309ae7'" ;
+        #         echo "GUID=='421cbb92-978c-40f3-af23-707301f0cae7'" ;
         #         echo "" ;
         #     else
         #         S_FP_DILLO_HOME="$HOME/.dillo" ;
@@ -3093,7 +3065,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         #                 echo "" ;
         #                 echo -e "\e[31mis a broken symlink\e[39m." ;
         #                 echo "Failed to create Dillo configuration file." ;
-        #                 echo "GUID=='a2d52a2f-3a60-42a8-82a5-1280d0309ae7'" ;
+        #                 echo "GUID=='56175f84-cfd1-4249-8113-707301f0cae7'" ;
         #                 echo "" ;
         #             else
         #                 mkdir "$S_FP_DILLO_HOME" ; wait ; sync ; wait ;
@@ -3119,7 +3091,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         #                         echo -e "\e[31malready exists\e[39m." ;
         #                     fi ;
         #                     echo "Not overwriting it." ;
-        #                     echo "GUID=='748efa83-2139-4878-9ea5-1280d0309ae7'" ;
+        #                     echo "GUID=='11fdefba-501a-43ee-8f23-707301f0cae7'" ;
         #                     echo "" ;
         #                 else
         #                     if [ -h "$S_FP_DILLORC" ]; then
@@ -3130,7 +3102,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         #                         echo "" ;
         #                         echo -e "\e[31mis a broken symlink\e[39m." ;
         #                         echo "Not overwriting it." ;
-        #                         echo "GUID=='0d58e92c-d5d6-4501-a3a5-1280d0309ae7'" ;
+        #                         echo "GUID=='2d9f8742-bb96-4d06-a043-707301f0cae7'" ;
         #                         echo "" ;
         #                     else
         #                         cp "$S_FP_TEMPLATE"  "$S_FP_DILLORC" ; wait ; sync ; wait ;
@@ -3140,7 +3112,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         #                             echo "" ;
         #                             echo "    $S_FP_DILLORC" ;
         #                             echo "" ;
-        #                             echo "GUID=='2412be13-b63e-4740-a2a5-1280d0309ae7'" ;
+        #                             echo "GUID=='379d0f21-38b1-48ce-bc23-707301f0cae7'" ;
         #                             echo "" ;
         #                         else
         #                             chmod -f -R 0700 "$S_FP_DILLO_HOME" ; wait ; sync ; wait ;
@@ -3158,7 +3130,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         #                 echo "" ;
         #                 echo "exists, but it is neither a folder " ;
         #                 echo "nor a symlink to a folder." ;
-        #                 echo "GUID=='3b6b1127-a09b-4497-82a5-1280d0309ae7'" ;
+        #                 echo "GUID=='e524e814-5eb0-440f-ace3-707301f0cae7'" ;
         #                 echo "" ;
         #             fi ;
         #         else
@@ -3167,7 +3139,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         #             echo "" ;
         #             echo "    $S_FP_DILLO_HOME " ;
         #             echo "" ;
-        #             echo "GUID=='b1fed43c-272e-4f6c-a575-1280d0309ae7'" ;
+        #             echo "GUID=='e3bb1183-5c81-4ecb-b153-707301f0cae7'" ;
         #             echo "" ;
         #         fi ;
         #     fi ;
@@ -3178,7 +3150,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         #     echo "    $S_FP_TEMPLATE" ;
         #     echo "" ;
         #     echo -e "\e[31mdoes not exist\e[39m." ;
-        #     echo "GUID=='722d2e1d-5c81-4c0f-a465-1280d0309ae7'" ;
+        #     echo "GUID=='6313d4b4-662a-42f5-b522-707301f0cae7'" ;
         #     echo "" ;
         # fi ;
         #
@@ -3202,7 +3174,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         SB_CHROMIUM_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "chromium" "0e9fa838-02e0-4b1a-a374-1280d0309ae7"
+            "chromium" "9a120911-d899-458b-8c83-707301f0cae7"
     fi
     if [ "$SB_CHROMIUM_EXISTS_ON_PATH" == "t" ]; then
         alias mmmv_webbrowser_Chromium="$S_CMD_NICE_WEBBROWSER $S_FP_CHROMIUM "
@@ -3215,7 +3187,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         SB_LINKS_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "links" "ed229547-952b-4889-b274-1280d0309ae7"
+            "links" "5cd1b0f4-9e8b-4290-8133-707301f0cae7"
     fi
     if [ "$SB_LINKS_EXISTS_ON_PATH" == "t" ]; then
         alias mmmv_webbrowser_links="$S_CMD_NICE_WEBBROWSER $S_FP_LINKS "
@@ -3239,7 +3211,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         SB_LYNX_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "lynx" "ceed9841-2bef-4e39-9174-1280d0309ae7"
+            "lynx" "11eac8e8-014e-4d64-a933-707301f0cae7"
     fi
     if [ "$SB_LYNX_EXISTS_ON_PATH" == "t" ]; then
         alias mmmv_webbrowser_lynx="$S_CMD_NICE_WEBBROWSER $S_FP_LYNX "
@@ -3287,6 +3259,18 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
     fi
     if [ "$SB_MIDORI_EXISTS_ON_PATH" == "t" ]; then
         alias mmmv_webbrowser_midori="$S_CMD_NICE_WEBBROWSER $S_FP_MIDORI "
+    fi
+    #--------------------
+    S_FP_NYXT="`which nyxt 2> /dev/null`"
+    SB_NYXT_EXISTS_ON_PATH="f"
+    if [ "$S_FP_MIDORI" != "" ]; then
+        # Nyxt is a web browser.
+        #     https://nyxt.atlas.engineer/
+        #     https://github.com/atlas-engineer/nyxt
+        SB_NYXT_EXISTS_ON_PATH="t"
+    fi
+    if [ "$SB_NYXT_EXISTS_ON_PATH" == "t" ]; then
+        alias mmmv_webbrowser_nyxt="$S_CMD_NICE_WEBBROWSER $S_FP_MIDORI "
     fi
     #--------------------
     S_FP_LUAKIT="`which luakit 2> /dev/null`"
@@ -3381,7 +3365,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         # is a wrapper script to the qutebrowser.
         func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
             "$S_FP_0" \
-            "3631b534-8fe2-4869-a274-1280d0309ae7" \
+            "9323c24e-3b77-4228-a443-707301f0cae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
         if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
             S_FP_QUTEBROWSER="$S_FP_0"
@@ -3398,7 +3382,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         # https://github.com/ikskuh/kristall
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "kristall" "5bcc5d3c-322f-4ec8-9274-1280d0309ae7"
+            "kristall" "53d72fd4-5f76-43f2-8413-707301f0cae7"
     fi
     if [ "$SB_KRISTALL_EXISTS_ON_PATH" == "t" ]; then
         alias mmmv_fingerbrowser_Kristall="$S_CMD_NICE_WEBBROWSER $S_FP_KRISTALL "
@@ -3414,7 +3398,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         # https://github.com/makew0rld/amfora
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "amfora" "e9a8c81e-1b81-44f2-8274-1280d0309ae7"
+            "amfora" "532c5105-1543-4db1-8713-707301f0cae7"
     fi
     if [ "$SB_AMFORA_EXISTS_ON_PATH" == "t" ]; then
         alias mmmv_geminibrowser_Amfora="$S_CMD_NICE_WEBBROWSER $S_FP_AMFORA "
@@ -3470,7 +3454,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_MPLAYER_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "mplayer" "446ebf72-e0a1-45c8-a474-1280d0309ae7"
+                "mplayer" "9f755402-a754-4550-8e32-707301f0cae7"
         fi
     fi
     if [ "$SB_MPLAYER_EXISTS_ON_PATH" == "t" ]; then
@@ -3496,7 +3480,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_MPV_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "mpv" "da955bd8-a89a-41db-b274-1280d0309ae7"
+                "mpv" "2400e1e2-6cbf-434e-b032-707301f0cae7"
         fi
     fi
     if [ "$SB_MPV_EXISTS_ON_PATH" == "t" ]; then
@@ -3553,7 +3537,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_VLC_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "vlc" "9cfb3a59-5285-4ce1-b274-1280d0309ae7"
+                "vlc" "3d661152-f1a1-4496-8b22-707301f0cae7"
         fi
     fi
     if [ "$SB_VLC_EXISTS_ON_PATH" == "t" ]; then
@@ -3570,7 +3554,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_CVLC_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "cvlc" "c8e2b352-c3da-4966-b274-1280d0309ae7"
+                "cvlc" "2767ede5-9049-4405-8252-707301f0cae7"
         fi
     fi
     if [ "$SB_CVLC_EXISTS_ON_PATH" == "t" ]; then
@@ -3941,7 +3925,7 @@ if [ "$SB_LFTP_EXISTS_ON_PATH" == "" ]; then
         SB_LFTP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "lftp" "2b2e9254-b107-4556-8274-1280d0309ae7"
+            "lftp" "c43882ba-cd1e-41d0-90f2-707301f0cae7"
     fi
 fi
 if [ "$SB_LFTP_EXISTS_ON_PATH" == "t" ]; then
@@ -3972,7 +3956,7 @@ if [ "$SB_RCLONE_EXISTS_ON_PATH" == "" ]; then
         SB_RCLONE_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "rclone" "446ecd93-d963-470f-8774-1280d0309ae7"
+            "rclone" "3c7f89b2-788d-4e86-a212-707301f0cae7"
     fi
 fi
 #--------------------
@@ -3982,7 +3966,7 @@ if [ "$SB_RSYNC_EXISTS_ON_PATH" == "" ]; then
         SB_RSYNC_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "rsync" "81f31242-27da-462e-8574-1280d0309ae7"
+            "rsync" "1039e791-6b76-4b1e-a512-707301f0cae7"
     fi
 fi
 #--------------------
@@ -3992,7 +3976,7 @@ if [ "$SB_SSH_EXISTS_ON_PATH" == "" ]; then
         SB_SSH_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "ssh" "4603ad44-d17c-4f5f-b974-1280d0309ae7"
+            "ssh" "914fe5db-6883-4348-8b62-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4002,7 +3986,7 @@ if [ "$SB_SCP_EXISTS_ON_PATH" == "" ]; then
         SB_SCP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "scp" "da756b10-668a-4daa-9474-1280d0309ae7"
+            "scp" "1465e1e3-f839-4245-b352-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4012,7 +3996,7 @@ if [ "$SB_TELNET_EXISTS_ON_PATH" == "" ]; then
         SB_TELNET_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "telnet" "64b6533e-aea8-46b5-8274-1280d0309ae7"
+            "telnet" "e891d0e1-c9a4-4b6a-aa41-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4022,7 +4006,7 @@ if [ "$SB_UNISON_EXISTS_ON_PATH" == "" ]; then
         SB_UNISON_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "unison" "d092c855-c956-4f94-a274-1280d0309ae7"
+            "unison" "3368ac83-5ba6-4434-8511-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4032,7 +4016,7 @@ if [ "$SB_NOTMUCH_EXISTS_ON_PATH" == "" ]; then
         SB_NOTMUCH_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "notmuch" "1ddca415-5f36-445c-b674-1280d0309ae7"
+            "notmuch" "5dc14b01-9e73-4b8d-9511-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4042,7 +4026,7 @@ if [ "$SB_OFFLINEIMAP_EXISTS_ON_PATH" == "" ]; then
         SB_OFFLINEIMAP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "offlineimap" "6d9e0c39-1310-4b12-b264-1280d0309ae7"
+            "offlineimap" "22fc9472-dde9-479f-8731-707301f0cae7"
     fi
 fi
 #--------------------------------------------------------------------------
@@ -4113,7 +4097,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
                 if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                     echo ""
                     echo -e "\e[31mgitg exists on PATH while the git is missing.\e[39m"
-                    echo "GUID=='05a1d9e4-1ce5-4449-9465-1280d0309ae7'"
+                    echo "GUID=='e11d4423-0ed7-4544-a942-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -4137,7 +4121,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
                 if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                     echo ""
                     echo -e "\e[31mgitk exists on PATH while the git is missing.\e[39m"
-                    echo "GUID=='438c352e-18e2-44e5-8255-1280d0309ae7'"
+                    echo "GUID=='50800631-9d3b-4c25-b112-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -4147,7 +4131,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
                     echo -e "\e[31mgitk exists on PATH while the gitg is missing.\e[39m"
                     # As of 2021 the gitk has an optionally available
                     # menu option that depends on the gitg.
-                    echo "GUID=='0033c83b-199d-48fb-8355-1280d0309ae7'"
+                    echo "GUID=='d61fc173-b073-4474-b932-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -4212,7 +4196,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
                 SB_FLATPAK_EXISTS_ON_PATH="t"
             else
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "flatpak" "b84cd44a-c854-44c2-9464-1280d0309ae7"
+                    "flatpak" "89868054-a128-42a7-9351-707301f0cae7"
                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                     echo "You MIGHT want to run "
                     echo -e "\e[36m"
@@ -4224,7 +4208,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
                     echo "by one of its developers, Alexander Larsson:"
                     echo "    https://web.archive.org/web/20250320153113/https://blogs.gnome.org/alexl/2018/06/20/flatpak-a-history/"
                     echo "    https://archive.ph/9PNG8"
-                    echo "GUID=='5a91f121-0b16-4c77-8255-1280d0309ae7'"
+                    echo "GUID=='5f521563-3701-4510-bc12-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -4286,7 +4270,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
                 SB_PIPX_EXISTS_ON_PATH="t"
             else
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "pipx" "6fd8d72a-2adb-4e49-8464-1280d0309ae7"
+                    "pipx" "b2528e68-539e-4056-bc71-707301f0cae7"
             fi
         fi
         if [ "$S_FP_PIPX" == "" ]; then
@@ -4306,7 +4290,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
                 SB_NPM_EXISTS_ON_PATH="t"
             else
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "npm" "fc3e4724-01ec-4ec5-a264-1280d0309ae7"
+                    "npm" "14eef364-32c0-4c9c-9311-707301f0cae7"
             fi
         fi
         if [ "$S_FP_NPM" == "" ]; then
@@ -4361,7 +4345,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_ASTYLE_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "astyle" "62c64023-b6fc-4357-8164-1280d0309ae7"
+                "astyle" "1a0c76d5-58ba-4a1f-8641-707301f0cae7"
         fi
     fi
     if [ "$S_FP_ASTYLE" == "" ]; then
@@ -4380,7 +4364,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             # Java, Pawn and VALA source code formatter.
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "uncrustify" "fe95ff30-833a-46d5-9564-1280d0309ae7"
+                "uncrustify" "82352538-467e-499f-a311-707301f0cae7"
         fi
     fi
     if [ "$S_FP_UNCRUSTIFY" == "" ]; then
@@ -4402,7 +4386,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_BISON_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "bison" "36a6de01-763d-4bb1-a564-1280d0309ae7"
+                "bison" "c46111a6-94ac-4297-9b21-707301f0cae7"
         fi
     fi
     #----------------------------------------------------------------------
@@ -4424,7 +4408,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             #-----------------------------------------
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "re2c" "c7f1572d-5338-40cd-8264-1280d0309ae7"
+                "re2c" "3a4eeb81-f578-4bf8-a821-707301f0cae7"
         fi
     fi
     #----------------------------------------------------------------------
@@ -4434,7 +4418,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_YACC_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "yacc" "1b399951-def4-4029-9564-1280d0309ae7"
+                "yacc" "50b7bda5-ae09-468a-8a41-707301f0cae7"
         fi
     fi
     #----------------------------------------------------------------------
@@ -4448,7 +4432,7 @@ if [ "$SB_ATOOL_EXISTS_ON_PATH" == "" ]; then
         SB_ATOOL_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "atool" "2e750e51-e86d-4bc6-a364-1280d0309ae7"
+            "atool" "1fc3b542-f082-455a-9d41-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4458,7 +4442,7 @@ if [ "$SB_ARCHIVEMOUNT_EXISTS_ON_PATH" == "" ]; then
         SB_ARCHIVEMOUNT_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "archivemount" "be71019d-13c7-4790-b264-1280d0309ae7"
+            "archivemount" "68233883-3ab7-4507-a241-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4468,7 +4452,7 @@ if [ "$SB_TAR_EXISTS_ON_PATH" == "" ]; then
         SB_TAR_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "tar" "e2671252-659d-41ad-b264-1280d0309ae7"
+            "tar" "294e0502-875b-4d2d-9351-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4478,7 +4462,7 @@ if [ "$SB_ZIP_EXISTS_ON_PATH" == "" ]; then
         SB_ZIP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "zip" "722a819d-0d06-410b-9d64-1280d0309ae7"
+            "zip" "335f46e3-57ec-4396-bc51-707301f0cae7"
     fi
 fi
 if [ "$SB_ZIP_EXISTS_ON_PATH" == "t" ]; then
@@ -4497,7 +4481,7 @@ if [ "$SB_UNZIP_EXISTS_ON_PATH" == "" ]; then
         SB_UNZIP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "unzip" "170a57d2-c588-4a52-a564-1280d0309ae7"
+            "unzip" "0342b614-94dc-42e4-ac31-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4507,7 +4491,7 @@ if [ "$SB_GZIP_EXISTS_ON_PATH" == "" ]; then
         SB_GZIP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "gzip" "72a4883a-b762-41a4-b364-1280d0309ae7"
+            "gzip" "32ae9942-9a5b-49e7-9010-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4517,7 +4501,7 @@ if [ "$SB_GUNZIP_EXISTS_ON_PATH" == "" ]; then
         SB_GUNZIP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "gunzip" "e4710943-ae5b-4f03-8364-1280d0309ae7"
+            "gunzip" "38aafa72-c7ba-4ab2-9b50-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4532,7 +4516,7 @@ if [ "$SB_PIGZ_EXISTS_ON_PATH" == "" ]; then
         #
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "pigz" "80fad5b2-65e3-425a-a464-1280d0309ae7"
+            "pigz" "24d31e42-cec8-4488-a810-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4543,7 +4527,7 @@ if [ "$SB_PLZIP_EXISTS_ON_PATH" == "" ]; then
         SB_PLZIP_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "plzip" "4c611073-84f2-4b21-9164-1280d0309ae7"
+            "plzip" "269ddfd1-2037-4f77-b910-707301f0cae7"
     fi
 fi
 if [ "$S_FP_PLZIP" == "" ]; then
@@ -4613,7 +4597,7 @@ if [ "$SB_TARLZ_EXISTS_ON_PATH" == "" ]; then
         #-------------------------------------------------
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "tarlz" "f7b8c753-c24f-4d20-a564-1280d0309ae7"
+            "tarlz" "1aebb6d1-c7f1-4f02-8930-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4628,7 +4612,7 @@ if [ "$SB_XZ_EXISTS_ON_PATH" == "" ]; then
         export XZ_DEFAULTS="--memlimit=$S_TMP_0"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "xz" "11427418-59a6-4cba-9564-1280d0309ae7"
+            "xz" "7c255197-1d1e-4a4a-8530-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4638,7 +4622,7 @@ if [ "$SB_UNXZ_EXISTS_ON_PATH" == "" ]; then
         SB_UNXZ_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "unxz" "46db861f-8fc1-4586-a464-1280d0309ae7"
+            "unxz" "23d3e7d1-2a44-4acc-bd50-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4649,7 +4633,7 @@ if [ "$SB_RAR_EXISTS_ON_PATH" == "" ]; then
     else
         if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "rar" "34ea4204-0872-4a05-ad64-1280d0309ae7"
+                "rar" "97c50d33-97b8-45b7-8040-707301f0cae7"
         fi
     fi
 fi
@@ -4660,7 +4644,7 @@ if [ "$SB_UNRAR_EXISTS_ON_PATH" == "" ]; then
         SB_UNRAR_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "unrar" "471b454a-8477-4fbc-9454-1280d0309ae7"
+            "unrar" "501abb71-fa62-4255-b820-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4670,7 +4654,7 @@ if [ "$SB_ARJ_EXISTS_ON_PATH" == "" ]; then
         SB_ARJ_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "arj" "149e6184-36c5-4065-a554-1280d0309ae7"
+            "arj" "e3a6b6b4-b79d-4387-bd90-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4680,7 +4664,7 @@ if [ "$SB_XAR_EXISTS_ON_PATH" == "" ]; then
         SB_XAR_EXISTS_ON_PATH="t"
     #else
     #    func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-    #        "xar" "2fbe2794-08f0-4803-a254-1280d0309ae7"
+    #        "xar" "25f429ad-7b0e-4040-9520-707301f0cae7"
     fi
 fi
 #--------------------
@@ -4697,7 +4681,7 @@ if [ "$SB_XZ_EXISTS_ON_PATH" != "" ]; then
                     echo ""
                     echo "     XZ_DEFAULTS==\"$XZ_DEFAULTS\" "
                     echo ""
-                    echo "GUID=='ec4ced2d-7633-4de1-b345-1280d0309ae7'"
+                    echo "GUID=='5146180a-44c0-4fa9-a112-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -4710,7 +4694,7 @@ if [ "$SB_XZ_EXISTS_ON_PATH" != "" ]; then
                 echo ""
                 echo "     SB_XZ_EXISTS_ON_PATH==\"$SB_XZ_EXISTS_ON_PATH\" "
                 echo ""
-                echo "GUID=='41ef5f25-99b6-4b84-a445-1280d0309ae7'"
+                echo "GUID=='288849f2-183f-4730-b342-707301f0cae7'"
                 echo ""
             fi
         fi
@@ -4723,7 +4707,7 @@ else
         echo ""
         echo "     SB_XZ_EXISTS_ON_PATH==\"$SB_XZ_EXISTS_ON_PATH\" "
         echo ""
-        echo "GUID=='613cd14c-b0c4-4c3a-9445-1280d0309ae7'"
+        echo "GUID=='752d39c4-1108-4ad7-a322-707301f0cae7'"
         echo ""
     fi
 fi
@@ -4762,7 +4746,7 @@ if [ "$SB_PDFTOCAIRO_EXISTS_ON_PATH" == "" ]; then
         SB_PDFTOCAIRO_EXISTS_ON_PATH="t"
     #else
         #func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #    "pdftocairo" "e23c7319-0c92-49f4-a454-1280d0309ae7"
+        #    "pdftocairo" "42b2fea3-e1e8-4d51-bb40-707301f0cae7"
     fi
 fi
 if [ "$S_FP_PDFTOCAIRO" == "" ]; then
@@ -4779,7 +4763,7 @@ if [ "$SB_PDFTOHTMl_EXISTS_ON_PATH" == "" ]; then
         SB_PDFTOHTMl_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "pdftohtml" "d8438925-6a92-46b5-a554-1280d0309ae7"
+            "pdftohtml" "5668a6a4-63e3-4a1b-bb30-707301f0cae7"
     fi
 fi
 if [ "$S_FP_PDFTOHTMl" == "" ]; then
@@ -4796,7 +4780,7 @@ if [ "$SB_PDFTOPPM_EXISTS_ON_PATH" == "" ]; then
         SB_PDFTOPPM_EXISTS_ON_PATH="t"
     #else
         #func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #    "pdftoppm" "a353601e-e482-456d-9454-1280d0309ae7"
+        #    "pdftoppm" "2c07d5a5-2ad9-4ea3-8840-707301f0cae7"
     fi
 fi
 if [ "$S_FP_PDFTOPPM" == "" ]; then
@@ -4813,7 +4797,7 @@ if [ "$SB_PDFTOPS_EXISTS_ON_PATH" == "" ]; then
         SB_PDFTOPS_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "pdftops" "ffd1a02b-3b4a-4aa8-a554-1280d0309ae7"
+            "pdftops" "155bfc97-dcbe-4fb4-b450-707301f0cae7"
     fi
 fi
 if [ "$S_FP_PDFTOPS" == "" ]; then
@@ -4830,7 +4814,7 @@ if [ "$SB_PDFTOSRC_EXISTS_ON_PATH" == "" ]; then
         SB_PDFTOSRC_EXISTS_ON_PATH="t"
     #else
         #func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #    "pdftosrc" "56eaaa14-a08c-4e95-a254-1280d0309ae7"
+        #    "pdftosrc" "b5da00d6-d766-4c16-8120-707301f0cae7"
     fi
 fi
 if [ "$S_FP_PDFTOSRC" == "" ]; then
@@ -4847,7 +4831,7 @@ if [ "$SB_PDFTOTEXT_EXISTS_ON_PATH" == "" ]; then
         SB_PDFTOTEXT_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "pdftotext" "3b2687a3-e17b-42d4-b254-1280d0309ae7"
+            "pdftotext" "3c9dc5f2-f14b-44bd-a440-707301f0cae7"
     fi
 fi
 if [ "$S_FP_PDFTOTEXT" == "" ]; then
@@ -4875,7 +4859,7 @@ if [ "$SB_PANDOC_EXISTS_ON_PATH" == "" ]; then
     else
         #--------------------
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "pandoc" "04373c4c-e998-4996-8554-1280d0309ae7"
+            "pandoc" "45e765fa-001a-42b8-b620-707301f0cae7"
         #--------------------
         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
             if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
@@ -4887,7 +4871,7 @@ if [ "$SB_PANDOC_EXISTS_ON_PATH" == "" ]; then
                 echo -e "\e[36m"
                 echo "    apt-get install pandoc texlive-latex-base texlive-fonts-recommended texlive-xetex "
                 echo -e "\e[39m"
-                echo "GUID=='ef188f15-0715-479d-b545-1280d0309ae7'"
+                echo "GUID=='3a55a283-67c5-4ccd-9841-707301f0cae7'"
                 echo ""
             fi
         fi
@@ -4911,7 +4895,7 @@ if [ "$SB_GNOMETYPINGMONITOR_EXISTS_ON_PATH" == "" ]; then
                 echo -e "You may want to\e[33m run the alias mmmv_ui_kill_gnometypingmonitor_t1\e[39m"
                 echo "or switch the gnome-typing-monitor off some other way,"
                 echo "because that bully-ware is running right now."
-                echo "GUID=='106afd43-590e-49e4-9835-1280d0309ae7'"
+                echo "GUID=='681bfe5e-2345-4ed2-b621-707301f0cae7'"
                 echo ""
             fi
         fi
@@ -4932,7 +4916,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_XDOTOOL_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "xdotool" "fdf4491f-c87c-4af1-9154-1280d0309ae7"
+                "xdotool" "51853ee5-57bd-4da2-b120-707301f0cae7"
         fi
     fi
     if [ "$SB_XDOTOOL_EXISTS_ON_PATH" == "t" ]; then
@@ -4947,7 +4931,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_WMCTRL_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "wmctrl" "c5f51539-55bb-4160-8154-1280d0309ae7"
+                "wmctrl" "44795991-c414-4251-a920-707301f0cae7"
         fi
     fi
     if [ "$SB_WMCTRL_EXISTS_ON_PATH" == "t" ]; then
@@ -4964,7 +4948,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
     if [ "$SB_GSETTINGS_WORKS_T1" != "" ]; then
         func_mmmv_verify_sb_t_f_but_do_not_exit_t2 \
             "$SB_GSETTINGS_WORKS_T1" "SB_GSETTINGS_WORKS_T1" \
-            "21b1a031-2227-4e36-9b54-1280d0309ae7"
+            "645ca56b-0157-4562-984f-707301f0cae7"
         if [ "$SB_VERIFICATION_FAILED" == "t" ]; then
             SB_GSETTINGS_WORKS_T1="f" # to allow code at future locations
                                       # of the control flow to work
@@ -4987,12 +4971,12 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                     echo "    SB_GSETTINGS_WORKS_T1==\"$SB_GSETTINGS_WORKS_T1\""
                     echo "    SB_GSETTINGS_EXISTS_ON_PATH==\"$SB_GSETTINGS_EXISTS_ON_PATH\""
                     echo "are in conflict with each other."
-                    echo "GUID=='b46a5d50-3f7c-4887-a535-1280d0309ae7'"
+                    echo "GUID=='e30f329c-7515-4e93-9721-707301f0cae7'"
                     echo ""
                 fi
             fi
         #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #         "gsettings" "bcd52314-9a24-4761-9554-1280d0309ae7"
+        #         "gsettings" "43f365c6-03c6-48d3-b94f-707301f0cae7"
         fi
     fi
     if [ "$SB_GSETTINGS_EXISTS_ON_PATH" == "t" ]; then
@@ -5027,7 +5011,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_IMPORT_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "import" "da49ff15-007f-48be-b354-1280d0309ae7"
+                "import" "2f6dab15-7810-4296-bb3f-707301f0cae7"
         fi
     fi
     if [ "$SB_IMPORT_EXISTS_ON_PATH" == "t" ]; then
@@ -5049,7 +5033,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_GNOMECHARACTERS_EXISTS_ON_PATH="t"
         # else
         #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #         "gnome-characters" "4fffdf2d-158d-491f-b454-1280d0309ae7"
+        #         "gnome-characters" "024e9c98-8eb1-4322-b14f-707301f0cae7"
         fi
     fi
     if [ "$SB_GNOMECHARACTERS_EXISTS_ON_PATH" == "t" ]; then
@@ -5062,7 +5046,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_GNOMETWEAKS_EXISTS_ON_PATH="t"
         # else
         #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #         "gnome-tweaks" "a4b7dca5-1836-43f8-8154-1280d0309ae7"
+        #         "gnome-tweaks" "741313dc-7ebc-4894-b82f-707301f0cae7"
         fi
     fi
     if [ "$SB_GNOMETWEAKS_EXISTS_ON_PATH" == "t" ]; then
@@ -5075,7 +5059,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_GNOMESHELLEXTENSIONPREFS_EXISTS_ON_PATH="t"
         # else
         #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #         "gnome-shell-extension-prefs" "4cf32a23-8e32-4138-8454-1280d0309ae7"
+        #         "gnome-shell-extension-prefs" "2c6c32ba-0b75-4774-833f-707301f0cae7"
         fi
     fi
     if [ "$SB_GNOMESHELLEXTENSIONPREFS_EXISTS_ON_PATH" == "t" ]; then
@@ -5096,7 +5080,7 @@ if [ "$MMMV_SB_LOOK_FOR_OFFICE_SOFTWARE" == "t" ]; then
             # to and from LibreOffice document formats.
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "unoconv" "1f12812e-176c-484c-8254-1280d0309ae7"
+                "unoconv" "1a83bea4-611d-4f34-961f-707301f0cae7"
         fi
     fi
     #----------------------------------------------------------------------
@@ -5110,13 +5094,13 @@ if [ "$SB_BAT_EXISTS_ON_PATH" == "" ]; then
         SB_BAT_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "bat" "1e42ae24-6d9c-4850-9144-1280d0309ae7"
+            "bat" "8115d054-82f6-4d05-ac1f-707301f0cae7"
         if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
             echo "\"bat\" MIGHT be installed by executing "
             echo -e "\e[36m"
             echo "    cargo install bat "
             echo -e "\e[39m"
-            echo "GUID=='655f3f4c-d66d-4c66-a125-1280d0309ae7'"
+            echo "GUID=='5d854633-7164-4c54-9b41-707301f0cae7'"
             echo ""
         fi
     fi
@@ -5135,7 +5119,7 @@ if [ "$SB_ZOXIDE_EXISTS_ON_PATH" == "" ]; then
         fi
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "zoxide" "380cce35-f101-468d-8344-1280d0309ae7"
+            "zoxide" "9f051383-f3bd-4b70-a61f-707301f0cae7"
         if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
             echo "\"zoxide\" MIGHT be installed by executing "
             echo -e "\e[36m"
@@ -5146,7 +5130,7 @@ if [ "$SB_ZOXIDE_EXISTS_ON_PATH" == "" ]; then
             echo -e "\e[36m"
             echo "    eval \"\$(zoxide init bash)\" "
             echo -e "\e[39m"
-            echo "GUID=='87d8fe35-a4ef-41f6-b225-1280d0309ae7'"
+            echo "GUID=='590cee85-b2b5-4733-8a51-707301f0cae7'"
             echo ""
         fi
     fi
@@ -5163,7 +5147,7 @@ if [ "$SB_EXA_EXISTS_ON_PATH" == "" ]; then
         # are declared at a lower part of this file.
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "exa" "895a3ad7-4797-4de6-9644-1280d0309ae7"
+            "exa" "b13a56b7-19ff-466a-984f-707301f0cae7"
         if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
             echo "\"exa\" MIGHT be installed by executing "
             echo -e "\e[36m"
@@ -5172,7 +5156,7 @@ if [ "$SB_EXA_EXISTS_ON_PATH" == "" ]; then
             echo "In the case of Debian based operating systems "
             echo "the \"exa\" MIGHT be available form the "
             echo "operating system standard package collection."
-            echo "GUID=='2c263184-6cba-4b4d-9525-1280d0309ae7'"
+            echo "GUID=='93f3de2e-3522-4372-8991-707301f0cae7'"
             echo ""
         fi
     fi
@@ -5191,7 +5175,7 @@ func_mmmv_userspace_distro_t1_lambda_01_declare_alias_sorted_ls1X(){
             echo -e "\e[31mThe ~/.bashrc or some subpart of it is flawed. \e[39m"
             echo "The function that outputs this message "
             echo "is in a role of a lambda-function."
-            echo "GUID=='c8c34a30-d939-45ba-9225-1280d0309ae7'"
+            echo "GUID=='1c6c0e93-f601-4478-ac51-707301f0cae7'"
             echo ""
         fi
     fi
@@ -5256,13 +5240,13 @@ if [ "$SB_MCFLY_EXISTS_ON_PATH" == "" ]; then
         SB_MCFLY_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "mcfly" "305a3552-5a4b-466e-a344-1280d0309ae7"
+            "mcfly" "22538265-5e41-4440-924f-707301f0cae7"
         if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
             echo "\"mcfly\" MIGHT be installed by executing "
             echo -e "\e[36m"
             echo "    cargo install mcfly "
             echo -e "\e[39m"
-            echo "GUID=='46b5f242-e8e2-4528-9315-1280d0309ae7'"
+            echo "GUID=='f2a461b3-65df-4267-88e1-707301f0cae7'"
             echo ""
         fi
     fi
@@ -5289,7 +5273,17 @@ if [ "$SB_GITUI_EXISTS_ON_PATH" == "" ]; then
         SB_GITUI_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "gitui" "f30acab3-0ef7-4418-ac44-1280d0309ae7"
+            "gitui" "8585bd94-dc91-439a-b54f-707301f0cae7"
+    fi
+fi
+#----------------------------------------
+if [ "$SB_FZF_EXISTS_ON_PATH" == "" ]; then
+    SB_FZF_EXISTS_ON_PATH="f" # rg is installed by "cargo install ripgrep"
+    if [ "`which fzf 2> /dev/null`" != "" ]; then
+        SB_FZF_EXISTS_ON_PATH="t"
+    else
+        func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
+            "fzf" "9123cb0f-134c-4282-9caf-707301f0cae7"
     fi
 fi
 #----------------------------------------
@@ -5299,7 +5293,7 @@ if [ "$SB_RG_EXISTS_ON_PATH" == "" ]; then
         SB_RG_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "rg/ripgrep" "260f9352-ee73-4c9d-a344-1280d0309ae7"
+            "rg/ripgrep" "d1e0091a-6db5-4472-89af-707301f0cae7"
     fi
 fi
 if [ "$SB_RG_EXISTS_ON_PATH" == "t" ]; then
@@ -5338,7 +5332,7 @@ if [ "$SB_WIKITUI_EXISTS_ON_PATH" == "" ]; then
         SB_WIKITUI_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "wiki-tui" "1bbf6932-e66a-4567-8244-1280d0309ae7"
+            "wiki-tui" "a5d99153-45d1-4b54-8d2f-707301f0cae7"
     fi
 fi
 #----------------------------------------
@@ -5388,13 +5382,13 @@ if [ "$SB_YTDLP_EXISTS_ON_PATH" == "" ]; then
         #---------------------------------------------
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "yt-dlp" "1e61bc75-7b66-4593-9144-1280d0309ae7"
+            "yt-dlp" "57eedb51-292c-4200-b95f-707301f0cae7"
         if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
             echo "\"yt-dlp\" MIGHT be installed by executing "
             echo -e "\e[36m"
             echo "    pipx install yt-dlp "
             echo -e "\e[39m"
-            echo "GUID=='cfd2165b-88b7-4a8b-b215-1280d0309ae7'"
+            echo "GUID=='21675ba4-ab5c-4904-b431-707301f0cae7'"
             echo ""
         fi
     fi
@@ -5415,13 +5409,13 @@ if [ "$SB_TRAFILATURA_EXISTS_ON_PATH" == "" ]; then
         #
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "trafilatura" "ec99bd2d-8830-4dbb-a144-1280d0309ae7"
+            "trafilatura" "a521a139-767b-4249-a84f-707301f0cae7"
         if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
             echo "\"trafilatura\" MIGHT be installed by executing "
             echo -e "\e[36m"
             echo "    pipx install trafilatura "
             echo -e "\e[39m"
-            echo "GUID=='02371c2d-0c16-4321-a305-1280d0309ae7'"
+            echo "GUID=='92b988f7-9adc-4150-b4f1-707301f0cae7'"
             echo ""
         fi
     fi
@@ -5435,13 +5429,13 @@ if [ "$SB_PDM_EXISTS_ON_PATH" == "" ]; then
         #     https://github.com/pdm-project/pdm
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "pdm" "10a45258-9188-4439-b444-1280d0309ae7"
+            "pdm" "4efdcd45-6b0b-488e-9b2f-707301f0cae7"
         if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
             echo "\"pdm\" MIGHT be installed by executing "
             echo -e "\e[36m"
             echo "    pipx install --include-deps --force pdm "
             echo -e "\e[39m"
-            echo "GUID=='3beb8130-011a-47e0-8405-1280d0309ae7'"
+            echo "GUID=='63061538-c415-410f-9e11-707301f0cae7'"
             echo ""
         fi
     fi
@@ -5457,7 +5451,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             SB_AUTOCONF_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "autoconf" "5db5cb44-c68e-4204-9344-1280d0309ae7"
+                "autoconf" "c3d5b504-d8cd-4df2-9d4f-707301f0cae7"
         fi
     fi
     #----------------------------------------------------------------------
@@ -5488,7 +5482,7 @@ if [ "$SB_YOUTUBEDLGUI_EXISTS_ON_PATH" == "" ]; then
                 # gets uninstalled during the installation
                 # of of the "youtubedl-gui".
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "youtubedl-gui" "86960350-371c-484c-a244-1280d0309ae7"
+                    "youtubedl-gui" "1c5b1f8f-e7b7-445f-831f-707301f0cae7"
             fi
         fi
     fi
@@ -5500,7 +5494,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
                 if [ "$SB_YOUTUBEDLGUI_EXISTS_ON_PATH" == "f" ]; then
                     if [ "$SB_Q4OSYOUTUBEDOWNLOADER_EXISTS_ON_PATH" == "f" ]; then
                         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                            "q4os-youtube-downloader" "29dda85e-0cee-4817-b444-1280d0309ae7"
+                            "q4os-youtube-downloader" "4bc7f2b4-cda5-49af-864e-707301f0cae7"
                     fi
                 fi
             fi
@@ -5521,7 +5515,7 @@ if [ "$SB_YTFZF_EXISTS_ON_PATH" == "" ]; then
     # else
     #     if [ "$SB_YTDLP_EXISTS_ON_PATH" == "t" ]; then
     #         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-    #             "ytfzf" "6463b59f-02bd-49ea-9f34-1280d0309ae7"
+    #             "ytfzf" "b485e8df-84e9-4b04-824e-707301f0cae7"
     #         if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
     #             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
     #                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
@@ -5533,7 +5527,7 @@ if [ "$SB_YTFZF_EXISTS_ON_PATH" == "" ]; then
     #                     echo -e "\e[36m"
     #                     echo "    apt-get install ytfzf"
     #                     echo -e "\e[39m"
-    #                     echo "GUID=='2c1c4620-f7e5-4bcf-a205-1280d0309ae7'"
+    #                     echo "GUID=='53986a82-7e56-481a-8340-707301f0cae7'"
     #                     echo ""
     #                 fi
     #             fi
@@ -5548,7 +5542,7 @@ if [ "$SB_UNCOMPFACE_EXISTS_ON_PATH" == "" ]; then
         SB_UNCOMPFACE_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "uncompface" "c2864e17-be54-485c-9334-1280d0309ae7"
+            "uncompface" "50e40572-0057-4044-be2e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -5558,7 +5552,7 @@ if [ "$SB_COMPFACE_EXISTS_ON_PATH" == "" ]; then
         SB_COMPFACE_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "compface" "1e92bbd2-cd43-4bdd-b434-1280d0309ae7"
+            "compface" "422d29c3-5869-422c-991e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -5569,7 +5563,7 @@ if [ "$SB_CONVMV_EXISTS_ON_PATH" == "" ]; then
         # It's a file name encoding conversion tool.
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "convmv" "53ad921c-cc0a-4a6b-b234-1280d0309ae7"
+            "convmv" "61af3119-a644-4c8b-911e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -5605,7 +5599,7 @@ if [ "$SB_BC_EXISTS_ON_PATH" == "" ]; then
         SB_BC_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "bc" "2895ba83-c7dc-439f-b734-1280d0309ae7"
+            "bc" "355fe614-5a63-4184-a72e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -5615,7 +5609,7 @@ if [ "$SB_CONCALC_EXISTS_ON_PATH" == "" ]; then
         SB_CONCALC_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "concalc" "4cebc844-a262-4dec-9334-1280d0309ae7"
+            "concalc" "47871e03-c879-4b9b-812e-707301f0cae7"
     fi
 fi
 #--------------------
@@ -5642,7 +5636,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "f" ]; then
             SB_XCLIP_EXISTS_ON_PATH="t"
         else
            func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-               "xclip" "44c6e859-703a-4dca-9534-1280d0309ae7"
+               "xclip" "38d7d8c2-1f57-4ddb-b63e-707301f0cae7"
         fi
     fi
     if [ "$SB_XCLIP_EXISTS_ON_PATH" == "t" ]; then
@@ -5692,7 +5686,7 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             else
                 # Please comment out the next 2 lines on distributions that are not based on Debian.
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "debtree" "cfb83225-c1e3-47f1-8134-1280d0309ae7"
+                    "debtree" "4a268395-b257-4afb-812e-707301f0cae7"
                 # Thank You.
             fi
         fi
@@ -5709,13 +5703,14 @@ if [ "$MMMV_USERSPACE_DISTRO_T1_SB_LOOK_FOR_DEVELOPMENT_TOOLS" == "t" ]; then
             fi
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "m4" "5e186d65-d954-475d-9e34-1280d0309ae7"
+                "m4" "d5b5c36c-b944-4ba0-9f1e-707301f0cae7"
         fi
     fi
     #----------------------------------------------------------------------
 fi
 #--------------------
 if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
+    #--------------------
     if [ "$SB_PACTL_EXISTS_ON_PATH" == "" ]; then
         SB_PACTL_EXISTS_ON_PATH="f"
         if [ "`which pactl 2> /dev/null`" != "" ]; then
@@ -5725,11 +5720,11 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             #     pactl set-default-sink bluez_output.6E_35_E0_0E_92_3B.1
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "pactl" "6a97a684-b5f9-4859-b534-1280d0309ae7"
+                "pactl" "e1d330a7-bffa-4225-ad4e-707301f0cae7"
             if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                 echo "On Debian based systems the \"pactl\" MIGHT be installed "
                 echo -e "by installing a package named \"\e[33mpulseaudio-utils\e[39m\"."
-                echo "GUID=='d8022c39-a1a0-4340-84f4-1280d0309ae7'"
+                echo "GUID=='3555637d-dd55-4c16-a720-707301f0cae7'"
                 echo ""
             fi
         fi
@@ -5753,6 +5748,37 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             fi
         fi
     fi
+    #--------------------
+    if [ "$SB_PWCLI_EXISTS_ON_PATH" == "" ]; then
+        SB_PWCLI_EXISTS_ON_PATH="f"
+        if [ "`which pw-cli 2> /dev/null`" != "" ]; then
+            SB_PWCLI_EXISTS_ON_PATH="t"
+        else
+            func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
+                "pw-cli" "2a2c1c72-05c3-4a7a-924e-707301f0cae7"
+        fi
+    fi
+    #--------------------
+    if [ "$SB_LSPCI_EXISTS_ON_PATH" == "" ]; then
+        SB_LSPCI_EXISTS_ON_PATH="f"
+        if [ "`which lspci 2> /dev/null`" != "" ]; then
+            SB_LSPCI_EXISTS_ON_PATH="t"
+        else
+            func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
+                "lspci" "8e4da037-3255-414b-979e-707301f0cae7"
+        fi
+    fi
+    #--------------------
+    if [ "$SB_LSUSB_EXISTS_ON_PATH" == "" ]; then
+        SB_LSUSB_EXISTS_ON_PATH="f"
+        if [ "`which lsusb 2> /dev/null`" != "" ]; then
+            SB_LSUSB_EXISTS_ON_PATH="t"
+        else
+            func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
+                "lsusb" "a162329e-b1ac-43ab-b23e-707301f0cae7"
+        fi
+    fi
+    #--------------------
 fi
 #--------------------
 if [ "$SB_LOCALECTL_EXISTS_ON_PATH" == "" ]; then
@@ -5805,7 +5831,7 @@ if [ "$SB_SETXKBMAP_EXISTS_ON_PATH" == "" ]; then
         if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "f" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "setxkbmap" "8860a525-4413-45d1-8434-1280d0309ae7"
+                    "setxkbmap" "ad5e556b-9f96-43ef-80be-707301f0cae7"
             fi
         fi
     fi
@@ -5847,7 +5873,7 @@ if [ "$SB_XWALLPAPER_EXISTS_ON_PATH" == "" ]; then
         if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "f" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID" == "f" ]; then
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "xwallpaper" "19f87418-d569-488d-a534-1280d0309ae7"
+                    "xwallpaper" "37ed9003-e911-46f4-a03e-707301f0cae7"
             fi
         fi
     fi
@@ -5871,11 +5897,11 @@ fi
 #         if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "f" ]; then
 #             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID" == "f" ]; then
 #                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-#                     "xbackground" "fbd7aa12-43b6-4661-9434-1280d0309ae7"
+#                     "xbackground" "57685d63-3fd8-4af1-ab1e-707301f0cae7"
 #                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
 #                     echo "On Debian based systems the \"xbackground\" MIGHT be installed "
 #                     echo -e "by installing a package named \"\e[33mx11-xserver-utils\e[39m\"."
-#                     echo "GUID=='cb636551-4b8f-46d5-95f4-1280d0309ae7'"
+#                     echo "GUID=='69e34c3e-56f2-4521-8930-707301f0cae7'"
 #                     echo ""
 #                 fi
 #             fi
@@ -5898,11 +5924,11 @@ if [ "$SB_XSET_EXISTS_ON_PATH" == "" ]; then
             # As of 2026_04 the "xset" is available at Windows10 WSL.
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID" == "f" ]; then
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "xset" "54ae9921-9251-4f10-8b34-1280d0309ae7"
+                    "xset" "c467ce53-78c0-4975-823e-707301f0cae7"
                 if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                     echo "On Debian based systems the \"xset\" MIGHT be installed "
                     echo -e "by installing a package named \"\e[33mxsettingsd\e[39m\"."
-                    echo "GUID=='40b3cf21-c0ae-4b9e-84f4-1280d0309ae7'"
+                    echo "GUID=='b8f6aed0-2648-4aca-9610-707301f0cae7'"
                     echo ""
                 fi
             fi
@@ -5921,7 +5947,7 @@ if [ "$SB_XSSLOCK_EXISTS_ON_PATH" == "" ]; then
         if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "f" ]; then
             if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID" == "f" ]; then
                 func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                    "xss-lock" "34aebe21-943b-465d-9534-1280d0309ae7"
+                    "xss-lock" "ea30dbe2-f715-434c-b81e-707301f0cae7"
             fi
         fi
     fi
@@ -5935,7 +5961,7 @@ if [ "$SB_XRANDR_EXISTS_ON_PATH" == "" ]; then
         # xrandr does exist and work at 2026 era Windows10 WSL Debian.
         if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID" == "f" ]; then
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "xrandr" "0aed2a26-b8a8-41e9-9234-1280d0309ae7"
+                "xrandr" "e31afce3-a743-4c99-9a3e-707301f0cae7"
         fi
     fi
 fi
@@ -5947,7 +5973,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_RESIZE_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "resize" "fe56e32b-c5ef-4e2d-b334-1280d0309ae7"
+                "resize" "5cf95aa3-63c1-4d6e-b44e-707301f0cae7"
         fi
     fi
     if [ "$SB_RESIZE_EXISTS_ON_PATH" == "t" ]; then
@@ -5961,7 +5987,7 @@ if [ "$SB_SHRED_EXISTS_ON_PATH" == "" ]; then
         SB_SHRED_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "shred" "bf0ad317-88f2-4c7c-9234-1280d0309ae7"
+            "shred" "2bfb7481-7e79-4ef2-921d-707301f0cae7"
     fi
 fi
 if [ "$SB_SHRED_EXISTS_ON_PATH" == "t" ]; then
@@ -5978,7 +6004,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_SNAP_EXISTS_ON_PATH="t"
         # else
         #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #         "snap" "c1f81d92-d23c-45bf-ad24-1280d0309ae7"
+        #         "snap" "50ff16b5-a393-44f9-a44d-707301f0cae7"
         #     if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
         #         if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
         #             if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
@@ -6008,12 +6034,12 @@ if [ "$SB_UUENCODE_EXISTS_ON_PATH" == "" ]; then
         SB_UUENCODE_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "uuencode" "96ebea15-c6a4-459a-8324-1280d0309ae7"
+            "uuencode" "3023df9a-0540-4169-ba5d-707301f0cae7"
         #if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                 echo -e "The \"\e[33muuencode\e[39m\""
                 echo -e "MIGHT be part of the package \"\e[33msharutils\e[39m\". "
-                echo "GUID=='51d5d587-5a0a-4ab0-85e4-1280d0309ae7'"
+                echo "GUID=='117fb493-c45d-4070-a310-707301f0cae7'"
                 echo ""
             fi
         #fi
@@ -6026,12 +6052,12 @@ if [ "$SB_UUDECODE_EXISTS_ON_PATH" == "" ]; then
         SB_UUDECODE_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "uudecode" "d5e37b0b-ce3a-4086-8524-1280d0309ae7"
+            "uudecode" "2bcb3d55-007a-4950-ac5d-707301f0cae7"
         #if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                 echo -e "The \"\e[33muudecode\e[39m\""
                 echo -e "MIGHT be part of the package \"\e[33msharutils\e[39m\". "
-                echo "GUID=='65f12b89-f5ef-42af-87e4-1280d0309ae7'"
+                echo "GUID=='242a0146-6645-4371-b750-707301f0cae7'"
                 echo ""
             fi
         #fi
@@ -6044,14 +6070,14 @@ if [ "$SB_UUID_EXISTS_ON_PATH" == "" ]; then
         SB_UUID_EXISTS_ON_PATH="t"
     else
        func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-           "uuid" "4e1a15d5-1f4d-4093-8524-1280d0309ae7"
+           "uuid" "51c8047b-8516-4c16-804d-707301f0cae7"
         if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                 # https://superuser.com/questions/621297/how-do-i-install-uuidgen
                 # archival copy: https://archive.ph/S56pQ
                 echo "On Debian based systems the \"uuid\" MIGHT be installed "
                 echo -e "by installing a package named \"\e[33muuid-runtime\e[39m\"."
-                echo "GUID=='55ef51f1-6be8-40b4-a4e4-1280d0309ae7'"
+                echo "GUID=='5d77a401-65b9-45f9-b710-707301f0cae7'"
                 echo ""
             fi
         fi
@@ -6075,7 +6101,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_FCCACHE_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "fc-cache" "46d8a93b-374b-48d5-a324-1280d0309ae7"
+                "fc-cache" "300fd291-441c-4126-831d-707301f0cae7"
         fi
     fi
     if [ "$SB_FCCACHE_EXISTS_ON_PATH" == "t" ]; then
@@ -6108,7 +6134,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_FCLIST_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "fc-list" "407d2c51-12ed-4668-9324-1280d0309ae7"
+                "fc-list" "21ae222c-e2b4-4e94-971d-707301f0cae7"
         fi
     fi
     if [ "$SB_FCLIST_EXISTS_ON_PATH" == "t" ]; then
@@ -6127,7 +6153,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_IPTABLES_EXISTS_ON_PATH="t"
         # else
         #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #         "iptables" "6633e551-1533-4193-8424-1280d0309ae7"
+        #         "iptables" "751290ac-d11a-4b85-8e2d-707301f0cae7"
         fi
     fi
 fi
@@ -6144,7 +6170,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_UFW_EXISTS_ON_PATH="t"
         # else
         #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #         "ufw" "bb53f84c-0263-4b07-a424-1280d0309ae7"
+        #         "ufw" "45053572-650b-4e0d-8d4d-707301f0cae7"
         fi
     fi
 fi
@@ -6157,7 +6183,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_GUFW_EXISTS_ON_PATH="t"
         else
             func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-                "gufw" "9fa30c47-5c7d-4095-b324-1280d0309ae7"
+                "gufw" "27dcfb72-fa62-4161-981d-707301f0cae7"
         fi
     fi
 fi
@@ -6181,38 +6207,49 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
             SB_AUTHBIND_EXISTS_ON_PATH="t"
         # else
         #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #         "iptables" "5d3c32a5-1fbd-4777-b424-1280d0309ae7"
+        #         "iptables" "f372b973-2b97-4330-8f4d-707301f0cae7"
         fi
     fi
 fi
 #--------------------------------------------------------------------------
-FP_DOT_VIM_MANUALLY_INSTALLED_PLUGINS="$HOME/.vim/manually_installed_plugins"
-if [ ! -e "$FP_DOT_VIM_MANUALLY_INSTALLED_PLUGINS" ]; then
-    if [ -h "$FP_DOT_VIM_MANUALLY_INSTALLED_PLUGINS" ]; then
-        if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
-            echo ""
-            echo "The"
-            echo "    $FP_DOT_VIM_MANUALLY_INSTALLED_PLUGINS"
-            echo ""
-            echo "is a broken symlink."
-            echo "GUID=='7becf44a-b2b0-403b-a5d4-1280d0309ae7'"
-            echo ""
+func_mmmv_userspace_distro_t1_create_dot_vim_subfolder_t1(){
+    local S_FP_FOLDER="$1"
+    #----------------------------------------------------------------------
+    if [ ! -e "$S_FP_FOLDER" ]; then
+        if [ -h "$S_FP_FOLDER" ]; then
+            if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
+                echo ""
+                echo "The"
+                echo "    $S_FP_FOLDER"
+                echo ""
+                echo "is a broken symlink."
+                echo "GUID=='2d82af61-c390-401c-9750-707301f0cae7'"
+                echo ""
+            fi
+        else
+            mkdir -p $S_FP_FOLDER
+            func_mmmv_wait_and_sync_t1
+            func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
+                "$S_FP_FOLDER" \
+                "1ea2df61-5a60-4ddb-b45d-707301f0cae7" \
+                "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
         fi
     else
-        mkdir -p $FP_DOT_VIM_MANUALLY_INSTALLED_PLUGINS
-        func_mmmv_wait_and_sync_t1
+        # The next line gives an error message, if it is a file.
         func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-            "$FP_DOT_VIM_MANUALLY_INSTALLED_PLUGINS" \
-            "35a99bf2-4314-42ae-9324-1280d0309ae7" \
+            "$S_FP_FOLDER" \
+            "2b034a32-74eb-4bfd-b81d-707301f0cae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     fi
-else
-    # The next line gives an error message, if it is a file.
-    func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-        "$FP_DOT_VIM_MANUALLY_INSTALLED_PLUGINS" \
-        "239bb02d-ee45-40b2-a124-1280d0309ae7" \
-        "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
-fi
+    #----------------------------------------------------------------------
+} # func_mmmv_userspace_distro_t1_create_dot_vim_subfolder_t1
+
+S_FP_DOT_VIM_SUBFOLDER="$HOME/.vim/plugin"  # global plugins that all start at Vim startup
+func_mmmv_userspace_distro_t1_create_dot_vim_subfolder_t1  "$S_FP_DOT_VIM_SUBFOLDER"
+S_FP_DOT_VIM_SUBFOLDER="$HOME/.vim/ftplugin" # file type sepcific plugins that need to be switched on at $HOME/.vimrc to autoload during the opening of a given file type
+func_mmmv_userspace_distro_t1_create_dot_vim_subfolder_t1  "$S_FP_DOT_VIM_SUBFOLDER"
+S_FP_DOT_VIM_SUBFOLDER="$HOME/.vim/pack"
+func_mmmv_userspace_distro_t1_create_dot_vim_subfolder_t1  "$S_FP_DOT_VIM_SUBFOLDER"
 
 #--------------------------------------------------------------------------
 # For security reasons each operating system user installs its own set
@@ -6409,15 +6446,15 @@ fi
 #--------------------------------------------------------------------------
 if [ "$SB_WGET_EXISTS_ON_PATH" == "t" ]; then
     S_FP_0="$MMMV_USERSPACE_DISTRO_T1_HOME/mmmv/etc/common_bashrc/subparts/mmmv_userspace_distro_t1_specific/_bashrc_subpart_wget_t1_modified"
-    func_mmmv_include_bashfile_if_possible_t2 "$S_FP_0" "47ff6c94-5cf2-4085-9524-1280d0309ae7"
+    func_mmmv_include_bashfile_if_possible_t2 "$S_FP_0" "4f50be02-db24-4a51-a35d-707301f0cae7"
 fi
 
 S_FP_0="$MMMV_USERSPACE_DISTRO_T1_HOME/mmmv/etc/common_bashrc/subparts/general/_bashrc_subpart_create_redirection_HTML_t1"
-func_mmmv_include_bashfile_if_possible_t2 "$S_FP_0" "78c5dd4f-13f1-4390-a324-1280d0309ae7"
+func_mmmv_include_bashfile_if_possible_t2 "$S_FP_0" "c2e46de9-79c5-474d-bf5d-707301f0cae7"
 
 if [ "$SB_FIND_EXISTS_ON_PATH" == "t" ]; then
     S_FP_0="$MMMV_USERSPACE_DISTRO_T1_HOME/mmmv/etc/common_bashrc/subparts/mmmv_userspace_distro_t1_specific/_bashrc_subpart_find_t1_modified"
-    func_mmmv_include_bashfile_if_possible_t2 "$S_FP_0" "5e899234-2540-4c85-a124-1280d0309ae7"
+    func_mmmv_include_bashfile_if_possible_t2 "$S_FP_0" "4cbadb95-ffc8-4529-957d-707301f0cae7"
 fi
 #--------------------------------------------------------------------------
 S_TMP_0="`echo $LANG | grep UTF-8 `"
@@ -6431,7 +6468,7 @@ if [ "$S_TMP_0" == "" ]; then
         echo "does not have a value with the required suffix of \"UTF-8\"."
         echo "Some of the possible accepted values are:"
         echo "\"en_GB.UTF-8\", \"en_US.UTF-8\", \"C.UTF-8\"."
-        echo "GUID=='ebdd0d33-d18d-40c3-a4d4-1280d0309ae7'"
+        echo "GUID=='582f37ef-3939-4433-9360-707301f0cae7'"
         echo ""
         # The UTF-8 locale is required by the Mosh .
         # https://mosh.org/
@@ -6467,7 +6504,7 @@ Some references:
 else
     S_TMP_0="The sshfs was not at PATH "
     S_TMP_1="at the start of this console session. "
-    S_TMP_2="GUID=='355789d6-ec7a-4142-84d4-1280d0309ae7'"
+    S_TMP_2="GUID=='6378e604-50a6-4586-8620-707301f0cae7'"
     export S_MMMV_HINT_SSHFS_T1="$S_TMP_0$S_NEWLINE$S_TMP_1$S_NEWLINE$S_TMP_2"
 fi
 if [ "`which fusermount 2> /dev/null`" == "" ]; then
@@ -6475,7 +6512,7 @@ if [ "`which fusermount 2> /dev/null`" == "" ]; then
     # that are mounted with the sshfs.
     S_TMP_0="The fusermount was not at PATH "
     S_TMP_1="at the start of this console session. "
-    S_TMP_2="GUID=='e7ce9e24-4c61-431f-81c4-1280d0309ae7'"
+    S_TMP_2="GUID=='17a4fb24-8b58-4adf-9510-707301f0cae7'"
     export S_MMMV_HINT_SSHFS_T1="$S_TMP_0$S_NEWLINE$S_TMP_1$S_NEWLINE$S_TMP_2"
 fi
 alias mmmv_ls_doc_SSHFS_hint_t1="echo \"\"; \\
@@ -6657,7 +6694,7 @@ func_general_Linux_userspace_specific_declarations(){
         else
             func_mmmv_verify_sb_t_f_but_do_not_exit_t1 \
                 "$SB_USERNAME_IS_root" \
-                "cfbb6d4f-c49a-47af-9124-1280d0309ae7"
+                "1ce23b74-75e2-41c3-9e1d-707301f0cae7"
         fi # whoami === root
     fi
     #----------------------------------------------------------------------
@@ -6665,7 +6702,7 @@ func_general_Linux_userspace_specific_declarations(){
     if [ -e $S_TMP_2 ]; then
         if [ -d $S_TMP_2 ]; then
             func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
-                "$S_TMP_2" "e4c39229-cd1a-40ba-b424-1280d0309ae7"
+                "$S_TMP_2" "47d83453-17c4-4cfe-a11d-707301f0cae7"
             # The "snaps" are Ubuntu/Canonical version of
             # "universal" Linux packages
             #
@@ -6677,7 +6714,7 @@ func_general_Linux_userspace_specific_declarations(){
             #
         else
             func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-                "$S_TMP_2" "1ac69338-5915-4ded-8124-1280d0309ae7" \
+                "$S_TMP_2" "4428b714-d7c2-48ba-a13d-707301f0cae7" \
                 "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
         fi
     fi
@@ -6725,7 +6762,7 @@ func_Windows_Subsystem_for_Linux_WSL_userspace_specific_declarations(){
             SB_POWERSHELL_EXE_EXISTS_ON_PATH="t"
         else
            func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-               "powershell.exe" "2e83ed5f-6e5b-48e2-b214-1280d0309ae7"
+               "powershell.exe" "3c9222e5-c522-4979-b34d-707301f0cae7"
         fi
     fi
     if [ "$SB_POWERSHELL_EXE_EXISTS_ON_PATH" == "t" ]; then
@@ -6738,7 +6775,7 @@ func_Windows_Subsystem_for_Linux_WSL_userspace_specific_declarations(){
             SB_CLIP_EXE_EXISTS_ON_PATH="t"
         # else
         #    func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-        #        "clip.exe" "02c410fe-a413-4cc9-a214-1280d0309ae7"
+        #        "clip.exe" "3a1a16c1-bfb8-427a-a64c-707301f0cae7"
         fi
     fi
     if [ "$SB_CLIP_EXE_EXISTS_ON_PATH" == "t" ]; then
@@ -6747,7 +6784,7 @@ func_Windows_Subsystem_for_Linux_WSL_userspace_specific_declarations(){
     #----------------------------------------------------------------------
     S_FP_TASKLIST_EXE="/mnt/c/Windows/System32/tasklist.exe"
     func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-        "$S_FP_TASKLIST_EXE" "2b6b1054-9b3b-4e10-a114-1280d0309ae7" \
+        "$S_FP_TASKLIST_EXE" "15b33822-3cac-415e-ba1c-707301f0cae7" \
         "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         S_TMP_0="vcxsrv.exe"
@@ -6767,12 +6804,12 @@ func_Windows_Subsystem_for_Linux_WSL_userspace_specific_declarations(){
                     echo ""
                     echo "    https://sourceforge.net/projects/vcxsrv/"
                     echo ""
-                    echo "GUID=='0f3c2512-c4d4-4b54-a5c4-1280d0309ae7'"
+                    echo "GUID=='45a6ad30-34b6-440c-b190-707301f0cae7'"
                 else
                     echo ""
                     echo "X11 not available." # as probabilistically expected, so
                     # no long distracting texts needed.
-                    echo "GUID=='d31c5ee9-beda-424f-bdc4-1280d0309ae7'"
+                    echo "GUID=='59cee1c3-fd7e-45d7-a74f-707301f0cae7'"
                 fi
                 echo ""
             fi
@@ -6806,7 +6843,7 @@ func_Windows_Subsystem_for_Linux_WSL_userspace_specific_declarations(){
     local S_FP_BASHFILE="$MMMV_USERSPACE_DISTRO_T1_HOME/mmmv/etc/common_bashrc/subparts/mmmv_userspace_distro_t1_specific/appliance_instance_specific_Bash_code/autogenerated_by_adduser_cmd/Windows_10_WSL_Debian_v_4_4_0_autogenerated_bashrc.bash"
     local SB_OK_4_THE_BASHFILE_2_BE_MISSING_OPTIONAL="f" # domain: {"","t","f"}
     func_mmmv_include_bashfile_if_possible_t2 "$S_FP_BASHFILE" \
-        "3eb2c253-5404-4756-8114-1280d0309ae7" "$SB_OK_4_THE_BASHFILE_2_BE_MISSING_OPTIONAL"
+        "33e5d277-2ea6-421c-92cc-707301f0cae7" "$SB_OK_4_THE_BASHFILE_2_BE_MISSING_OPTIONAL"
     alias dmesg="sudo /bin/dmesg "
     #alias hddtemp="sudo /usr/sbin/hddtemp "
     #----------------------------------------------------------------------
@@ -6816,7 +6853,7 @@ func_Windows_Subsystem_for_Linux_WSL_userspace_specific_declarations(){
     else
         func_mmmv_verify_sb_t_f_but_do_not_exit_t1 \
             "$SB_USERNAME_IS_root" \
-            "92e8d04d-2e48-4b31-b514-1280d0309ae7"
+            "39b3fd41-3541-4684-972c-707301f0cae7"
     fi
     #----------------------------------------------------------------------
 } # func_Windows_Subsystem_for_Linux_WSL_userspace_specific_declarations
@@ -6835,7 +6872,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "t" ]; then
     #     else
     #         # The
     #         func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1 \
-    #             "$S_FP_0" "c532ed20-3f6b-4abc-a114-1280d0309ae7" \
+    #             "$S_FP_0" "34de3c33-8388-4164-a05c-707301f0cae7" \
     #             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
     #         # is here for outputting an error message.
     #     fi
@@ -6848,7 +6885,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "t" ]; then
     #         %SystemRoot%\system32\WindowsPowerShell\v1.0\powershell.exe
     func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
         "$MMMV_USERSPACE_DISTRO_T1_LINUX_ANDROID_TERMUX" \
-        "72337641-8a2e-4a01-b414-1280d0309ae7" \
+        "b145eb0d-f23e-4d66-944c-707301f0cae7" \
         "f"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         PATH="$S_FP_0:$PATH"
@@ -6860,14 +6897,14 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "t" ]; then
             SB_POWERSHELL_EXE_EXISTS_ON_PATH="t"
         else
            func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-               "powershell.exe" "551acc5f-1fa8-4d51-b514-1280d0309ae7"
+               "powershell.exe" "251f9813-6103-490d-9e3c-707301f0cae7"
            if [ "$SB_OK_TO_DISPLAY_COMMENT" == "t" ]; then
                echo ""
                echo "Some further information about that MIGHT be available at "
                echo -e "\e[33m"
                echo "https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.3#winget "
                echo -e "\e[39m"
-               echo "GUID=='9a1a4e53-1382-44b1-b4c4-1280d0309ae7'"
+               echo "GUID=='25089325-bd99-4bfa-b14f-707301f0cae7'"
                echo ""
            fi
         fi
@@ -6934,14 +6971,14 @@ func_FreeBSD_userspace_specific_declarations(){
         local S_FP_LSBLK_V2021_07_11_HOME="$MMMV_USERSPACE_DISTRO_T1_HOME/mmmv/operating_system_specific/FreeBSD/lsblk_for_FreeBSD/lsblk_for_FreeBSD_by_Slawomir_Wojciech_Wojtczak_and_minor_contributors/2021_07_11_downloaded"
         func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1 \
             "$S_FP_LSBLK_V2021_07_11_HOME" \
-            "f4c39e1d-0a26-47b3-9414-1280d0309ae7"
+            "2eaf28d4-d984-425a-a03c-707301f0cae7"
     else
         if [ "$SB_ABSENCE_DETECTED" != "t" ]; then
             if [ "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT" == "t" ]; then
                 echo ""
                 echo -e "\e[31mThe code in this function is flawed.\e[39m"
                 echo "SB_ABSENCE_DETECTED==\"$SB_ABSENCE_DETECTED\"."
-                echo "GUID=='82e80314-f502-4830-acc4-1280d0309ae7'"
+                echo "GUID=='23287bd2-85b2-4536-925f-707301f0cae7'"
                 echo ""
             fi
         fi
@@ -6955,7 +6992,7 @@ if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "t" ]; then
         export MMMV_USERSPACE_DISTRO_T1_LINUX_ANDROID_TERMUX_BIN="$MMMV_USERSPACE_DISTRO_T1_LINUX_ANDROID_TERMUX/bin"
         func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
             "$MMMV_USERSPACE_DISTRO_T1_LINUX_ANDROID_TERMUX_BIN" \
-            "44fabb43-d180-48a6-b114-1280d0309ae7" \
+            "22d191f5-a289-40a1-be5c-707301f0cae7" \
             "$SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE_DEFAULT"
         if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
             Z_PATH="$MMMV_USERSPACE_DISTRO_T1_LINUX_ANDROID_TERMUX_BIN:$Z_PATH"
@@ -6990,7 +7027,7 @@ if [ "$SB_LIBTOOL_EXISTS_ON_PATH" == "" ]; then
         SB_LIBTOOL_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "libtool" "659ccb27-83f5-4c97-8314-1280d0309ae7"
+            "libtool" "54cae405-1411-4bd5-b74c-707301f0cae7"
     fi
 fi
 #--------------------------------------------------------------------------
@@ -7020,7 +7057,7 @@ if [ "$SB_FOSSIL_EXISTS_ON_PATH" == "" ]; then
         SB_FOSSIL_EXISTS_ON_PATH="t"
     else
         func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-            "fossil" "3b45d250-21ed-4005-b214-1280d0309ae7"
+            "fossil" "2b18b877-4bad-443c-b3dc-707301f0cae7"
     fi
 fi
 if [ "$SB_FOSSIL_EXISTS_ON_PATH" == "t" ]; then
@@ -7036,7 +7073,7 @@ if [ "$SB_GEOMYIDAE_EXISTS_ON_PATH" == "" ]; then
         SB_GEOMYIDAE_EXISTS_ON_PATH="t"
     # else
     #     func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
-    #         "geomyidae " "5f074835-43df-46c5-a114-1280d0309ae7"
+    #         "geomyidae " "4e19a147-ca11-4836-971b-707301f0cae7"
     fi
 fi
 # if [ "$SB_GEOMYIDAE_EXISTS_ON_PATH" == "t" ]; then
@@ -7069,6 +7106,42 @@ if [ "$SB_AGREP_EXISTS_ON_PATH" == "" ]; then
         #
     fi
 fi
+#--------------------------------------------------------------------------
+if [ "$SB_APLAY_EXISTS_ON_PATH" == "" ]; then
+    SB_APLAY_EXISTS_ON_PATH="f"
+    if [ "`which aplay 2> /dev/null`" != "" ]; then
+        SB_APLAY_EXISTS_ON_PATH="t"
+    else
+        #--------------------
+        if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
+            if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "f" ]; then
+                if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
+                    func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
+                        "aplay" "3ef33024-0bc2-4846-ad3b-707301f0cae7"
+                fi
+            fi
+        fi
+        #--------------------
+    fi
+fi
+#--------------------------------------------------------------------------
+if [ "$SB_ARECORD_EXISTS_ON_PATH" == "" ]; then
+    SB_ARECORD_EXISTS_ON_PATH="f"
+    if [ "`which arecord 2> /dev/null`" != "" ]; then
+        SB_ARECORD_EXISTS_ON_PATH="t"
+    else
+        #--------------------
+        if [ "$SB_OPERATINGSYSTEM_LINUX" == "t" ]; then
+            if [ "$SB_OPERATINGSYSTEM_LINUX_WSL" == "f" ]; then
+                if [ "$SB_OPERATINGSYSTEM_LINUX_ANDROID_TERMUX" == "f" ]; then
+                    func_mmmv_userspace_distro_t1_err_msg_console_program_missing_t1 \
+                        "arecord" "1e9cd605-9829-4582-831b-707301f0cae7"
+                fi
+            fi
+        fi
+        #--------------------
+    fi
+fi
 #==========================================================================
-# S_VERSION_OF_THIS_FILE="8c5e4091-754a-4f4b-9514-1280d0309ae7"
+# S_VERSION_OF_THIS_FILE="17c4e774-e407-4561-813b-707301f0cae7"
 #==========================================================================

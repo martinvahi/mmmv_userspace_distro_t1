@@ -1,5 +1,5 @@
 :"=========================================================================
-:"  Copyright 2012, martin.vahi@softf1.com that has an
+:"  Copyright 2012, Martin.Vahi@softf1.com that has an
 :"  Estonian personal identification code of 38108050020.
 :"  All rights reserved.
 :"
@@ -140,7 +140,10 @@
 :" This vimscript uses various other files, like
 :" MP3 files for notifications and so forth.
 :" The g:MV_herbengine_path is for holding that data.
-:let g:MV_herbengine_path=$HOME."/m_local/var/vim/herbengine/"
+:"--------
+:"let g:MV_herbengine_path=$HOME."/m_local/var/vim/herbengine/"
+:let g:MV_herbengine_path=expand('~')."/m_local/var/vim/herbengine/"
+:"--------
 
 :" The temporary file name contains a date to avoid vim process collisions.
 :let g:exec_output_tmpfile1=substitute("/tmp/".g:MV_tmpfile_prefix.system(" date +%Y%m%d%H%M%S%N ")."--tmp_script.bash" ,"\n","","g")
@@ -609,7 +612,7 @@
 :                endif
 :               "-----------
 :            if i_max_number_of_tries <= i_n
-:                throw "The vimscript needs to be improved. GUID=='9280bd56-6960-451e-8473-126031908ae7'"
+:                throw "The vimscript needs to be improved. GUID=='0e46ed1a-8086-4321-b10a-c26121f0cae7'"
 :                endif
 :        endwhile
 :       "---------------
@@ -2107,7 +2110,7 @@
 :               " The initial version of the $<s_orig> was supposed to be
 :               " swapped with a temporary string,<s_subst_1>, but
 :               " for some reason the $<s_orig> is still part of the text.
-:        throw "The vimscript is flawed. GUID=='3b3fdb12-845d-4e8c-8573-126031908ae7'"
+:        throw "The vimscript is flawed. GUID=='e9590034-7503-405f-830a-c26121f0cae7'"
 :        endif
 :       "---------------
 :    let @@=s_copypaste_tmp1
@@ -2540,16 +2543,17 @@
 :    else
 :           "---------------
 :        if (a:sbb_display_err_msg_if_file_missing=="true")
-:            echo "The file '".a:s_fp_file_candidate."' is missing. GUID=='143b691a-11d4-4572-a473-126031908ae7'"
+:            echo "The file '".a:s_fp_file_candidate."' is missing. GUID=='4b9aac44-40f1-416e-b10a-c26121f0cae7'"
 :        else
 :            if (a:sbb_display_err_msg_if_file_missing!="false")
-:                echo "Part of the ~/.vimrc is FLAWED. a:sbb_display_err_msg_if_file_missing=='".a:sbb_display_err_msg_if_file_missing."' GUID=='19b18948-b58b-40ba-a173-126031908ae7'"
+:                echo "Part of the ~/.vimrc is FLAWED. a:sbb_display_err_msg_if_file_missing=='".a:sbb_display_err_msg_if_file_missing."' GUID=='b4f1c21c-e50c-4303-830a-c26121f0cae7'"
 :                endif
 :            endif
 :           "---------------
 :        endif
 :endfun "MV_run_vimrc_subpart_if_file_exists_t1
-:call MV_run_vimrc_subpart_if_file_exists_t1($HOME."/.mmmv/_vimrc_userspecific_subpart_that_will_be_overwritten_automatically.vim","false")
+:"call MV_run_vimrc_subpart_if_file_exists_t1($HOME."/.mmmv/_vimrc_userspecific_subpart_that_will_be_overwritten_automatically.vim","false")
+:call MV_run_vimrc_subpart_if_file_exists_t1(expand('~')."/.mmmv/_vimrc_userspecific_subpart_that_will_be_overwritten_automatically.vim","false")
 :"-------------------------------------------------------------------------
 :fun! MV_linebreaks_to_DOS_format_t1()
 :"    https://stackoverflow.com/questions/82726/convert-dos-windows-line-endings-to-linux-line-endings-in-vim
@@ -2582,6 +2586,36 @@
 :"    echo ''.s2
 :    normal p
 :endfun "MV_cg_GUID_t1
+:"-------------------------------------------------------------------------
+:fun! MV_vimsrc_private_try_to_load_programming_language_server_clients_t1()
+:    if 899 < v:version
+:"       Vim version is at least 9.0.0
+:"       ------------------------------------------------------------------
+:        let MV_s_tmp_0=$MMMV_USERSPACE_DISTRO_T1_HOME
+:        if MV_s_tmp_0 != ""
+:"           --------------------------------------------------------------
+:            let MV_s_tmp_1=expand('~')."/.vim/pack/downloads/opt/lsp"
+:            let sbb_folder_exists=MV_sbb_folder_exists_t1(MV_s_tmp_1)
+:            if  sbb_folder_exists == "true"
+:"               ------------------------------------------------------------------
+:                let MV_s_tmp_2=MV_s_tmp_1."/plugin/lsp.vim"
+:                let sbb_file_exists=MV_sbb_file_exists_t1(MV_s_tmp_2)
+:                if  sbb_file_exists == "true"
+:                    let MV_s_tmp_3=''.$MMMV_USERSPACE_DISTRO_T1_HOME.'/mmmv/etc/_vimrc_optional_subparts/_vimrc_Vim9plus_specific_settings_of_a_client_for_a_programming_language_server.vimscript'
+:                    " The
+:                    let sbb_display_err_msg_if_file_missing="false"
+:                    " because this ~/.vimrc candidate should be usable
+:                    " also without the mmmv_userspace_distro_t1.
+:                    call MV_run_vimrc_subpart_if_file_exists_t1(MV_s_tmp_3, sbb_display_err_msg_if_file_missing)
+:                    endif
+:"               ------------------------------------------------------------------
+:                endif
+:"           --------------------------------------------------------------
+:            endif
+:"       ------------------------------------------------------------------
+:        endif
+:endfun "MV_vimsrc_private_try_to_load_programming_language_server_clients_t1
+:call MV_vimsrc_private_try_to_load_programming_language_server_clients_t1()
 :"-------------------------------------------------------------------------
 :command -nargs=0 Ast call MV_astylem_cmd()
 :command -nargs=0 Astr call MV_rbeautify_cmd()
@@ -2975,7 +3009,6 @@
 :command -nargs=0 TRLRuby2PHPsingllinerif1 call MV_TRLRuby2PHPsingllinerif1()
 :command -nargs=0 TRLRuby2PHPiforwhilet1 call MV_TRLRuby2PHP_if_or_while_t1()
 :command -nargs=0 TRLRuby2PHPhthaskeyt1 call MV_TRLRuby2PHP_ht_has_key_t1()
-
 :"=========================================================================
-:" S_VERSION_OF_THIS_FILE="145217c5-57c3-4838-8673-126031908ae7"
+:" S_VERSION_OF_THIS_FILE="63358fc8-bd1b-4cae-910a-c26121f0cae7"
 :"=========================================================================
