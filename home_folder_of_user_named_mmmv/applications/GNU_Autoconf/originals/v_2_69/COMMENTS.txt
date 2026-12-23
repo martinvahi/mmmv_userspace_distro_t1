@@ -1,0 +1,9 @@
+
+The
+
+    ./GNU_Autoconf_v_2_69.zip
+
+has been obtained on 2026_12_18 by downloading and repacking
+
+    https://ftp.gnu.org/gnu/autoconf/autoconf-2.69.tar.gz
+
