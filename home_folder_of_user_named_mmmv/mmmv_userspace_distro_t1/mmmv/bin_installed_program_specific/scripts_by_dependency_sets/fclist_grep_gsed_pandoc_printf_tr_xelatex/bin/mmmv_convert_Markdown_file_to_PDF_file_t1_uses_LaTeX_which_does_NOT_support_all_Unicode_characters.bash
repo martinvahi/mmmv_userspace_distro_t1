@@ -19,7 +19,7 @@ S_FP_ORIG="`pwd`"
 
 MMMV_BASH_BOILERPLATE_VERSION="subject_to_initialisation"
 func_mmmv_bash_boilerplate_version(){
-    local S_GUID="542825b2-c8c9-446a-835c-5383d0609ae7"
+    local S_GUID="aaa6fc50-87eb-47f7-a342-c0301151cae7"
     local S_TIMESTAMP="_subject_to_initialisation_"
 # RENESSAATOR_BLOCK_START
 # RENESSAATOR_BLOCK_ID=block_566c89e2-c6f0-12ed-9d8a-1c6f6552f9e6_city
@@ -74,7 +74,7 @@ func_mmmv_init_s_timestamp_if_not_inited_t1(){
             echo ""
             echo "    S_TIMESTAMP=\"$S_TIMESTAMP\""
             echo ""
-            echo "GUID=='ada13155-8121-4336-835c-5383d0609ae7'"
+            echo "GUID=='3d03b1a2-4b31-489a-a242-c0301151cae7'"
             echo ""
         fi
     fi
@@ -89,7 +89,7 @@ func_mmmv_verify_S_FP_ORIG_but_do_not_exit_t1(){
         echo ""
         echo -e "\e[31mThe code of this script has the flaw\e[39m that"
         echo "the variable S_FP_ORIG has not been set."
-        echo "GUID=='1f1e7cc2-bfbd-4461-835c-5383d0609ae7'"
+        echo "GUID=='1adb3aae-8b61-4849-9142-c0301151cae7'"
         echo ""
     else
         if [ ! -e "$S_FP_ORIG" ]; then
@@ -102,7 +102,7 @@ func_mmmv_verify_S_FP_ORIG_but_do_not_exit_t1(){
             echo ""
             echo "    S_FP_ORIG==\"$S_FP_ORIG\""
             echo ""
-            echo "GUID=='9fa63645-370d-4bfc-a35c-5383d0609ae7'"
+            echo "GUID=='c0b9562d-c5d6-4e23-b142-c0301151cae7'"
             echo ""
         else
             if [ ! -d "$S_FP_ORIG" ]; then
@@ -114,7 +114,7 @@ func_mmmv_verify_S_FP_ORIG_but_do_not_exit_t1(){
                 echo ""
                 echo "    S_FP_ORIG==$S_FP_ORIG"
                 echo ""
-                echo "GUID=='a3deca40-1f5c-4ae2-a54c-5383d0609ae7'"
+                echo "GUID=='b665803e-b559-4fc9-8442-c0301151cae7'"
                 echo ""
             fi
         fi
@@ -130,7 +130,7 @@ func_mmmv_verify_S_FP_ORIG_but_do_not_exit_t1(){
     #    else
     #        echo ""
     #        echo "The code of this script is flawed."
-    #        echo "GUID=='5a14a912-c04d-435a-a34c-5383d0609ae7'"
+    #        echo "GUID=='482c0532-c53b-4737-8842-c0301151cae7'"
     #        echo ""
     #    fi
 } # func_mmmv_verify_S_FP_ORIG_but_do_not_exit_t1
@@ -148,7 +148,7 @@ func_mmmv_verify_S_FP_ORIG_but_do_not_exit_t2(){
             echo "    SB_FUNC_MMMV_VERIFY_S_FP_ORIG_BUT_DO_NOT_EXIT_T2_S_FB_ORIG_ALREADY_VERIFIED==\"$SB_FUNC_MMMV_VERIFY_S_FP_ORIG_BUT_DO_NOT_EXIT_T2_S_FB_ORIG_ALREADY_VERIFIED\""
             echo ""
             echo "has a domain of {\"f\", \"t\"}."
-            echo "GUID=='938a5817-1825-43fe-8d4c-5383d0609ae7'"
+            echo "GUID=='e0102347-7c67-4473-a342-c0301151cae7'"
             echo ""
         else
             func_mmmv_verify_S_FP_ORIG_but_do_not_exit_t1
@@ -173,7 +173,7 @@ func_mmmv_assert_nonempty_string_but_do_not_exit_t1(){
         echo "    S_GUID_CANDIDATE==\"\""
         echo ""
         echo "but it is expected to be a GUID."
-        echo "GUID=='a3d84f21-70a1-4aca-924c-5383d0609ae7'"
+        echo "GUID=='2b91404b-cd5a-40d2-8132-c0301151cae7'"
         echo ""
         SB_NO_ERRORS_YET_1="f"
     fi
@@ -187,11 +187,11 @@ func_mmmv_assert_nonempty_string_but_do_not_exit_t1(){
         echo ""
         if [ "$SB_NO_ERRORS_YET" == "f" ]; then
             echo "is expected to be initialized to \"t\" before calling this function."
-            echo "GUID=='5e001dc5-6445-44eb-b24c-5383d0609ae7'"
+            echo "GUID=='20e3df72-757c-47af-a432-c0301151cae7'"
         else
             echo "is expected to be initialized to \"t\" before calling this function"
             echo "and its domain is {\"f\", \"t\"}."
-            echo "GUID=='355267e3-0ac2-4423-a94c-5383d0609ae7'"
+            echo "GUID=='58460581-bdd3-4a8c-bd32-c0301151cae7'"
         fi
         if [ "$SB_NO_ERRORS_YET_1" == "t" ]; then
             echo "GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
@@ -211,7 +211,7 @@ func_mmmv_assert_nonempty_string_but_do_not_exit_t1(){
             echo ""
             echo "    S_VARIABLE_NAME_IN_CALLING_CODE==\"\""
             echo ""
-            echo "GUID=='5291e2d3-c2b2-4bde-a44c-5383d0609ae7'"
+            echo "GUID=='c977ee54-511d-4eed-9332-c0301151cae7'"
             if [ "$SB_NO_ERRORS_YET_1" == "t" ]; then  # should be always true at this line
                 echo "GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
@@ -229,7 +229,7 @@ func_mmmv_assert_nonempty_string_but_do_not_exit_t1(){
             echo "    $S_VARIABLE_NAME_IN_CALLING_CODE==\"$S_IN\""
             echo ""
             echo "but it is expected to be something other than an empty string."
-            echo "GUID=='24c4cc2d-d7a9-4c98-824c-5383d0609ae7'"
+            echo "GUID=='264d1f61-466b-4c24-b532-c0301151cae7'"
             if [ "$SB_NO_ERRORS_YET_1" == "t" ]; then  # should be always true at this line
                 echo "GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
@@ -256,7 +256,7 @@ func_mmmv_assert_sbvar_domain_t_f_but_do_not_exit_t1(){
         echo "    S_GUID_CANDIDATE==\"\""
         echo ""
         echo "but it is expected to be a GUID."
-        echo "GUID=='52673739-457e-4fd3-a44c-5383d0609ae7'"
+        echo "GUID=='586181e0-ef6d-41e9-a332-c0301151cae7'"
         echo ""
         SB_NO_ERRORS_YET_1="f"
     fi
@@ -270,11 +270,11 @@ func_mmmv_assert_sbvar_domain_t_f_but_do_not_exit_t1(){
         echo ""
         if [ "$SB_NO_ERRORS_YET" == "f" ]; then
             echo "is expected to be initialized to \"t\" before calling this function."
-            echo "GUID=='5633cb71-574e-4b4a-954c-5383d0609ae7'"
+            echo "GUID=='5438fe21-3fc2-4f8f-a232-c0301151cae7'"
         else
             echo "is expected to be initialized to \"t\" before calling this function"
             echo "and its domain is {\"f\", \"t\"}."
-            echo "GUID=='2a463d29-ebe6-41f0-854c-5383d0609ae7'"
+            echo "GUID=='51a9d224-ceae-4e96-a432-c0301151cae7'"
         fi
         if [ "$SB_NO_ERRORS_YET_1" == "t" ]; then
             echo "GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
@@ -294,7 +294,7 @@ func_mmmv_assert_sbvar_domain_t_f_but_do_not_exit_t1(){
             echo ""
             echo "    S_VARIABLE_NAME_IN_CALLING_CODE==\"\""
             echo ""
-            echo "GUID=='4061ecec-d4cc-445c-944c-5383d0609ae7'"
+            echo "GUID=='cf59fe38-b481-48fb-8432-c0301151cae7'"
             if [ "$SB_NO_ERRORS_YET_1" == "t" ]; then  # should be always true at this line
                 echo "GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
@@ -313,7 +313,7 @@ func_mmmv_assert_sbvar_domain_t_f_but_do_not_exit_t1(){
                 echo "    $S_VARIABLE_NAME_IN_CALLING_CODE==\"$SB_VARIABLE_VALUE\""
                 echo ""
                 echo "but it is expected to be either \"t\" or \"f\"."
-                echo "GUID=='b967781b-7a93-4664-b13c-5383d0609ae7'"
+                echo "GUID=='8f94ba19-ccf5-4055-8132-c0301151cae7'"
                 if [ "$SB_NO_ERRORS_YET_1" == "t" ]; then  # should be always true at this line
                     echo "GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
                 fi
@@ -337,7 +337,7 @@ func_mmmv_report_an_error_but_do_not_exit_t1(){
         if [ "$S_ERR_MSG" != "" ]; then
             echo "$S_ERR_MSG"
         fi
-        echo "GUID=='13ee5815-d8b7-49b2-a33c-5383d0609ae7'"
+        echo "GUID=='3f52174c-b8f4-4611-b322-c0301151cae7'"
         echo ""
     else
         echo ""
@@ -346,7 +346,7 @@ func_mmmv_report_an_error_but_do_not_exit_t1(){
             echo "$S_ERR_MSG"
         fi
         echo "GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
-        echo "GUID=='9bb88d22-d357-4fa6-953c-5383d0609ae7'"
+        echo "GUID=='7cd84f59-6915-4b0c-b222-c0301151cae7'"
         echo ""
     fi
     #----------------------------------------------------------------------
@@ -368,7 +368,7 @@ func_mmmv_report_missing_from_path_and_do_NOT_exit_t1() {
         echo "This bash script wished to use the "
         echo "\"$S_NAME_OF_THE_EXECUTABLE\" from the PATH, but "
         echo "it was missing from the PATH."
-        echo "GUID=='61d6983b-5598-435f-813c-5383d0609ae7'"
+        echo "GUID=='02fd2646-c6b3-4556-8422-c0301151cae7'"
         echo ""
     fi
     #----------------------------------------------------------------------
@@ -398,7 +398,7 @@ func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_CAN
         echo -e "\e[31mThe code that calls this function is flawed.\e[39m"
         echo "This function requires 2 parameters: S_FP, S_GUID_CANDIDATE"
         echo "and has an optional 3. parameter: SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE"
-        echo "GUID=='e0a37c3f-2b68-421d-923c-5383d0609ae7'"
+        echo "GUID=='8d97ab59-046a-4dfe-a522-c0301151cae7'"
         echo ""
         #--------
         SB_VERIFICATION_FAILED="t"
@@ -418,7 +418,7 @@ func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_CAN
                     echo ""
                     echo "Valid values are: \"t\", \"f\", \"\" ."
                     echo "\"\" defaults to \"t\"."
-                    echo "GUID=='c15efe2b-4f53-4cdd-953c-5383d0609ae7'"
+                    echo "GUID=='f87a8b42-fbf5-401c-b122-c0301151cae7'"
                     echo ""
                     #--------
                     SB_VERIFICATION_FAILED="t"
@@ -439,7 +439,7 @@ func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_CAN
                     echo -e "points to a\e[31m broken symlink\e[39m, but a file or"
                     echo "a symlink to a file is expected."
                     echo "GUID==\"$S_GUID_CANDIDATE\""
-                    echo "GUID=='2f22b4f4-189e-4d41-953c-5383d0609ae7'"
+                    echo "GUID=='96526f34-8c71-4345-8122-c0301151cae7'"
                     echo ""
                 fi
                 #--------
@@ -453,7 +453,7 @@ func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_CAN
                     echo ""
                     echo -e "\e[31mdoes not exist\e[39m."
                     echo "GUID==\"$S_GUID_CANDIDATE\""
-                    echo "GUID=='2f8c704e-fc5b-42a6-923c-5383d0609ae7'"
+                    echo "GUID=='b4e6671f-f17c-4775-8522-c0301151cae7'"
                     echo ""
                 fi
                 #--------
@@ -473,7 +473,7 @@ func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_CAN
                     echo ""
                     echo -e "exists, but a\e[31m file or a symlink to a file is expected\e[39m."
                     echo "GUID==\"$S_GUID_CANDIDATE\""
-                    echo "GUID=='899be03f-1906-4ae2-b43c-5383d0609ae7'"
+                    echo "GUID=='1f710d19-43a0-4aad-a322-c0301151cae7'"
                     echo ""
                 fi
                 #--------
@@ -486,7 +486,7 @@ func_mmmv_verify_that_the_file_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_CAN
         if [ "$SB_VERIFICATION_FAILED" != "f" ]; then
             echo ""
             echo -e "\e[31mThe code of this Bash function is flawed.\e[39m"
-            echo "GUID=='ee441e66-a6d3-4d2e-a33c-5383d0609ae7'"
+            echo "GUID=='6220b71e-a7fe-4d69-8222-c0301151cae7'"
             echo ""
         fi
     fi
@@ -509,7 +509,7 @@ func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_C
         echo -e "\e[31mThe code that calls this function is flawed.\e[39m"
         echo "This function requires 2 parameters: S_FP, S_GUID_CANDIDATE"
         echo "and has an optional 3. parameter: SB_DISPLAY_VERIFICATION_FAILURE_MESSAGE"
-        echo "GUID=='19468811-fb89-45ec-953c-5383d0609ae7'"
+        echo "GUID=='e9a72e18-872f-47ea-a222-c0301151cae7'"
         echo ""
         #--------
         SB_VERIFICATION_FAILED="t"
@@ -529,7 +529,7 @@ func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_C
                     echo ""
                     echo "Valid values are: \"t\", \"f\", \"\" ."
                     echo "\"\" defaults to \"t\"."
-                    echo "GUID=='2111551f-a88d-49f7-a52c-5383d0609ae7'"
+                    echo "GUID=='08c50749-de36-43f7-b322-c0301151cae7'"
                     echo ""
                     #--------
                     SB_VERIFICATION_FAILED="t"
@@ -550,7 +550,7 @@ func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_C
                     echo -e "points to a\e[31m broken symlink\e[39m, but a folder "
                     echo "or a symlink to a folder is expected."
                     echo "GUID==\"$S_GUID_CANDIDATE\""
-                    echo "GUID=='d1409613-924b-4126-b52c-5383d0609ae7'"
+                    echo "GUID=='83e5bcc5-3601-4bb6-9322-c0301151cae7'"
                     echo ""
                 fi
                 #--------
@@ -564,7 +564,7 @@ func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_C
                     echo ""
                     echo -e "\e[31mdoes not exist\e[39m."
                     echo "GUID==\"$S_GUID_CANDIDATE\""
-                    echo "GUID=='572b4996-318a-46a7-a22c-5383d0609ae7'"
+                    echo "GUID=='19e955b4-7434-4754-b212-c0301151cae7'"
                     echo ""
                 fi
                 #--------
@@ -584,7 +584,7 @@ func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_C
                     echo ""
                     echo -e "exists, but a\e[31m folder is expected\e[39m."
                     echo "GUID==\"$S_GUID_CANDIDATE\""
-                    echo "GUID=='48725a25-5745-4bd5-922c-5383d0609ae7'"
+                    echo "GUID=='bfba8352-b132-4f5c-9512-c0301151cae7'"
                     echo ""
                 fi
                 #--------
@@ -597,7 +597,7 @@ func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1() {  # S_FP, S_GUID_C
         if [ "$SB_VERIFICATION_FAILED" != "f" ]; then
             echo ""
             echo -e "\e[31mThe code of this Bash function is flawed.\e[39m"
-            echo "GUID=='403ab224-fa8d-4e6f-b42c-5383d0609ae7'"
+            echo "GUID=='2ebcc45d-e319-4ebf-a512-c0301151cae7'"
             echo ""
         fi
     fi
@@ -623,7 +623,7 @@ func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1(){
             echo ""
             echo "    S_GUID_CANDIDATE==\"\""
             echo ""
-            echo "GUID=='2c6f8757-2864-4546-a22c-5383d0609ae7'"
+            echo "GUID=='26a5704d-80a1-42bb-8112-c0301151cae7'"
             echo ""
             #--------
             SB_VERIFICATION_FAILED="t"
@@ -638,7 +638,7 @@ func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1(){
             echo "    S_FP_INSTALLATION_FOLDER==\"\""
             echo ""
             echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
-            echo "GUID=='160fe13d-b82c-4a9a-852c-5383d0609ae7'"
+            echo "GUID=='42d0482e-cd2d-4ce1-b512-c0301151cae7'"
             echo ""
             #--------
             SB_VERIFICATION_FAILED="t"
@@ -660,7 +660,7 @@ func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1(){
                     echo "\"\", which is automatically converted to the "
                     echo "default value of \"f\"."
                     echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
-                    echo "GUID=='10086a46-981e-4660-a42c-5383d0609ae7'"
+                    echo "GUID=='e2212315-bdac-49d4-9412-c0301151cae7'"
                     echo ""
                     #--------
                     SB_VERIFICATION_FAILED="t"
@@ -672,11 +672,11 @@ func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1(){
     local SB_MAN_FOLDER_OR_NONBROKEN_SYMLINK_TO_IT_EXISTS="f"
     if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
         func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-            "$S_FP_INSTALLATION_FOLDER" "992d1753-f99c-4bae-a15c-5383d0609ae7"
+            "$S_FP_INSTALLATION_FOLDER" "0e0eea58-0d48-4d4e-8442-c0301151cae7"
         if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
             #--------------
             func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-                "$S_FP_INSTALLATION_FOLDER/bin" "cee8b319-417b-49de-a45c-5383d0609ae7"
+                "$S_FP_INSTALLATION_FOLDER/bin" "46959f2f-7e5e-4b8c-9442-c0301151cae7"
             if [ "$SB_VERIFICATION_FAILED" == "f" ]; then
                 Z_PATH="$S_FP_INSTALLATION_FOLDER/bin:$Z_PATH"
             fi
@@ -690,7 +690,7 @@ func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1(){
                 if [ "$SB_MAN_FOLDER_EXISTENCE_IS_MANDATORY" == "t" ]; then
                     # The next 2 lines are for displaying an error message.
                     func_mmmv_verify_that_the_folder_exists_but_do_not_exit_t1 \
-                        "$S_FP_INSTALLATION_FOLDER/share/man" "28baa0d0-f4a2-4a8d-934c-5383d0609ae7"
+                        "$S_FP_INSTALLATION_FOLDER/share/man" "1e96d445-d019-4bdc-9442-c0301151cae7"
                 fi
             else
                 MANPATH="$S_FP_INSTALLATION_FOLDER/share/man:$MANPATH"
@@ -703,7 +703,7 @@ func_mmmv_add_bin_2_Z_PATH_and_optionally_share_man_2_MANPATH_t1(){
         if [ "$SB_VERIFICATION_FAILED" != "f" ]; then
             echo ""
             echo -e "\e[31mThe code of this Bash function is flawed.\e[39m"
-            echo "GUID=='423dc27f-211b-400f-a32c-5383d0609ae7'"
+            echo "GUID=='0834cf4a-bba9-4eff-8112-c0301151cae7'"
             echo ""
         fi
     fi
@@ -724,7 +724,7 @@ func_mmmv_assert_error_code_zero_t1(){
         echo ""
         echo "but it is expected to be a GUID."
         echo "Aborting script."
-        echo "GUID=='9bf73018-8e4e-4ff1-922c-5383d0609ae7'"
+        echo "GUID=='41e997a2-9745-4824-a412-c0301151cae7'"
         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         echo ""
         #--------
@@ -739,7 +739,7 @@ func_mmmv_assert_error_code_zero_t1(){
         echo ""
         echo "Something went wrong. Error code: $S_ERR_CODE"
         echo -e "\e[31mAborting script. \e[39m"
-        echo "GUID=='b5b92959-4854-4c75-a31c-5383d0609ae7'"
+        echo "GUID=='6645fce8-1d74-4461-b512-c0301151cae7'"
         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         echo ""
         #--------
@@ -769,7 +769,7 @@ func_mmmv_assert_error_code_zero_t2(){
         echo ""
         echo "but it is expected to be a GUID."
         echo "Aborting script."
-        echo "GUID=='6ca5172b-7fdc-422f-951c-5383d0609ae7'"
+        echo "GUID=='478f9d49-c015-477d-a512-c0301151cae7'"
         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         echo ""
         #--------
@@ -783,7 +783,7 @@ func_mmmv_assert_error_code_zero_t2(){
         echo ""
         echo "Something went wrong. Error code: $S_ERR_CODE"
         echo -e "\e[31mAborting script. \e[39m"
-        echo "GUID=='75986a5c-3ff4-45ef-811c-5383d0609ae7'"
+        echo "GUID=='26a47828-e995-4d8c-8112-c0301151cae7'"
         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         echo ""
         #--------
@@ -824,7 +824,7 @@ func_mmmv_exc_verify_S_FP_ORIG_t1() {
         echo "    S_FP_ORIG=\"\`pwd\`\""
         echo ""
         echo "Aborting script."
-        echo "GUID=='57cdc673-23c2-4be2-951c-5383d0609ae7'"
+        echo "GUID=='6cadf119-869a-4543-9312-c0301151cae7'"
         echo ""
         exit 1 # exit with an error
     fi
@@ -851,7 +851,7 @@ func_mmmv_exc_verify_S_FP_ORIG_t1() {
         fi
         echo "contains the script that prints this error message."
         echo -e "\e[31mAborting script. \e[39m"
-        echo "GUID=='311e6b5c-948c-4cd3-941c-5383d0609ae7'"
+        echo "GUID=='cdf37639-01bc-4172-a102-c0301151cae7'"
         echo ""
         exit 1 # exit with an error
     fi
@@ -864,7 +864,7 @@ func_mmmv_exc_verify_S_FP_ORIG_t1() {
         echo -e "is\e[31m not a folder\e[39m. It is expected to be a folder that "
         echo "contains the script that prints this error message."
         echo -e "\e[31mAborting script. \e[39m"
-        echo "GUID=='10e26a3d-763f-400a-851c-5383d0609ae7'"
+        echo "GUID=='e2518316-2dc3-4477-8502-c0301151cae7'"
         echo ""
         exit 1 # exit with an error
     fi
@@ -883,7 +883,7 @@ func_mmmv_exc_verify_S_FP_ORIG_t2(){
             echo "    FUNC_MMMV_EXC_VERIFY_S_FP_ORIG_T2_S_FB_ORIG_ALREADY_VERIFIED==\"$FUNC_MMMV_EXC_VERIFY_S_FP_ORIG_T2_S_FB_ORIG_ALREADY_VERIFIED\""
             echo ""
             echo "has a domain of {\"f\", \"t\"}."
-            echo "GUID=='933401e8-cdca-4579-851c-5383d0609ae7'"
+            echo "GUID=='14cfddc1-8f3a-4716-a202-c0301151cae7'"
             echo ""
         else
             func_mmmv_exc_verify_S_FP_ORIG_t1
@@ -898,7 +898,7 @@ func_mmmv_cd_S_FP_ORIG_and_exit_t1(){
     func_mmmv_exc_verify_S_FP_ORIG_t1
     cd "$S_FP_ORIG"
     func_mmmv_assert_error_code_zero_t2 "$?" \
-        "17813740-145d-406b-b34c-5383d0609ae7"
+        "08e79b44-8671-4c54-a542-c0301151cae7"
     exit 0
 } # func_mmmv_cd_S_FP_ORIG_and_exit_t1
 
@@ -917,7 +917,7 @@ func_mmmv_assert_nonempty_string_t1(){
         echo "    S_GUID_CANDIDATE==\"\""
         echo ""
         echo "but it is expected to be a GUID."
-        echo "GUID=='43cf21c5-e565-468c-a21c-5383d0609ae7'"
+        echo "GUID=='76e1623c-e0fa-42ed-b502-c0301151cae7'"
         echo ""
         #--------
         cd "$S_FP_ORIG"
@@ -930,7 +930,7 @@ func_mmmv_assert_nonempty_string_t1(){
         echo ""
         echo "    S_VARIABLE_NAME_IN_CALLING_CODE==\"\""
         echo ""
-        echo "GUID=='b32ff12f-eb1e-4232-b11c-5383d0609ae7'"
+        echo "GUID=='a0faa058-af71-4f6b-a102-c0301151cae7'"
         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         echo ""
         #--------
@@ -946,7 +946,7 @@ func_mmmv_assert_nonempty_string_t1(){
         echo "    $S_VARIABLE_NAME_IN_CALLING_CODE==\"$S_IN\""
         echo ""
         echo "but it is expected to be something other than an empty string."
-        echo "GUID=='cd7cba33-1c5e-447a-a21c-5383d0609ae7'"
+        echo "GUID=='95ab472a-1447-44a9-9302-c0301151cae7'"
         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         echo ""
         #--------
@@ -971,7 +971,7 @@ func_mmmv_assert_sbvar_domain_t_f_t1(){
         echo "    S_GUID_CANDIDATE==\"\""
         echo ""
         echo "but it is expected to be a GUID."
-        echo "GUID=='42d3474c-4917-4828-911c-5383d0609ae7'"
+        echo "GUID=='302a377d-f602-424d-9402-c0301151cae7'"
         echo ""
         #--------
         cd "$S_FP_ORIG"
@@ -984,7 +984,7 @@ func_mmmv_assert_sbvar_domain_t_f_t1(){
         echo ""
         echo "    S_VARIABLE_NAME_IN_CALLING_CODE==\"\""
         echo ""
-        echo "GUID=='b259844a-e2da-4f43-a51c-5383d0609ae7'"
+        echo "GUID=='65a5ae5f-40bf-48b8-9302-c0301151cae7'"
         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         echo ""
         #--------
@@ -1001,7 +1001,7 @@ func_mmmv_assert_sbvar_domain_t_f_t1(){
             echo "    $S_VARIABLE_NAME_IN_CALLING_CODE==\"$SB_VARIABLE_VALUE\""
             echo ""
             echo "but it is expected to be either \"t\" or \"f\"."
-            echo "GUID=='1e837a78-de83-44df-b30c-5383d0609ae7'"
+            echo "GUID=='410bcc49-5cd3-4723-9f02-c0301151cae7'"
             echo "GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             echo ""
             #--------
@@ -1042,7 +1042,7 @@ func_mmmv_assert_file_exists_t1() {
         if [ "$S_GUID_CANDIDATE" != "" ]; then
             echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         fi
-        echo "GUID=='7343684d-35df-4883-b10c-5383d0609ae7'"
+        echo "GUID=='453bf8f2-eb3f-48f4-8202-c0301151cae7'"
         echo ""
         #--------
         cd "$S_FP_ORIG"
@@ -1050,7 +1050,7 @@ func_mmmv_assert_file_exists_t1() {
     else
         if [ "$SB_LACK_OF_PARAMETERS" != "f" ]; then
             echo -e "\e[31mThis code is flawed. \e[39m"
-            echo "GUID=='4a86a032-1189-43d5-940c-5383d0609ae7'"
+            echo "GUID=='dba72853-d4b5-4925-8102-c0301151cae7'"
             #--------
             cd "$S_FP_ORIG"
             exit 1 # exiting with an error
@@ -1074,7 +1074,7 @@ func_mmmv_assert_file_exists_t1() {
                 echo "but the valid values for the SB_OPTIONAL_BAN_SYMLINKS"
                 echo "are: \"t\", \"f\", \"\"."
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
-                echo "GUID=='52ba9034-66cf-4ea2-940c-5383d0609ae7'"
+                echo "GUID=='471caa10-4ff2-49fc-a302-c0301151cae7'"
                 echo ""
                 #--------
                 cd "$S_FP_ORIG"
@@ -1097,7 +1097,7 @@ func_mmmv_assert_file_exists_t1() {
                 echo "a file or a symlink to a file is expected."
             fi
             echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-            echo "GUID=='93159a93-56da-416c-b40c-5383d0609ae7'"
+            echo "GUID=='e317a953-0fb9-460f-94f1-c0301151cae7'"
             echo ""
             #--------
             cd "$S_FP_ORIG"
@@ -1114,7 +1114,7 @@ func_mmmv_assert_file_exists_t1() {
             echo ""
             echo -e "\e[31mdoes not exist\e[39m."
             echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-            echo "GUID=='53c20621-0129-4971-910c-5383d0609ae7'"
+            echo "GUID=='b4a41d30-8c72-4145-a5d1-c0301151cae7'"
             echo ""
             #--------
             cd "$S_FP_ORIG"
@@ -1138,7 +1138,7 @@ func_mmmv_assert_file_exists_t1() {
                 echo -e "a\e[31m file or a symlink to a file is expected\e[39m."
             fi
             echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-            echo "GUID=='cb87c946-bc89-4499-940c-5383d0609ae7'"
+            echo "GUID=='f10c2947-1303-4610-a4d1-c0301151cae7'"
             echo ""
             #--------
             cd "$S_FP_ORIG"
@@ -1153,7 +1153,7 @@ func_mmmv_assert_file_exists_t1() {
                     echo ""
                     echo -e "is a symlink to a file, but a\e[31m file is expected\e[39m."
                     echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-                    echo "GUID=='51105219-7de8-40d5-a40c-5383d0609ae7'"
+                    echo "GUID=='56829736-4741-45cd-a3c1-c0301151cae7'"
                     echo ""
                     #--------
                     cd "$S_FP_ORIG"
@@ -1194,7 +1194,7 @@ func_mmmv_assert_folder_exists_t1() {
         if [ "$S_GUID_CANDIDATE" != "" ]; then
             echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         fi
-        echo "GUID=='65605c12-84bb-48bc-a10c-5383d0609ae7'"
+        echo "GUID=='931a4842-478c-4492-b5c1-c0301151cae7'"
         echo ""
         #--------
         cd "$S_FP_ORIG"
@@ -1202,7 +1202,7 @@ func_mmmv_assert_folder_exists_t1() {
     else
         if [ "$SB_LACK_OF_PARAMETERS" != "f" ]; then
             echo -e "\e[31mThis code is flawed. \e[39m"
-            echo "GUID=='f6a6eba1-cd43-4180-910c-5383d0609ae7'"
+            echo "GUID=='3e3f0224-6c1f-4f39-b5c1-c0301151cae7'"
             #--------
             cd "$S_FP_ORIG"
             exit 1 # exiting with an error
@@ -1226,7 +1226,7 @@ func_mmmv_assert_folder_exists_t1() {
                 echo "but the valid values for the SB_OPTIONAL_BAN_SYMLINKS"
                 echo "are: \"t\", \"f\", \"\"."
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
-                echo "GUID=='f5a7073b-8183-4cc8-830c-5383d0609ae7'"
+                echo "GUID=='03c3802d-1d1f-4604-84c1-c0301151cae7'"
                 echo ""
                 #--------
                 cd "$S_FP_ORIG"
@@ -1249,7 +1249,7 @@ func_mmmv_assert_folder_exists_t1() {
                 echo -e "a\e[31m folder or a symlink to a folder is expected\e[39m."
             fi
             echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-            echo "GUID=='e538c448-5e91-464a-950c-5383d0609ae7'"
+            echo "GUID=='3f07c223-0d56-403c-95b1-c0301151cae7'"
             echo ""
             #--------
             cd "$S_FP_ORIG"
@@ -1266,7 +1266,7 @@ func_mmmv_assert_folder_exists_t1() {
             echo ""
             echo -e "\e[31mdoes not exist\e[39m."
             echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-            echo "GUID=='3c2c5a01-0483-4d6f-a3fb-5383d0609ae7'"
+            echo "GUID=='c50c7021-4c1a-4474-a5b1-c0301151cae7'"
             echo ""
             #--------
             cd "$S_FP_ORIG"
@@ -1290,7 +1290,7 @@ func_mmmv_assert_folder_exists_t1() {
                 echo -e "a\e[31m folder or a symlink to a folder is expected\e[39m."
             fi
             echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-            echo "GUID=='9331ef27-04c7-4dc8-82fb-5383d0609ae7'"
+            echo "GUID=='5cef0a18-9edd-44ea-84b1-c0301151cae7'"
             echo ""
             #--------
             cd "$S_FP_ORIG"
@@ -1305,7 +1305,7 @@ func_mmmv_assert_folder_exists_t1() {
                     echo ""
                     echo -e "is a symlink to a folder, but a\e[31m folder is expected\e[39m."
                     echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-                    echo "GUID=='e0c7ea57-d439-422e-b3fb-5383d0609ae7'"
+                    echo "GUID=='62c8411c-fe10-4676-a1a1-c0301151cae7'"
                     echo ""
                     #--------
                     cd "$S_FP_ORIG"
@@ -1349,14 +1349,14 @@ func_mmmv_assert_file_or_folder_or_symlink_is_missing_t1(){
         echo -e "\e[31mThe code that calls this function is flawed. \e[39m"
         echo "This function requires exactly 2 parameters, which are "
         echo "S_FP, S_GUID_CANDIDATE."
-        echo "GUID=='18122f13-15dc-4c8f-b5fb-5383d0609ae7'"
+        echo "GUID=='ff6be91c-22b9-4e23-a4a1-c0301151cae7'"
         echo ""
         #--------
         exit 1 # exiting with an error
     else
         if [ "$SB_LACK_OF_PARAMETERS" != "f" ]; then
             echo -e "\e[31mThis code is flawed. \e[39m"
-            echo "GUID=='c519ea1d-4783-41f2-a2fb-5383d0609ae7'"
+            echo "GUID=='0c205628-242a-43ae-9da1-c0301151cae7'"
             #--------
             exit 1 # exiting with an error
         fi
@@ -1373,7 +1373,7 @@ func_mmmv_assert_file_or_folder_or_symlink_is_missing_t1(){
         echo ""
         echo -e "\e[31mcontains at least one linebreak\e[39m."
         echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-        echo "GUID=='3249e823-a864-4eb3-85fb-5383d0609ae7'"
+        echo "GUID=='7f030e3c-1210-4a7c-9591-c0301151cae7'"
         echo ""
         #--------
         exit 1 # exiting with an error
@@ -1390,7 +1390,7 @@ func_mmmv_assert_file_or_folder_or_symlink_is_missing_t1(){
         echo -e "starts with a space or a tabulation character, which means that"
         echo -e "\e[31mthere is a flaw somewhere outside of this function\e[39m."
         echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-        echo "GUID=='f7d4ff29-7200-4ee1-a4fb-5383d0609ae7'"
+        echo "GUID=='4a1e9c34-9a67-473d-b891-c0301151cae7'"
         echo ""
         #--------
         exit 1 # exiting with an error
@@ -1407,7 +1407,7 @@ func_mmmv_assert_file_or_folder_or_symlink_is_missing_t1(){
         echo -e "mixture of them, which means that \e[31mthere is a flaw"
         echo -e "somewhere outside of this function\e[39m."
         echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-        echo "GUID=='3376fe28-ef43-4ecc-b2fb-5383d0609ae7'"
+        echo "GUID=='fc792e30-9a2a-4bbb-b291-c0301151cae7'"
         echo ""
         #--------
         exit 1 # exiting with an error
@@ -1425,7 +1425,7 @@ func_mmmv_assert_file_or_folder_or_symlink_is_missing_t1(){
         echo -e "of this function, so \e[31mspaces and tabulation characters at"
         echo -e "the end of a path are not supported by this function\e[39m."
         echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-        echo "GUID=='1d5f74a2-5aee-46af-99fb-5383d0609ae7'"
+        echo "GUID=='58cd6a56-571f-4d06-b291-c0301151cae7'"
         echo ""
         #--------
         exit 1 # exiting with an error
@@ -1452,7 +1452,7 @@ func_mmmv_assert_file_or_folder_or_symlink_is_missing_t1(){
         fi
         echo "that path is expected to NOT point to anything."
         echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-        echo "GUID=='b1684239-63d0-4056-b5fb-5383d0609ae7'"
+        echo "GUID=='f4dcac91-536d-4284-a291-c0301151cae7'"
         echo ""
         #--------
         exit 1 # exiting with an error
@@ -1466,7 +1466,7 @@ func_mmmv_assert_file_or_folder_or_symlink_is_missing_t1(){
             echo -e "points to a\e[31m broken symlink\e[39m, but "
             echo "that path is expected to NOT point to anything."
             echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
-            echo "GUID=='c921b512-0748-430d-b4fb-5383d0609ae7'"
+            echo "GUID=='f8a34a15-33c7-4348-b491-c0301151cae7'"
             echo ""
             #--------
             exit 1 # exiting with an error
@@ -1486,7 +1486,7 @@ func_mmmv_exit_if_not_on_path_t2() { # S_COMMAND_NAME
         echo ""
         echo -e "\e[31mCommand \"$S_COMMAND_NAME\" could not be found from the PATH. \e[39m"
         echo "The execution of this Bash script is aborted."
-        echo "GUID=='d7bb575b-f335-4108-83fb-5383d0609ae7'"
+        echo "GUID=='2ecd845a-c2b3-462e-a191-c0301151cae7'"
         echo ""
         cd "$S_FP_ORIG"
         exit 1;
@@ -1525,7 +1525,7 @@ func_mmmv_exc_exit_with_an_error_t1(){
     if [ "$S_GUID_CANDIDATE" != "" ]; then
         echo "GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
     fi
-    echo "GUID=='9785c245-9f97-4343-97fb-5383d0609ae7'"
+    echo "GUID=='6bef0917-7cb0-441c-8381-c0301151cae7'"
     echo ""
     cd "$S_FP_ORIG"
     exit 1 # exit with an error
@@ -1545,7 +1545,7 @@ func_mmmv_exc_exit_with_an_error_t2(){
             echo -e "$S_OPTIONAL_ERR_MSG"
         fi
         echo "Aborting script."
-        echo "GUID=='66d2b72e-aad0-4b73-91fb-5383d0609ae7'"
+        echo "GUID=='5159e0f3-6a6a-4233-b481-c0301151cae7'"
         echo ""
         cd "$S_FP_ORIG"
         exit 1 # exit with an error
@@ -1557,7 +1557,7 @@ func_mmmv_exc_exit_with_an_error_t2(){
         fi
         echo "Aborting script."
         echo "GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
-        echo "GUID=='22c8cb94-8f0b-4c17-84fb-5383d0609ae7'"
+        echo "GUID=='e6df44c5-e063-42b0-a181-c0301151cae7'"
         echo ""
         cd "$S_FP_ORIG"
         exit 1 # exit with an error
@@ -1577,7 +1577,7 @@ func_mmmv_exc_determine_Awk_command_t1() { # prefers the GNU Awk to the BSD Awk
         func_mmmv_assert_sbvar_domain_t_f_t1 \
             "$SB_AVOID_REINITIALISATION_IF_ALREADY_INITIALIZED" \
             "SB_AVOID_REINITIALISATION_IF_ALREADY_INITIALIZED" \
-            "ea08834f-fb17-4bd2-b44c-5383d0609ae7"
+            "144eb820-ac1f-4448-a332-c0301151cae7"
         SB_AVOID_REINIT="$SB_AVOID_REINITIALISATION_IF_ALREADY_INITIALIZED"
     fi
     #----------------------------------------------------------------------
@@ -1593,7 +1593,7 @@ func_mmmv_exc_determine_Awk_command_t1() { # prefers the GNU Awk to the BSD Awk
         func_mmmv_exc_verify_S_FP_ORIG_t2
         S_AWK_CMD="exit 1;" # for reliability
         local SB_THROW="f"
-        local S_TMP_0="0982f122-90ab-4853-924c-5383d0609ae7"
+        local S_TMP_0="323491c7-767a-4cf9-9132-c0301151cae7"
         local S_FP_0="/tmp/this/proB9bably/do00es/noTt/eXXXist/ㄫ/$S_TMP_0"
         #------------------------------------------------------------------
         if [ "$SB_GAWK_EXISTS_ON_PATH" == "f" ]; then # empty string, "", is also in domain
@@ -1627,7 +1627,7 @@ func_mmmv_exc_determine_Awk_command_t1() { # prefers the GNU Awk to the BSD Awk
             echo ""
             echo -e "\e[31mNeither 'gawk', nor 'awk' was available on PATH. \e[39m"
             echo "The execution of this Bash script is aborted."
-            echo "GUID=='83041444-16b4-4be4-a3fb-5383d0609ae7'"
+            echo "GUID=='6c9d102b-03c9-4976-b181-c0301151cae7'"
             echo ""
             cd "$S_FP_ORIG"
             exit 1;
@@ -1650,7 +1650,7 @@ func_mmmv_exc_determine_sed_command_t1() { # prefers the GNU sed to the BSD sed
         func_mmmv_assert_sbvar_domain_t_f_t1 \
             "$SB_AVOID_REINITIALISATION_IF_ALREADY_INITIALIZED" \
             "SB_AVOID_REINITIALISATION_IF_ALREADY_INITIALIZED" \
-            "f719c040-6ade-4fde-a14c-5383d0609ae7"
+            "1f060f62-46d1-4098-9832-c0301151cae7"
         SB_AVOID_REINIT="$SB_AVOID_REINITIALISATION_IF_ALREADY_INITIALIZED"
     fi
     #----------------------------------------------------------------------
@@ -1666,7 +1666,7 @@ func_mmmv_exc_determine_sed_command_t1() { # prefers the GNU sed to the BSD sed
         func_mmmv_exc_verify_S_FP_ORIG_t2
         S_SED_CMD="exit 1;" # for reliability
         local SB_THROW="f"
-        local S_TMP_0="7481841d-253b-47ed-b54c-5383d0609ae7"
+        local S_TMP_0="e470e35e-ca63-49e4-b332-c0301151cae7"
         local S_FP_0="/tmp/this/proB9bably/do00es/noTt/eXXXist/ㄫ/$S_TMP_0"
         #------------------------------------------------------------------
         if [ "$SB_GSED_EXISTS_ON_PATH" == "f" ]; then # empty string, "", is also in domain
@@ -1699,7 +1699,7 @@ func_mmmv_exc_determine_sed_command_t1() { # prefers the GNU sed to the BSD sed
             echo ""
             echo -e "\e[31mNeither 'gsed', nor 'sed' was available on PATH. \e[39m"
             echo "The execution of this Bash script is aborted."
-            echo "GUID=='ec854c11-cb44-46b4-84fb-5383d0609ae7'"
+            echo "GUID=='7cca2d24-473f-4a54-a281-c0301151cae7'"
             echo ""
             cd "$S_FP_ORIG"
             exit 1;
@@ -1720,7 +1720,7 @@ func_mmmv_exc_is_file_t1() {
         echo "    $S_FP_CANDIDATE "
         echo ""
         echo -e "\e[31mdoes not exist\e[39m."
-        echo "GUID=='1900e421-c82b-4bc8-a4fb-5383d0609ae7'"
+        echo "GUID=='54189e25-03db-4c97-a181-c0301151cae7'"
         echo "Aborting without doing anything."
         echo ""
         exit 1 # exit with an error
@@ -1737,7 +1737,7 @@ func_mmmv_exc_is_file_t1() {
             echo "references a folder, "
         fi
         echo -e "but it is\e[31m required to reference a file\e[39m."
-        echo "GUID=='cbe699f1-c0ae-48b4-83fb-5383d0609ae7'"
+        echo "GUID=='5dca5933-8fc4-42dd-a581-c0301151cae7'"
         echo "Aborting without doing anything."
         echo ""
         exit 1 # exit with an error
@@ -1756,7 +1756,7 @@ func_mmmv_exc_is_folder_t1() {
         echo "    $S_FP_CANDIDATE "
         echo ""
         echo -e "\e[31mdoes not exist\e[39m."
-        echo "GUID=='a32db566-d23a-4f19-a5fb-5383d0609ae7'"
+        echo "GUID=='0dbecd5a-75cd-4da4-a381-c0301151cae7'"
         echo "Aborting without doing anything."
         echo ""
         exit 1 # exit with an error
@@ -1773,7 +1773,7 @@ func_mmmv_exc_is_folder_t1() {
             echo "references a file, "
         fi
         echo -e "but it is\e[31m required to reference a folder\e[39m."
-        echo "GUID=='76a0ae12-b2d8-40c1-a3eb-5383d0609ae7'"
+        echo "GUID=='1e2ef722-05c8-47c4-9371-c0301151cae7'"
         echo "Aborting without doing anything."
         echo ""
         exit 1 # exit with an error
@@ -1827,7 +1827,7 @@ func_mmmv_create_folder_t1(){
         echo "is expected to be a full path to a folder that "
         echo "either already exists or that has to be created."
         echo "Aborting script."
-        echo "GUID=='ff6ade5b-b976-4bf1-a4eb-5383d0609ae7'"
+        echo "GUID=='3f9a3b2e-d201-495f-9571-c0301151cae7'"
         echo ""
         cd "$S_FP_ORIG"
         exit 1 # exit with an error
@@ -1845,7 +1845,7 @@ func_mmmv_create_folder_t1(){
             echo "a symlink to a folder or it should not "
             echo "reference anything that already exists."
             echo "Aborting script."
-            echo "GUID=='6fb2d450-04a7-4c59-a5eb-5383d0609ae7'"
+            echo "GUID=='42b37f15-46de-475b-b471-c0301151cae7'"
             echo ""
             cd "$S_FP_ORIG"
             exit 1 # exit with an error
@@ -1857,11 +1857,11 @@ func_mmmv_create_folder_t1(){
         sync # for network drives and USB-sticks
         wait # just in case
         if [ "$S_TMP_0" != "0" ]; then
-            func_mmmv_exc_exit_with_an_error_t2 "3d93adc8-331f-4892-814c-5383d0609ae7" \
+            func_mmmv_exc_exit_with_an_error_t2 "dc465b32-0303-4d5e-9332-c0301151cae7" \
                 "S_FP_FOLDER==$S_FP_FOLDER"
         fi
         if [ ! -e "$S_FP_FOLDER" ]; then
-            func_mmmv_exc_exit_with_an_error_t2 "c1afa44b-c0ae-4128-954c-5383d0609ae7" \
+            func_mmmv_exc_exit_with_an_error_t2 "43063413-5987-4866-9c32-c0301151cae7" \
                 "Folder creation failed. S_FP_FOLDER==$S_FP_FOLDER"
         fi
     fi
@@ -1879,7 +1879,7 @@ func_mmmv_exc_assure_tmp_folder_existence_t1() {  # S_FP_TMP, S_GUID
         echo ""
         echo -e "\e[31mThe code that calls this function is flawed. \e[39m"
         echo "This function requires 2 parameters: S_FP_TMP, S_GUID"
-        echo "GUID=='045e1c24-20d4-489e-82eb-5383d0609ae7'"
+        echo "GUID=='2d58ff42-e550-4e94-8571-c0301151cae7'"
         echo ""
         #--------
         cd "$S_FP_ORIG"
@@ -1890,7 +1890,7 @@ func_mmmv_exc_assure_tmp_folder_existence_t1() {  # S_FP_TMP, S_GUID
         if [ -h "$S_FP_TMP" ]; then
             rm -f "$S_FP_TMP" # deletes a broken symlink
             func_mmmv_assert_error_code_zero_t1 \
-                "$?" "45f2c05f-5717-457a-a24c-5383d0609ae7"
+                "$?" "55fd7b32-cebd-48a8-9332-c0301151cae7"
             func_mmmv_wait_and_sync_t1
             if [ -h "$S_FP_TMP" ]; then
                 echo ""
@@ -1902,7 +1902,7 @@ func_mmmv_exc_assure_tmp_folder_existence_t1() {  # S_FP_TMP, S_GUID
                 echo "or a symlink to a folder is expected."
                 echo "An attempt to delete the broken symlink failed."
                 echo "GUID==\"$S_GUID\""
-                echo "GUID=='b42103e9-17cf-4c28-a4db-5383d0609ae7'"
+                echo "GUID=='4dec2d24-de4b-42b1-bd71-c0301151cae7'"
                 echo ""
                 #--------
                 cd "$S_FP_ORIG"
@@ -1911,10 +1911,10 @@ func_mmmv_exc_assure_tmp_folder_existence_t1() {  # S_FP_TMP, S_GUID
         fi
         mkdir -p "$S_FP_TMP"
         func_mmmv_assert_error_code_zero_t1 \
-            "$?" "27dcd5b2-9ab2-437a-914c-5383d0609ae7"
+            "$?" "52811eff-1c1f-4b22-b332-c0301151cae7"
         func_mmmv_wait_and_sync_t1
         func_mmmv_assert_folder_exists_t1 "$S_FP_TMP" \
-            '2949b7a4-7e7c-464e-b3db-5383d0609ae7'
+            '89dfd34e-5393-485c-a171-c0301151cae7'
     else
         if [ ! -d "$S_FP_TMP" ]; then
             echo ""
@@ -1928,7 +1928,7 @@ func_mmmv_exc_assure_tmp_folder_existence_t1() {  # S_FP_TMP, S_GUID
             echo ""
             echo -e "exists, but a\e[31m folder or a symlink to a folder is expected\e[39m."
             echo "GUID==\"$S_GUID\""
-            echo "GUID=='7fdbeb57-e6f3-4130-95db-5383d0609ae7'"
+            echo "GUID=='1de235f3-971e-4cad-8a61-c0301151cae7'"
             echo ""
             #--------
             cd "$S_FP_ORIG"
@@ -1963,7 +1963,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                 echo "    SB_THROW_ON_INVALID_DATA==\"$SB_THROW_ON_INVALID_DATA\""
                 echo ""
                 echo "Aborting script."
-                echo "GUID=='3ac06043-d2ab-4e58-91cb-5383d0609ae7'"
+                echo "GUID=='93d6e834-3d76-4c55-a961-c0301151cae7'"
                 echo ""
                 exit 1 # because of a code defect, not just invalid data.
             fi
@@ -2024,7 +2024,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                 echo ""
                 echo "    $S_FP_TARGET"
                 echo ""
-                echo "GUID=='c209462c-09f4-42c9-93cb-5383d0609ae7'"
+                echo "GUID=='5252b658-279e-4bae-a461-c0301151cae7'"
                 echo ""
                 if [ "$SB_THROW_ON_INVALID_DATA" == "t" ]; then
                     exit 1
@@ -2043,7 +2043,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
             echo "    $S_FP_LINK"
             echo ""
             echo "must not exist before the call to this function."
-            echo "GUID=='c26df21a-af47-4752-91cb-5383d0609ae7'"
+            echo "GUID=='27afab29-f169-46c8-9561-c0301151cae7'"
             echo ""
             if [ "$SB_THROW_ON_INVALID_DATA" == "t" ]; then
                 exit 1
@@ -2061,7 +2061,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                 echo "already exists and it is a broken symlink. According to "
                 echo "the specification of this function the hardlink "
                 echo "must not exist before the call to this function."
-                echo "GUID=='45aaebd5-8034-4e0e-b9cb-5383d0609ae7'"
+                echo "GUID=='1893cfb3-69ec-49f3-bb61-c0301151cae7'"
                 echo ""
                 if [ "$SB_THROW_ON_INVALID_DATA" == "t" ]; then
                     exit 1
@@ -2087,7 +2087,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                     echo ""
                     echo "    $S_FP_LINK"
                     echo ""
-                    echo "GUID=='18020c53-d11f-4079-92cb-5383d0609ae7'"
+                    echo "GUID=='cfef222c-f564-4b20-9361-c0301151cae7'"
                     echo ""
                     if [ "$SB_THROW_ON_INVALID_DATA" == "t" ]; then
                         exit 1
@@ -2109,7 +2109,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                 echo ""
                 echo "    $S_FP_LINK"
                 echo ""
-                echo "GUID=='a1ffcbf1-bb3c-458b-83bb-5383d0609ae7'"
+                echo "GUID=='6714e721-3118-4145-8551-c0301151cae7'"
                 echo ""
                 if [ "$SB_THROW_ON_INVALID_DATA" == "t" ]; then
                     exit 1
@@ -2121,7 +2121,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
         fi
     fi
     #----------------------------------------------------------------------
-    local S_TMP_0="not_set_yet GUID=='35478540-0fd2-40c2-92bb-5383d0609ae7'"
+    local S_TMP_0="not_set_yet GUID=='e59d4627-394c-4b20-9451-c0301151cae7'"
     if [ "$SB_DO_NOT_CREATE_THE_HARDLINK" == "f" ]; then
         ln  "$S_FP_TARGET" "$S_FP_LINK"
         S_TMP_0="$?"
@@ -2136,7 +2136,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
             echo "    $S_FP_TARGET"
             echo ""
             echo -e "\e[31mfailed\e[39m. The ln exited with the error code of $S_TMP_0 ."
-            echo "GUID=='4076c212-7aad-4edf-b9bb-5383d0609ae7'"
+            echo "GUID=='be275147-19b3-489e-8451-c0301151cae7'"
             echo ""
             if [ "$SB_THROW_ON_INVALID_DATA" == "t" ]; then
                 exit 1
@@ -2160,7 +2160,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                 if [ ! -h "$S_FP_LINK" ]; then
                     echo ""
                     echo "Problem detection branch marker "
-                    echo "GUID=='799ef1a1-2897-4dc0-9dbb-5383d0609ae7'"
+                    echo "GUID=='211b713b-83ed-4044-a351-c0301151cae7'"
                     echo ""
                     S_TMP_0="t"
                 else
@@ -2168,7 +2168,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                         if [ ! -e "$S_FP_LINK" ]; then
                             echo ""
                             echo "Problem detection branch marker "
-                            echo "GUID=='05304a42-c4ea-4d0e-93bb-5383d0609ae7'"
+                            echo "GUID=='56eb4c25-ef1c-47c3-9151-c0301151cae7'"
                             echo ""
                             S_TMP_0="t"
                         else
@@ -2176,7 +2176,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                                 if [ ! -d "$S_FP_LINK" ]; then
                                     echo ""
                                     echo "Problem detection branch marker "
-                                    echo "GUID=='29d225d5-ba37-4d69-a4bb-5383d0609ae7'"
+                                    echo "GUID=='1c7a80e4-10ed-444d-b551-c0301151cae7'"
                                     echo ""
                                     S_TMP_0="t"
                                 fi
@@ -2184,7 +2184,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                                 if [ -d "$S_FP_LINK" ]; then
                                     echo ""
                                     echo "Problem detection branch marker "
-                                    echo "GUID=='20e92035-3160-42e4-9dbb-5383d0609ae7'"
+                                    echo "GUID=='3d0492f8-7b58-4175-b151-c0301151cae7'"
                                     echo ""
                                     S_TMP_0="t"
                                 fi
@@ -2194,7 +2194,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                         if [ -e "$S_FP_LINK" ]; then
                             echo ""
                             echo "Problem detection branch marker "
-                            echo "GUID=='324b5f43-439f-4b43-95ab-5383d0609ae7'"
+                            echo "GUID=='79794f20-61e9-45d7-9351-c0301151cae7'"
                             echo ""
                             S_TMP_0="t"
                         fi
@@ -2207,35 +2207,35 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                 if [ ! -e "$S_FP_TARGET" ]; then # just an extra test
                     echo ""
                     echo "Problem detection branch marker "
-                    echo "GUID=='ce4fbe0e-b36f-43a2-84ab-5383d0609ae7'"
+                    echo "GUID=='4c819663-43d7-4a42-a441-c0301151cae7'"
                     echo ""
                     S_TMP_0="t"
                 else
                     if [ -d "$S_FP_TARGET" ]; then # just an extra test
                         echo ""
                         echo "Problem detection branch marker "
-                        echo "GUID=='8a9e6d37-a6f2-4bbe-92ab-5383d0609ae7'"
+                        echo "GUID=='3b872553-de70-43b0-a341-c0301151cae7'"
                         echo ""
                         S_TMP_0="t"
                     else
                         if [ -h "$S_FP_LINK" ]; then
                             echo ""
                             echo "Problem detection branch marker "
-                            echo "GUID=='a234545e-f322-4e2a-86ab-5383d0609ae7'"
+                            echo "GUID=='add4ad5b-9d89-42df-b241-c0301151cae7'"
                             echo ""
                             S_TMP_0="t"
                         else
                             if [ ! -e "$S_FP_LINK" ]; then
                                 echo ""
                                 echo "Problem detection branch marker "
-                                echo "GUID=='3c37d333-619e-4191-b3ab-5383d0609ae7'"
+                                echo "GUID=='4ba5bb3a-870b-4758-b241-c0301151cae7'"
                                 echo ""
                                 S_TMP_0="t"
                             else
                                 if [ -d "$S_FP_LINK" ]; then
                                     echo ""
                                     echo "Problem detection branch marker "
-                                    echo "GUID=='d26b0b48-d267-47a8-81ab-5383d0609ae7'"
+                                    echo "GUID=='3e3df865-13e5-4be8-a141-c0301151cae7'"
                                     echo ""
                                     S_TMP_0="t"
                                 fi
@@ -2269,7 +2269,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                 echo "and the operating system processes might have "
                 echo "altered any of the symlinks in the chain, including "
                 echo "the file or folder at the very end of the symlink chain."
-                echo "GUID=='340e9116-ecf5-48bb-a59b-5383d0609ae7'"
+                echo "GUID=='4272b7d5-8e5d-4de8-a441-c0301151cae7'"
                 echo ""
                 if [ "$SB_THROW_ON_INVALID_DATA" == "t" ]; then
                     exit 1
@@ -2279,7 +2279,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
                     echo ""
                     echo -e "\e[31mThe implementation of this function is flawed. \e[39m"
                     echo "Aborting script."
-                    echo "GUID=='35d21542-3516-4779-939b-5383d0609ae7'"
+                    echo "GUID=='f546815b-568f-4f51-b231-c0301151cae7'"
                     echo ""
                     exit 1
                 fi
@@ -2292,7 +2292,7 @@ func_mmmv_ln_create_hardlink_t1() { # S_FP_TARGET  S_FP_LINK
             echo ""
             echo -e "\e[31mThe implementation of this function is flawed. \e[39m"
             echo "Aborting script."
-            echo "GUID=='e5b014e4-f3f4-4029-939b-5383d0609ae7'"
+            echo "GUID=='1c90b2ef-2c4b-43df-9131-c0301151cae7'"
             echo ""
             exit 1
         fi
@@ -2319,7 +2319,7 @@ func_mmmv_assert_environment_variable_set_t1() {
         if [ "$S_GUID_CANDIDATE" != "" ]; then
             echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         fi
-        echo "GUID=='98b13c18-f121-4315-a19b-5383d0609ae7'"
+        echo "GUID=='24c51cc3-f975-4d87-8431-c0301151cae7'"
         echo ""
         exit 1 # exit with an error
     #else
@@ -2458,7 +2458,7 @@ func_mmmv_iterate_over_array_02n_t1() {
     if [ "$S_ARRAY_VARIABLE_NAME" == "" ]; then
         echo ""
         echo -e "\e[31mS_ARRAY_VARIABLE_NAME\e[39m is not allowed to be an empty string."
-        echo "GUID=='d9f69312-f31e-4837-819b-5383d0609ae7'"
+        echo "GUID=='1b0c0aa2-a86d-44ee-a131-c0301151cae7'"
         echo ""
         #--------
         cd "$S_FP_ORIG"
@@ -2468,7 +2468,7 @@ func_mmmv_iterate_over_array_02n_t1() {
     if [ "$S_ITERATION_FUNCTION_NAME" == "" ]; then
         echo ""
         echo -e "\e[31mS_ITERATION_FUNCTION_NAME\e[39m is not allowed to be an empty string."
-        echo "GUID=='57f66620-0cc6-4b42-b59b-5383d0609ae7'"
+        echo "GUID=='d448cb3e-0a34-48d0-8131-c0301151cae7'"
         echo ""
         #--------
         cd "$S_FP_ORIG"
@@ -2546,7 +2546,7 @@ func_mmmv_include_bashfile_if_possible_t1(){ # S_FP_BASHFILE S_GUID_CANDIDATE SB
                 if [ "$S_GUID_CANDIDATE" != "" ]; then
                     echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
                 fi
-                echo "GUID=='f106f615-c944-454f-989b-5383d0609ae7'"
+                echo "GUID=='434c4d9a-86cb-41df-8f31-c0301151cae7'"
                 echo ""
             fi
         fi
@@ -2560,7 +2560,7 @@ func_mmmv_include_bashfile_if_possible_t1(){ # S_FP_BASHFILE S_GUID_CANDIDATE SB
         if [ "$S_GUID_CANDIDATE" != "" ]; then
             echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         fi
-        echo "GUID=='1ba50e35-c332-417b-989b-5383d0609ae7'"
+        echo "GUID=='1f28b225-fdb9-45e3-b231-c0301151cae7'"
         echo ""
         if [ "$SB_THROW_ON_ERROR" == "t" ]; then
             exit 1
@@ -2579,7 +2579,7 @@ func_mmmv_include_bashfile_if_possible_t1(){ # S_FP_BASHFILE S_GUID_CANDIDATE SB
             if [ "$S_GUID_CANDIDATE" != "" ]; then
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
-            echo "GUID=='acd4ce72-3dbb-4cfd-ad8b-5383d0609ae7'"
+            echo "GUID=='26dda225-98ee-45f5-ba31-c0301151cae7'"
             echo ""
             if [ "$SB_THROW_ON_ERROR" == "t" ]; then
                 exit 1
@@ -2599,7 +2599,7 @@ func_mmmv_include_bashfile_if_possible_t1(){ # S_FP_BASHFILE S_GUID_CANDIDATE SB
             if [ "$S_GUID_CANDIDATE" != "" ]; then
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
-            echo "GUID=='fc463c2c-07ee-47cb-a38b-5383d0609ae7'"
+            echo "GUID=='925b752a-8dbd-4e15-8321-c0301151cae7'"
             echo ""
             if [ "$SB_THROW_ON_ERROR" == "t" ]; then
                 exit 1
@@ -2617,7 +2617,7 @@ func_mmmv_include_bashfile_if_possible_t1(){ # S_FP_BASHFILE S_GUID_CANDIDATE SB
             if [ "$S_GUID_CANDIDATE" != "" ]; then
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
-            echo "GUID=='b843c057-6455-4848-b38b-5383d0609ae7'"
+            echo "GUID=='5665ce10-c020-4dc2-a121-c0301151cae7'"
             echo ""
             if [ "$SB_THROW_ON_ERROR" == "t" ]; then
                 exit 1
@@ -2642,7 +2642,7 @@ func_mmmv_include_bashfile_if_possible_t2(){ # S_FP_BASHFILE S_GUID_CANDIDATE
         if [ "$S_GUID_CANDIDATE" != "" ]; then
             echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         fi
-        echo "GUID=='3d2d59f7-09df-40ee-b28b-5383d0609ae7'"
+        echo "GUID=='47847f2f-db64-40e0-8521-c0301151cae7'"
         echo ""
     fi
     #-----------------------------------------
@@ -2658,7 +2658,7 @@ func_mmmv_include_bashfile_if_possible_t2(){ # S_FP_BASHFILE S_GUID_CANDIDATE
             if [ "$S_GUID_CANDIDATE" != "" ]; then
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
-            echo "GUID=='2b5f773e-0ced-4f7b-828b-5383d0609ae7'"
+            echo "GUID=='ba390f16-a2cb-4958-8421-c0301151cae7'"
             echo ""
         fi
     fi
@@ -2675,7 +2675,7 @@ func_mmmv_include_bashfile_if_possible_t2(){ # S_FP_BASHFILE S_GUID_CANDIDATE
             if [ "$S_GUID_CANDIDATE" != "" ]; then
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
-            echo "GUID=='7c653f5c-ec39-4443-938b-5383d0609ae7'"
+            echo "GUID=='ac24f627-c5e1-4005-a121-c0301151cae7'"
             echo ""
         fi
     fi
@@ -2692,7 +2692,7 @@ func_mmmv_include_bashfile_if_possible_t2(){ # S_FP_BASHFILE S_GUID_CANDIDATE
             if [ "$S_GUID_CANDIDATE" != "" ]; then
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
-            echo "GUID=='a29a8540-501b-4181-a47b-5383d0609ae7'"
+            echo "GUID=='42c4144e-0adb-42bd-a521-c0301151cae7'"
             echo ""
         fi
     fi
@@ -2714,7 +2714,7 @@ func_mmmv_assert_exists_on_path_t1() {
         #--------
         echo ""
         echo -e "$S_TMP_0\e[31m$S_NAME_OF_THE_EXECUTABLE\e[39m$S_TMP_1"
-        echo "GUID=='236d3b54-28b7-415c-a57b-5383d0609ae7'"
+        echo "GUID=='5ff390f1-6611-460e-8321-c0301151cae7'"
         echo ""
         cd "$S_FP_ORIG"
         exit 1 # exit with an error
@@ -2743,7 +2743,7 @@ func_mmmv_ln_create_or_overwrite_symlink_t1() { # S_FP_TARGET  S_FP_LINK
             echo "then only a symlink is allowed."
             echo ""
             echo "PWD==`pwd`"
-            echo "GUID=='a6175610-f6a9-4d6c-917b-5383d0609ae7'"
+            echo "GUID=='74335022-8404-4aea-a511-c0301151cae7'"
             echo ""
             exit 1 # exit with an error
         fi
@@ -2764,7 +2764,7 @@ func_mmmv_ln_create_or_overwrite_symlink_t1() { # S_FP_TARGET  S_FP_LINK
     if [ "$SB_DELETE_OLD_LINK" == "t" ]; then
         rm -f $S_FP_LINK
         func_mmmv_assert_error_code_zero_t1 "$?" \
-            "d801b7fa-3ceb-4964-844c-5383d0609ae7"
+            "34c6da19-acac-4e09-b432-c0301151cae7"
         func_mmmv_wait_and_sync_t1
         if [ -e "$S_FP_LINK" ]; then
             echo ""
@@ -2775,7 +2775,7 @@ func_mmmv_ln_create_or_overwrite_symlink_t1() { # S_FP_TARGET  S_FP_LINK
             echo -e "\e[36m    $S_FP_LINK \e[39m"
             echo ""
             echo "PWD==`pwd`"
-            echo "GUID=='bb570319-9655-4717-937b-5383d0609ae7'"
+            echo "GUID=='0615b251-df33-4e72-9411-c0301151cae7'"
             echo ""
             echo ""
             exit 1 # exit with an error
@@ -2784,7 +2784,7 @@ func_mmmv_ln_create_or_overwrite_symlink_t1() { # S_FP_TARGET  S_FP_LINK
     #----------------------------------------------------------------------
     $S_CMD_LN
     func_mmmv_assert_error_code_zero_t1 "$?" \
-        "5fd14d22-786f-40c5-943c-5383d0609ae7"
+        "5e6cd32f-4256-48f8-9332-c0301151cae7"
     func_mmmv_wait_and_sync_t1
     if [ ! -e "$S_FP_LINK" ]; then
         echo ""
@@ -2795,7 +2795,7 @@ func_mmmv_ln_create_or_overwrite_symlink_t1() { # S_FP_TARGET  S_FP_LINK
         echo -e "\e[36m    $S_CMD_LN \e[39m"
         echo ""
         echo "PWD==`pwd`"
-        echo "GUID=='2737ba18-bf7f-4d19-b27b-5383d0609ae7'"
+        echo "GUID=='aa42be30-e819-4719-8411-c0301151cae7'"
         echo ""
         echo ""
         exit 1 # exit with an error
@@ -2920,7 +2920,7 @@ func_mmmv_determine_operatingsystem_t1() {
         func_mmmv_assert_sbvar_domain_t_f_t1 \
             "$SB_AVOID_REINITIALISATION_IF_ALREADY_INITIALIZED" \
             "SB_AVOID_REINITIALISATION_IF_ALREADY_INITIALIZED" \
-            "f2770952-ddf0-4d13-953c-5383d0609ae7"
+            "3e888b8d-12d5-4268-8332-c0301151cae7"
     fi
     if [ "$SB_RE_EX_VA_IF_PO_NORMALISED" == "t" ]; then
         if [ "$S_MMMV_OPERATING_SYSTEM" != "" ]; then
@@ -2990,7 +2990,7 @@ func_mmmv_assert_Linux_or_BSD_t1(){
     if [ "$S_GUID_CANDIDATE" == "" ]; then
         echo ""
         echo -e "\e[31mS_GUID_CANDIDATE==\"\", but it is expected to be a GUID. \e[39m"
-        echo "GUID=='10a24915-9e53-4d80-917b-5383d0609ae7'"
+        echo "GUID=='9c55ab28-02b5-43a3-a511-c0301151cae7'"
         echo ""
         # if [ "$S_FP_ORIG" != "" ]; then
         #     func_mmmv_exc_verify_S_FP_ORIG_t1
@@ -3023,7 +3023,7 @@ func_mmmv_assert_Linux_or_BSD_t1(){
         echo ""
         echo "Aborting script without doing anything."
         echo ""
-        echo "GUID=='54f249be-fbca-42fe-827b-5383d0609ae7'"
+        echo "GUID=='42852d10-30fc-403a-9211-c0301151cae7'"
         echo ""
         # if [ "$S_FP_ORIG" != "" ]; then
         #     func_mmmv_exc_verify_S_FP_ORIG_t1
@@ -3050,7 +3050,7 @@ func_mmmv_verify_that_internet_connection_exists_but_do_not_exit_t1(){
         echo "    S_GUID_CANDIDATE==\"\""
         echo ""
         echo "but it is expected to be a GUID."
-        echo "GUID=='95ecc03c-ca9a-46e1-816b-5383d0609ae7'"
+        echo "GUID=='ad432d44-076c-4f65-b511-c0301151cae7'"
         echo ""
     fi
     #----------------------------------------------------------------------
@@ -3070,7 +3070,7 @@ func_mmmv_verify_that_internet_connection_exists_but_do_not_exit_t1(){
                     func_mmmv_assert_sbvar_domain_t_f_but_do_not_exit_t1 \
                         "$SB_DISPLAY_NONERROR_FEEDBACK" \
                         "SB_DISPLAY_NONERROR_FEEDBACK" \
-                        "a0f7d84b-97a9-4836-b53c-5383d0609ae7"
+                        "63f6f2a8-6562-4f20-9422-c0301151cae7"
                 fi
                 SB_DISPLAY_NONERROR_FEEDBACK="f"
                 #----------------------------------------
@@ -3238,7 +3238,7 @@ func_mmmv_verify_that_internet_connection_exists_but_do_not_exit_t1(){
         SB_VERIFICATION_FAILED="t"
         if [ "$SB_DISPLAY_NONERROR_FEEDBACK" == "t" ]; then
             echo -e "\e[33mTest failed\e[39m. Replies to pings were NOT received."
-            echo "GUID=='355a9439-45c5-46fb-b56b-5383d0609ae7'"
+            echo "GUID=='36981d41-eec5-4a1c-b501-c0301151cae7'"
             if [ "$S_GUID_CANDIDATE" != "" ]; then
                 echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
             fi
@@ -3274,7 +3274,7 @@ func_mmmv_assert_internet_connection_exists_t1(){
         echo ""
         echo "but it is expected to be a GUID."
         echo "Aborting script."
-        echo "GUID=='558cfa22-7322-4cdd-8b6b-5383d0609ae7'"
+        echo "GUID=='18285b10-c9c3-4ab8-a201-c0301151cae7'"
         echo ""
         #--------
         cd "$S_FP_ORIG"
@@ -3286,7 +3286,7 @@ func_mmmv_assert_internet_connection_exists_t1(){
     else
         func_mmmv_assert_sbvar_domain_t_f_t1 \
             "$SB_OK_TO_CACHE" "SB_OK_TO_CACHE" \
-            "a1d3a98f-f4e6-43b2-823c-5383d0609ae7"
+            "68a58055-7f62-4487-a522-c0301151cae7"
     fi
     #----------------------------------------------------------------------
     if [ "$SB_DISPLAY_NONERROR_FEEDBACK" == "" ]; then
@@ -3294,17 +3294,17 @@ func_mmmv_assert_internet_connection_exists_t1(){
     else
         func_mmmv_assert_sbvar_domain_t_f_t1 \
             "$SB_DISPLAY_NONERROR_FEEDBACK" "SB_DISPLAY_NONERROR_FEEDBACK" \
-            "39ea63d4-edd1-4029-953c-5383d0609ae7"
+            "c1afb21b-9789-4f00-9222-c0301151cae7"
     fi
     #----------------------------------------------------------------------
     func_mmmv_assert_sbvar_domain_t_f_t1 \
         "$SB_FUNC_MMMV_ASSERT_INTERNET_CONNECTION_EXISTS_T1_RESULT_CACHED" \
         "SB_FUNC_MMMV_ASSERT_INTERNET_CONNECTION_EXISTS_T1_RESULT_CACHED" \
-        "8285b51a-8c9e-4fa7-b33c-5383d0609ae7"
+        "83f6d715-5c76-45cf-a522-c0301151cae7"
     func_mmmv_assert_sbvar_domain_t_f_t1 \
         "$SB_FUNC_MMMV_ASSERT_INTERNET_CONNECTION_EXISTS_T1_INTERNET_CONNECTION_EXISTS" \
         "SB_FUNC_MMMV_ASSERT_INTERNET_CONNECTION_EXISTS_T1_INTERNET_CONNECTION_EXISTS" \
-        "73640a24-191e-4644-823c-5383d0609ae7"
+        "56d0fee4-80f1-4aff-8522-c0301151cae7"
     #----------------------------------------------------------------------
     local SB_INTERNET_AVAILABLE="f"
     local SB_STUDY_INTERNET_AVAILABILITY="f"
@@ -3324,7 +3324,7 @@ func_mmmv_assert_internet_connection_exists_t1(){
         #----------------------------------------
         # The
         func_mmmv_verify_that_internet_connection_exists_but_do_not_exit_t1 \
-            "607f1f2f-e99f-4aae-a33c-5383d0609ae7" \
+            "a5266044-3996-46ad-9522-c0301151cae7" \
             "$SB_DISPLAY_NONERROR_FEEDBACK"
         # retunrs its result in a global variable named
         # SB_VERIFICATION_FAILED="t" # domain: "t", "f" .
@@ -3337,7 +3337,7 @@ func_mmmv_assert_internet_connection_exists_t1(){
                 func_mmmv_assert_sbvar_domain_t_f_t1 \
                     "$SB_VERIFICATION_FAILED" \
                     "SB_VERIFICATION_FAILED" \
-                    "3853b81e-268c-4cb9-b13c-5383d0609ae7"
+                    "13062158-e268-4114-b122-c0301151cae7"
             fi
         fi
         #----------------------------------------
@@ -3350,7 +3350,7 @@ func_mmmv_assert_internet_connection_exists_t1(){
         echo ""
         echo -e "\e[31mInternet could not be reached\e[39m."
         echo -e "Aborting script."
-        echo "GUID=='26aa0d26-1d86-4600-b26b-5383d0609ae7'"
+        echo "GUID=='04b43a48-fbbf-4830-b101-c0301151cae7'"
         echo "S_GUID_CANDIDATE=='$S_GUID_CANDIDATE'"
         echo ""
         #--------
@@ -3384,7 +3384,7 @@ func_mmmv_assert_GUI_applications_can_be_launched_t1(){
         echo ""
         echo "but it is expected to be a GUID."
         echo "Aborting script."
-        echo "GUID=='41f3de02-a73b-43bb-9e6b-5383d0609ae7'"
+        echo "GUID=='c4704b17-c396-4222-8301-c0301151cae7'"
         echo ""
         #--------
         cd "$S_FP_ORIG"
@@ -3396,7 +3396,7 @@ func_mmmv_assert_GUI_applications_can_be_launched_t1(){
     else
         func_mmmv_assert_sbvar_domain_t_f_t1 \
             "$SB_OK_TO_CACHE" "SB_OK_TO_CACHE" \
-            "35d3a024-9ce5-4d59-913c-5383d0609ae7"
+            "25f5bc14-3a2b-4c93-9422-c0301151cae7"
     fi
     #----------------------------------------------------------------------
     if [ "$SB_DISPLAY_NONERROR_FEEDBACK" == "" ]; then
@@ -3404,17 +3404,17 @@ func_mmmv_assert_GUI_applications_can_be_launched_t1(){
     else
         func_mmmv_assert_sbvar_domain_t_f_t1 \
             "$SB_DISPLAY_NONERROR_FEEDBACK" "SB_DISPLAY_NONERROR_FEEDBACK" \
-            "1a21c146-be58-45b5-833c-5383d0609ae7"
+            "2e519204-c7ce-41ff-8322-c0301151cae7"
     fi
     #----------------------------------------------------------------------
     func_mmmv_assert_sbvar_domain_t_f_t1 \
         "$SB_FUNC_MMMV_ASSERT_GUI_APPLICATIONS_CAN_BE_LAUNCHED_T1_RESULT_CACHED" \
         "SB_FUNC_MMMV_ASSERT_GUI_APPLICATIONS_CAN_BE_LAUNCHED_T1_RESULT_CACHED" \
-        "fb1ffc6d-96d8-4521-aa3c-5383d0609ae7"
+        "2c094a23-1c44-4fcd-bf22-c0301151cae7"
     func_mmmv_assert_sbvar_domain_t_f_t1 \
         "$SB_FUNC_MMMV_ASSERT_GUI_APPLICATIONS_CAN_BE_LAUNCHED_T1_GUI_IS_LAUNCHABLE" \
         "SB_FUNC_MMMV_ASSERT_GUI_APPLICATIONS_CAN_BE_LAUNCHED_T1_GUI_IS_LAUNCHABLE" \
-        "237b8a31-c965-4dd6-a22c-5383d0609ae7"
+        "74b28311-12d1-40df-b122-c0301151cae7"
     #----------------------------------------------------------------------
     local SB_RUN_TEST="t"
     if [ "$SB_OK_TO_CACHE" == "t" ]; then
@@ -3428,7 +3428,7 @@ func_mmmv_assert_GUI_applications_can_be_launched_t1(){
                 echo "previous run of this function, when it was discovered that "
                 echo "GUI applications can not be launched."
                 echo "Aborting script."
-                echo "GUID=='5a3cb058-3b10-4429-b46b-5383d0609ae7'"
+                echo "GUID=='1eff6392-c8cf-409e-a101-c0301151cae7'"
                 echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
                 echo ""
                 #--------
@@ -3457,7 +3457,7 @@ func_mmmv_assert_GUI_applications_can_be_launched_t1(){
             echo ""
             echo -e "It seems that it is\e[31m NOT possible to launch GUI applications\e[39m."
             echo "Aborting script."
-            echo "GUID=='f8b89245-eed1-4e33-b46b-5383d0609ae7'"
+            echo "GUID=='3f277b4c-828a-473f-b201-c0301151cae7'"
             echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
             echo ""
             #--------
@@ -3488,7 +3488,7 @@ func_mmmv_exc_initialize_wine_C_drive_if_needed_t1(){
     else
         func_mmmv_assert_sbvar_domain_t_f_t1 \
             "$SB_DISPLAY_NONERROR_FEEDBACK" "SB_DISPLAY_NONERROR_FEEDBACK" \
-            "9fd96a42-ef82-427e-852c-5383d0609ae7"
+            "fe6f2042-a51b-451f-a322-c0301151cae7"
     fi
     #----------------------------------------------------------------------
     local S_FP_WINE_HOME="$HOME/.wine"
@@ -3503,13 +3503,13 @@ func_mmmv_exc_initialize_wine_C_drive_if_needed_t1(){
                 # The if-clause at the next line is to improve error messages.
                 if [ -h "$S_FP_WINE_HOME" ]; then # a broken symlink
                     func_mmmv_assert_folder_exists_t1 "$S_FP_WINE_HOME" \
-                        "31811c58-99e4-4946-a22c-5383d0609ae7" \
+                        "fc01e624-9db3-48d5-a612-c0301151cae7" \
                         "$SB_OPTIONAL_BAN_SYMLINKS"
                 fi
             fi
             if [ -h "$S_FP_C" ]; then # a broken symlink
                 func_mmmv_assert_folder_exists_t1 "$S_FP_C" \
-                    "c9d4c7ba-9c61-4f42-952c-5383d0609ae7" \
+                    "249c2061-7625-48d1-8312-c0301151cae7" \
                     "$SB_OPTIONAL_BAN_SYMLINKS"
             fi
             #--------------------------------------------------------------
@@ -3522,7 +3522,7 @@ func_mmmv_exc_initialize_wine_C_drive_if_needed_t1(){
             fi
             SB_OK_TO_CACHE="t" # domain: {"t","f",""}; default: "" -> "f"
             func_mmmv_assert_GUI_applications_can_be_launched_t1 \
-                "ff163c10-99a1-435c-842c-5383d0609ae7" \
+                "37d06e30-6f7e-4333-9112-c0301151cae7" \
                 "$SB_OK_TO_CACHE" "$SB_DISPLAY_NONERROR_FEEDBACK"
             if [ "$SB_DISPLAY_NONERROR_FEEDBACK" == "t" ]; then
                 echo -e "Creating the \"\e[33m$S_FP_C\e[39m\" and executing the "
@@ -3537,10 +3537,10 @@ func_mmmv_exc_initialize_wine_C_drive_if_needed_t1(){
                 # has been tested to work on both, Linux and FreeBSD.
             fi
             func_mmmv_assert_error_code_zero_t1 "$?" \
-                "214aef43-a717-4257-b22c-5383d0609ae7"
+                "9b51c542-1528-4816-b712-c0301151cae7"
             func_mmmv_wait_and_sync_t1
             func_mmmv_assert_folder_exists_t1 "$S_FP_C" \
-                "33bd76f8-6ef1-4de6-812c-5383d0609ae7" \
+                "3de80d55-b443-4afa-b212-c0301151cae7" \
                 "$SB_OPTIONAL_BAN_SYMLINKS"
             if [ "$SB_DISPLAY_NONERROR_FEEDBACK" == "t" ]; then
                 echo -e "Creation of \"$S_FP_C\"\e[32m complete\e[39m." ; wait;
@@ -3549,7 +3549,7 @@ func_mmmv_exc_initialize_wine_C_drive_if_needed_t1(){
         else
             #--------------------------------------------------------------
             func_mmmv_assert_folder_exists_t1 "$S_FP_C" \
-                "bb48bb40-3101-4e93-812c-5383d0609ae7" \
+                "7115ef28-be8a-4a7f-b112-c0301151cae7" \
                 "$SB_OPTIONAL_BAN_SYMLINKS"
             #--------------------------------------------------------------
         fi
@@ -3576,7 +3576,7 @@ func_mmmv_uncompress_tar_dot_foo_and_enter_t2(){
         func_mmmv_assert_sbvar_domain_t_f_t1 \
             "$SB_COMPRESSED_FILE_WRAPS_A_SINGLE_TARFILE" \
             "SB_COMPRESSED_FILE_WRAPS_A_SINGLE_TARFILE" \
-            "6fceb31a-e995-4141-b22c-5383d0609ae7"
+            "504b8155-53cc-4e2b-9612-c0301151cae7"
         SB_TAR_WRAPPED="$SB_COMPRESSED_FILE_WRAPS_A_SINGLE_TARFILE"
     fi
     #----------------------------------------
@@ -3696,7 +3696,7 @@ func_mmmv_uncompress_tar_dot_foo_and_enter_t2(){
         echo ""
         echo "Failed to recognize compression type."
         echo "Aborting script."
-        echo "GUID=='0729423e-eff9-4d75-b25b-5383d0609ae7'"
+        echo "GUID=='e552c79e-667f-491a-a301-c0301151cae7'"
         echo ""
         #--------
         cd "$S_FP_ORIG"
@@ -3704,10 +3704,10 @@ func_mmmv_uncompress_tar_dot_foo_and_enter_t2(){
     fi
     #----------------------------------------
     func_mmmv_assert_folder_exists_t1 "$S_FP_PARENT_FOLDER" \
-        "9eda6e25-3b88-490a-822c-5383d0609ae7"
+        "2542d964-c03a-4e2c-be12-c0301151cae7"
     cd $S_FP_PARENT_FOLDER
     func_mmmv_assert_error_code_zero_t1 "$?" \
-        "7b153842-3cce-4ab1-831c-5383d0609ae7"
+        "373bd0b1-badb-474d-b612-c0301151cae7"
     #----------------------------------------
     local S_FP_NEXT_PARENT_FOLDER="$S_FP_PARENT_FOLDER/$S_FN_FOLDER_NAME"
     local S_TMP_0=".tar"
@@ -3719,25 +3719,25 @@ func_mmmv_uncompress_tar_dot_foo_and_enter_t2(){
         #----------------------------------------
         if [ "$SB_COMPRESSIONLESS_TAR" == "f" ]; then
             func_mmmv_assert_file_exists_t1 "$S_FP_COMPRESSED" \
-                "149322fd-aa87-4e69-b91c-5383d0609ae7"
+                "a3a0928f-b10c-498a-8c12-c0301151cae7"
             #--------
             if [ "$SB_MODE_ZIP" == "t" ]; then
                 $S_CMD_NICE_PREFIX  zip --test $S_FP_COMPRESSED
                 func_mmmv_assert_error_code_zero_t1 "$?" \
-                    "7b44c11a-a0bb-419c-b51c-5383d0609ae7"
+                    "8fede122-0d75-4964-9212-c0301151cae7"
             fi
             #--------
             $S_CMD_UNCOMPRESS $S_FP_COMPRESSED
             func_mmmv_assert_error_code_zero_t1 "$?" \
-                "78602013-cbe9-43ed-a31c-5383d0609ae7"
+                "16df1c36-671d-4053-a102-c0301151cae7"
             func_mmmv_wait_and_sync_t1
         fi
         #----------------------------------------
         func_mmmv_assert_file_exists_t1 "$S_FP_TAR" \
-            "664de23c-17da-4c52-821c-5383d0609ae7"
+            "1623e114-4447-4773-a402-c0301151cae7"
         $S_CMD_NICE_PREFIX tar -xf $S_FP_TAR
         func_mmmv_assert_error_code_zero_t1 "$?" \
-            "03fb504e-ae98-4757-831c-5383d0609ae7"
+            "0288e352-ba24-4cc2-8302-c0301151cae7"
         func_mmmv_wait_and_sync_t1
         #----------------------------------------
     else
@@ -3748,23 +3748,23 @@ func_mmmv_uncompress_tar_dot_foo_and_enter_t2(){
         # cases, like ".zip",".ZIP" and ".tGz", ".TGZ", etc.
         #----------------------------------------
         func_mmmv_assert_file_exists_t1 "$S_FP_COMPRESSED" \
-            "03f83838-79f3-4228-b41c-5383d0609ae7"
+            "fae9af93-b5bb-4c34-be02-c0301151cae7"
         #--------
         if [ "$SB_MODE_ZIP" == "t" ]; then
             $S_CMD_NICE_PREFIX  zip --test $S_FP_COMPRESSED
             func_mmmv_assert_error_code_zero_t1 "$?" \
-                "560b7543-bcb4-4a98-841c-5383d0609ae7"
+                "42da0ce9-4020-408b-b502-c0301151cae7"
         fi
         #--------
         $S_CMD_UNCOMPRESS $S_FP_COMPRESSED
         func_mmmv_assert_error_code_zero_t1 "$?" \
-            "9299b540-2d9d-4494-b51c-5383d0609ae7"
+            "ed4c8715-90aa-4bca-9502-c0301151cae7"
         func_mmmv_wait_and_sync_t1
         #----------------------------------------
     fi
     #----------------------------------------
     func_mmmv_assert_folder_exists_t1 "$S_FP_NEXT_PARENT_FOLDER" \
-        "cccb9936-d803-4fcd-b41c-5383d0609ae7"
+        "6a708d91-3eb3-406b-b202-c0301151cae7"
     S_FP_PARENT_FOLDER="$S_FP_NEXT_PARENT_FOLDER"
     #----------------------------------------
 } # func_mmmv_uncompress_tar_dot_foo_and_enter_t2
@@ -3791,11 +3791,11 @@ func_mmmv_s_owner_of_a_file_or_folder_t1(){
     if [ ! -e "$S_FP_IN" ]; then
         if [ -h "$S_FP_IN" ]; then
             func_mmmv_exc_exit_with_an_error_t2 \
-                "82bbf94e-ab9b-4db5-a21c-5383d0609ae7" \
+                "95d53549-274c-44d9-b202-c0301151cae7" \
                 "The $S_FP_IN is a broken symlink."
         else
             func_mmmv_exc_exit_with_an_error_t2 \
-                "0d114740-3bff-4549-910c-5383d0609ae7" \
+                "d3ab2a11-f73d-43fc-a302-c0301151cae7" \
                 "The file or folder(==$S_FP_IN ) does not exist."
         fi
     fi
@@ -3848,7 +3848,7 @@ func_mmmv_exc_block_device_ID_to_device_file_name_t1(){ #
         echo ""
         echo "but it is expected to be a GUID."
         echo "Aborting script."
-        echo "GUID=='1b6fbef3-de49-477a-a55b-5383d0609ae7'"
+        echo "GUID=='f9164f59-909a-4822-b1f0-c0301151cae7'"
         echo ""
         #--------
         cd "$S_FP_ORIG"
@@ -3864,7 +3864,7 @@ func_mmmv_exc_block_device_ID_to_device_file_name_t1(){ #
         echo "but it is expected to be non-empty string "
         echo "that is a  subpart of a GUID."
         echo "Aborting script."
-        echo "GUID=='1e0e1842-399c-44e4-815b-5383d0609ae7'"
+        echo "GUID=='e6ca6942-c361-47a0-93f0-c0301151cae7'"
         echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
         echo ""
         #--------
@@ -3878,7 +3878,7 @@ func_mmmv_exc_block_device_ID_to_device_file_name_t1(){ #
         echo -e "\e[31mThis function is meant to be used only on Linux\e[39m,"
         echo "because the program \"blkid\" is Linux specific."
         echo "Aborting script."
-        echo "GUID=='3827b2c2-bb22-481d-b55b-5383d0609ae7'"
+        echo "GUID=='62036ab7-52c5-4554-99f0-c0301151cae7'"
         echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
         echo ""
         #--------
@@ -3912,7 +3912,7 @@ func_mmmv_exc_block_device_ID_to_device_file_name_t1(){ #
         echo ""
         echo -e "\e[31mcould not be found\e[39m."
         echo "Aborting script."
-        echo "GUID=='82296e12-61d8-4064-935b-5383d0609ae7'"
+        echo "GUID=='24368932-bebe-442e-87f0-c0301151cae7'"
         echo "S_GUID_CANDIDATE==\"$S_GUID_CANDIDATE\""
         echo ""
         #--------
@@ -3928,7 +3928,7 @@ func_delete_folder_of_build_folders(){
     #----------------------------------------------------------------------
     local SB_OPTIONAL_BAN_SYMLINKS="t"
     func_mmmv_assert_folder_exists_t1 "$S_FP_FOLDER_OF_BUILD_FOLDERS" \
-        "3c8bb1a1-5bda-4182-8b0c-5383d0609ae7" \
+        "14313fad-76c1-408f-8202-c0301151cae7" \
         "$SB_OPTIONAL_BAN_SYMLINKS"
     #------------------------------
     local S_FP_DELETABLE="$S_FP_DIR/subject_to_deletion_0_$S_TIMESTAMP"
@@ -3938,7 +3938,7 @@ func_delete_folder_of_build_folders(){
         echo ""
         echo "    S_FP_DELETABLE==\"$S_FP_DELETABLE\""
         echo ""
-        echo "GUID=='a664331c-d0b4-4e91-855b-5383d0609ae7'"
+        echo "GUID=='3f4c1051-1fdb-4e88-aef0-c0301151cae7'"
         echo ""
         #------------------------------
         cd "$S_FP_ORIG"
@@ -3950,7 +3950,7 @@ func_delete_folder_of_build_folders(){
             echo ""
             echo "    S_FP_DELETABLE==\"$S_FP_DELETABLE\""
             echo ""
-            echo "GUID=='28580e60-666f-43f3-b45b-5383d0609ae7'"
+            echo "GUID=='62b3085c-9c7d-4a7d-82f0-c0301151cae7'"
             echo ""
             #------------------------------
             cd "$S_FP_ORIG"
@@ -3962,7 +3962,7 @@ func_delete_folder_of_build_folders(){
     if [ "$S_TMP_0" != "" ]; then # for safety
         mv $S_FP_FOLDER_OF_BUILD_FOLDERS $S_FP_DELETABLE
         func_mmmv_assert_error_code_zero_t1 "$?" \
-            "23f18c3a-ca44-4516-940c-5383d0609ae7"
+            "2af27413-42e9-46fc-a302-c0301151cae7"
         func_mmmv_wait_and_sync_t1
         rm -fr "$S_FP_DELETABLE" &
     else
@@ -3971,7 +3971,7 @@ func_delete_folder_of_build_folders(){
         echo ""
         echo "    S_FP_FOLDER_OF_BUILD_FOLDERS==\"$S_FP_FOLDER_OF_BUILD_FOLDERS\""
         echo ""
-        echo "GUID=='4e174d47-0294-4595-a35b-5383d0609ae7'"
+        echo "GUID=='b4003959-fe7d-45f9-b3e0-c0301151cae7'"
         echo ""
         #------------------------------
         cd "$S_FP_ORIG"
@@ -3985,7 +3985,7 @@ func_delete_folder_of_build_folders(){
 func_first_use_message(){
     echo ""
     echo -e "\e[33mPlease customise this script to Your needs.\e[39m"
-    echo "GUID=='7e703314-753a-4ff7-944b-5383d0609ae7'"
+    echo "GUID=='19d34526-7236-4648-92e0-c0301151cae7'"
     echo ""
     #------------------------------
     cd "$S_FP_ORIG"
@@ -4174,7 +4174,7 @@ func_display_help_message_and_exit_if_needed(){
         func_display_help_message_command_line_arguments_grammar
         func_display_help_message_warning_flawed_Unicode_support
         echo ""
-        echo "GUID=='5bb8d040-1b65-4058-844b-5383d0609ae7'"
+        echo "GUID=='5a9c2553-6b0a-4d43-84e0-c0301151cae7'"
         echo ""
         cd "$S_FP_ORIG"
         exit 1
@@ -4185,7 +4185,7 @@ func_display_help_message_and_exit_if_needed(){
         func_display_help_message_warning_flawed_Unicode_support
         echo ""
         func_display_help_message_command_line_arguments_grammar
-        echo "GUID=='7d536241-09bf-40b4-834b-5383d0609ae7'"
+        echo "GUID=='89638c5c-31c2-4ea6-b5e0-c0301151cae7'"
         echo ""
         cd "$S_FP_ORIG"
         exit 1 # not 0 just in case the "help" was given in error.
@@ -4198,12 +4198,14 @@ func_display_help_message_and_exit_if_needed(){
                 if [ "$S_ARGV_0" != "--landscape" ]; then
                     echo ""
                     echo -e "\e[31m1. command line argument has a wrong value\e[39m:"
-                    echo -e "    \"$S_ARGV_0\"."
                     echo ""
+                    echo -e "    \"$S_ARGV_0\""
+                    echo ""
+                    echo "Expected value is \"-p\" or \"--portrait\" without the quotation marks."
                     func_display_help_message_command_line_arguments_grammar
                     func_display_help_message_warning_flawed_Unicode_support
                     echo ""
-                    echo "GUID=='f311184c-b1c8-451e-984b-5383d0609ae7'"
+                    echo "GUID=='414c0344-f0c4-4592-a1e0-c0301151cae7'"
                     echo ""
                     cd "$S_FP_ORIG"
                     exit 1
@@ -4222,18 +4224,21 @@ func_display_help_message_and_exit_if_needed(){
     func_mmmv_assert_sbvar_domain_t_f_t1 \
         "$SB_A4_PAPER_ORIENTATION_IS_PORTRAIT" \
         "SB_A4_PAPER_ORIENTATION_IS_PORTRAIT" \
-        "227b515f-9691-4a6b-b20c-5383d0609ae7"
+        "8824c536-e52e-4469-a402-c0301151cae7"
     #----------------------------------------------------------------------
+    # The reason, why the "-f" or "--file" needs to be written before
+    # a file path at all, is to over
     if [ "$S_ARGV_1" != "-f" ]; then
         if [ "$S_ARGV_1" != "--file" ]; then
             echo ""
             echo -e "\e[31m2. command line argument has a wrong value\e[39m:"
-            echo -e "    \"$S_ARGV_1\"."
+            echo -e "    \"$S_ARGV_1\""
             echo ""
+            echo "Expected value is \"-f\" or \"--file\" without the quotation marks."
             func_display_help_message_command_line_arguments_grammar
             func_display_help_message_warning_flawed_Unicode_support
             echo ""
-            echo "GUID=='66aac821-f6f0-4d28-944b-5383d0609ae7'"
+            echo "GUID=='14992f57-6912-4d7e-a5e0-c0301151cae7'"
             echo ""
             cd "$S_FP_ORIG"
             exit 1
@@ -4246,7 +4251,7 @@ func_display_help_message_and_exit_if_needed(){
         func_display_help_message_command_line_arguments_grammar
         func_display_help_message_warning_flawed_Unicode_support
         echo ""
-        echo "GUID=='f2db0b1f-0ebd-4f2a-814b-5383d0609ae7'"
+        echo "GUID=='f66b7d3a-21e7-4c5c-a2e0-c0301151cae7'"
         echo ""
         cd "$S_FP_ORIG"
         exit 1
@@ -4264,7 +4269,7 @@ func_display_help_message_and_exit_if_needed(){
         func_display_help_message_command_line_arguments_grammar
         func_display_help_message_warning_flawed_Unicode_support
         echo ""
-        echo "GUID=='477fe14e-eaf5-4a40-924b-5383d0609ae7'"
+        echo "GUID=='c0ce2c46-66ec-4171-94d0-c0301151cae7'"
         echo ""
         cd "$S_FP_ORIG"
         exit 1
@@ -4314,41 +4319,56 @@ func_main(){
     func_initialize_configuration_by_initializing_global_variables
     func_display_help_message_and_exit_if_needed
     #------------------------------
+    func_mmmv_assert_sbvar_domain_t_f_t1 \
+        "$SB_A4_PAPER_ORIENTATION_IS_PORTRAIT" \
+        "SB_A4_PAPER_ORIENTATION_IS_PORTRAIT" \
+        "d8fd1e42-7b32-436e-8302-c0301151cae7"
+    # Nothing seriously breaks, if the space-tab-linebreakless value of the
+    local S_EXTENTIONLESS_PDFFILENAME_SUFFIX="_not_yet_determined"
+    # does not get updated later, because the lack of value
+    # update will be easily visible in the form of unexpected
+    # file name. Hence no tests for that.
+    if [ "$SB_A4_PAPER_ORIENTATION_IS_PORTRAIT" == "t" ]; then
+        S_EXTENTIONLESS_PDFFILENAME_SUFFIX="_A4_portrait"
+    else # == "f" due to the assertion upwards
+        S_EXTENTIONLESS_PDFFILENAME_SUFFIX="_A4_landscape"
+    fi
+    #------------------------------
     local S_TMP_0="`fc-list | grep \"$S_FONTNAME\"`"
     func_mmmv_assert_error_code_zero_t1 "$?" \
-        "ee4c233b-56fa-4228-930c-5383d0609ae7"
+        "77281e25-7d80-4662-a4d1-c0301151cae7"
     if [ "$S_TMP_0" == "" ]; then
         func_mmmv_exc_exit_with_an_error_t2 \
-            "438b3c62-a46b-4fe3-b40c-5383d0609ae7" \
+            "567e3d03-c221-4bcb-b2d1-c0301151cae7" \
             "This script depends on the availability of font \"$S_FONTNAME\", which could not be found."
     fi
     #------------------------------
     local S_FP_IN_CANDIDATE="$S_ARGV_2"
     func_mmmv_assert_file_exists_t1 "$S_FP_IN_CANDIDATE" \
-        "ca139b25-b12a-44ea-830c-5383d0609ae7"
+        "5a3e332a-baae-4b49-85d1-c0301151cae7"
     #------------------------------
-    local S_FP_OUT_CANDIDATE="`echo \"$S_FP_IN_CANDIDATE\" | $S_CMD_GNU_SED -e 's/[.]\([mM][dD]\)$/_\1.pdf/' `"
+    local S_FP_OUT_CANDIDATE="`echo \"$S_FP_IN_CANDIDATE\" | $S_CMD_GNU_SED -e 's/[.]\([mM][dD]\)$/_\1'\"$S_EXTENTIONLESS_PDFFILENAME_SUFFIX\"'.pdf/' `"
     func_mmmv_assert_error_code_zero_t1 "$?" \
-        "4d591e34-7cc7-4c04-b10c-5383d0609ae7"
+        "4d8f0511-66a6-4ea9-a4c1-c0301151cae7"
     if [ "$S_FP_IN_CANDIDATE" == "$S_FP_OUT_CANDIDATE" ]; then
         echo ""
         echo -e "\e[31mInput file name lacked file extension \".md\"\e[39m ."
         echo "This script requires Markdown files to have file extension \".md\" ,"
         echo "without the quotation marks. Aborting script."
-        echo "GUID=='2b411032-71ca-49a6-b13b-5383d0609ae7'"
+        echo "GUID=='1e36c7b5-00f3-4147-b5d0-c0301151cae7'"
         echo ""
         cd "$S_FP_ORIG"
         exit 1
     fi
     func_mmmv_assert_file_or_folder_or_symlink_is_missing_t1 \
         "$S_FP_OUT_CANDIDATE" \
-        "b55c9350-b0fe-41b9-a40c-5383d0609ae7"
+        "56272516-6c25-4b69-a4c1-c0301151cae7"
     func_mmmv_wait_and_sync_t1
     #------------------------------
     cat "$S_FP_IN_CANDIDATE" | \
         $S_CMD_GNU_SED -e 's/^[-]\+$/   /g' > $S_FP_IN_CANDIDATE_PROCESSED
     func_mmmv_assert_error_code_zero_t1 "$?" \
-        "11c4c0fc-d606-4340-830c-5383d0609ae7"
+        "eba04123-3f03-4ca8-a4c1-c0301151cae7"
     func_mmmv_wait_and_sync_t1
     #------------------------------
     local S_MARGIN="margin=12mm" # 10mm cuts out lower end of page numbers
@@ -4360,7 +4380,7 @@ func_main(){
             S_PAPER_PARAMETERS="geometry:a4paper,$S_MARGIN"
         else
             func_mmmv_exc_exit_with_an_error_t2 \
-                "45bf366d-9df3-49cd-820c-5383d0609ae7" \
+                "cce6ad3c-9469-4638-92c1-c0301151cae7" \
                 "The code of this function is flawed."
         fi
     fi
@@ -4370,10 +4390,10 @@ func_main(){
     # is hardcoded to pandoc and therefore always available.
     local S_TMP_1="`pandoc --list-highlight-styles | grep \"pygments\" `"
     func_mmmv_assert_error_code_zero_t1 "$?" \
-        "3cc5934b-36a1-4641-a40c-5383d0609ae7"
+        "5a714845-7e83-4347-abb1-c0301151cae7"
     if [ "$S_TMP_1" == "" ]; then
         func_mmmv_exc_exit_with_an_error_t2 \
-            "1687b122-281c-4c82-a4fb-5383d0609ae7" \
+            "8baccc23-9af6-4280-a1b1-c0301151cae7" \
             "The code of this function is flawed."
     fi
     #--------
@@ -4393,7 +4413,7 @@ func_main(){
         echo ""
             pandoc --list-highlight-styles | $S_CMD_GNU_SED -e 's/^/    /g'
         echo ""
-        echo "GUID=='11b53517-447e-4183-843b-5383d0609ae7'"
+        echo "GUID=='7334c513-9a23-43aa-a1d0-c0301151cae7'"
         echo ""
         cd "$S_FP_ORIG"
         exit 1
@@ -4408,7 +4428,7 @@ func_main(){
         -V "$S_PAPER_PARAMETERS" \
         $S_FP_IN_CANDIDATE_PROCESSED -o $S_FP_OUT_CANDIDATE
     func_mmmv_assert_error_code_zero_t1 "$?" \
-        "25fe3054-6518-42b5-b4fb-5383d0609ae7"
+        "16b3a8cc-e66d-4337-b4b1-c0301151cae7"
     # If the above assertion fails, then SOMETIMES on Ubuntu
     # Linux a root user can solve the problem by executing:
     #
@@ -4419,12 +4439,12 @@ func_main(){
     #
     func_mmmv_wait_and_sync_t1
     func_mmmv_assert_file_exists_t1 "$S_FP_OUT_CANDIDATE" \
-        "f39e9d5b-0825-4b6c-85fb-5383d0609ae7"
+        "19d61384-6e8f-4a71-89a1-c0301151cae7"
     #------------------------------
     if [ -e "$S_FP_IN_CANDIDATE_PROCESSED" ]; then
         rm -f "$S_FP_IN_CANDIDATE_PROCESSED"
         func_mmmv_assert_error_code_zero_t1 "$?" \
-            "3f097b28-7359-4831-81fb-5383d0609ae7"
+            "cbb7a226-04c2-476c-a3a1-c0301151cae7"
     fi
     #------------------------------
     echo ""
@@ -4433,7 +4453,7 @@ func_main(){
     echo -e "    $S_FP_OUT_CANDIDATE"
     echo ""
     echo "Thank You for trying out this script. "
-    echo "GUID=='eab6aa5d-42f0-4f77-b23b-5383d0609ae7'"
+    echo "GUID=='87445d22-1dee-454e-83d0-c0301151cae7'"
     echo ""
     #------------------------------
 } # func_main
@@ -4443,5 +4463,5 @@ func_main
 cd "$S_FP_ORIG"
 exit 0
 #==========================================================================
-# S_VERSION_OF_THIS_FILE="2f1c3486-3ec9-4669-92fb-5383d0609ae7"
+# S_VERSION_OF_THIS_FILE="73b8484c-dc36-484b-b2a1-c0301151cae7"
 #==========================================================================

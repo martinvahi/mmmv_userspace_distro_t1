@@ -41,6 +41,7 @@
 :"
 :" Some relevant URLs:
 :"     https://langserver.org/
+:"     https://microsoft.github.io/language-server-protocol/
 :"
 :"=========================================================================
 :fun! MV_programming_language_server_related_configuration_for_Vim_9plus()
@@ -62,7 +63,14 @@
 :"   ----------------------------------------------------------------------
 :    let s_fp_0 = exepath('clangd')
 :    if s_fp_0 != ""
-:        " Clangd language server
+:        " In the case of Debian based Linux distributions the
+:        " C/C++ language server, the "clangd",
+:        "     https://clangd.llvm.org/
+:        " MIGHT be installable from operating system
+:        " standard package collection by executing:
+:        "     apt-get install clangd
+:        " Some clangd usage related URLs:
+:        "     https://clang.llvm.org/docs/JSONCompilationDatabase.html
 :        call LspAddServer([{ 'name': 'clangd', 'filetype': ['c', 'h', 'cpp', 'hpp', 'cxx', 'hxx'], 'path': ''.s_fp_0, 'args': ['--background-index'] }])
 :        endif
 :"   ----------------------------------------------------------------------
@@ -151,5 +159,5 @@
 :    call MV_programming_language_server_related_configuration_for_Vim_9plus()
 :    endif
 :"=========================================================================
-:" S_VERSION_OF_THIS_FILE="f40e7910-8b43-4ea8-b1a8-922010f0cae7"
+:" S_VERSION_OF_THIS_FILE="1802fec4-39e3-4b8d-abad-50112101cae7"
 :"=========================================================================

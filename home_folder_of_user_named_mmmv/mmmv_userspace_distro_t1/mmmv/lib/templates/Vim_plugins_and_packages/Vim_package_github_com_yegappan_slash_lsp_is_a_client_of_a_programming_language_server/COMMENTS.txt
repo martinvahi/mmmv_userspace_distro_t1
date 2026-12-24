@@ -1,0 +1,58 @@
+
+Some related URLs:
+
+    https://microsoft.github.io/language-server-protocol/
+    ----------------------citation------start-----------------------------
+    The Language Server Protocol (LSP) defines the protocol used between
+    an editor or IDE and a language server that provides language features
+    like auto complete, go to definition, find all references etc. The
+    goal of the Language Server Index Format (LSIF, pronounced like "else
+    if") is to support rich code navigation in development tools or a Web
+    UI without needing a local copy of the source code.
+    ...
+
+    What is the Language Server Protocol?
+
+        Adding features like auto complete, go to definition, or
+        documentation on hover for a programming language takes
+        significant effort. Traditionally this work had to be repeated
+        for each development tool, as each tool provides different APIs
+        for implementing the same feature.
+
+        A Language Server is meant to provide the language-specific
+        smarts and communicate with development tools over a protocol
+        that enables inter-process communication.
+
+        The idea behind the Language Server Protocol (LSP) is to
+        standardize the protocol for how such servers and development
+        tools communicate. This way, a single Language Server can be
+        re-used in multiple development tools, which in turn can support
+        multiple languages with minimal effort.
+
+        LSP is a win for both language providers and tooling vendors!
+    ----------------------citation------end-------------------------------
+    Citation date: 2026_12_16
+
+    (The history of the "Language Server Protocol".
+    "The Story of VS Code | Official Documentary",
+    2026_09_04, Visual Studio Code)
+    https://www.youtube.com/watch?v=kHL3XzjpT5w
+
+
+    https://langserver.org/
+    ----------------------citation------start-----------------------------
+    A community-driven source of knowledge for Language Server Protocol
+    implementations
+    ----------------------citation------end-------------------------------
+    Citation date: 2026_12_16
+
+
+    https://github.com/yegappan/lsp
+    ----------------------citation------start-----------------------------
+    Language Server Protocol (LSP) plugin for Vim. You need Vim version
+    9.0 or above to use this plugin. This plugin is written using only the
+    Vim9 script.
+    ----------------------citation------end-------------------------------
+    Citation date: 2026_12_16
+
+

@@ -242,6 +242,10 @@ func_install antlr4-tools
 #--------------------------------------------------------------------------
 # Python3 language server with a command line name "pylsp".
 func_install python-lsp-server
+
+# Python3 language server with a usage command:
+#     pyright-langserver --stdio
+func_install pyright
 #--------------------------------------------------------------------------
 # https://www.jefftk.com/icdiff
 func_install icdiff
